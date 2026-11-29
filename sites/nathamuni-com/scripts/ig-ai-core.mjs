@@ -20,6 +20,11 @@ export function accountContext(videos, transcripts, history, today) {
     .map((v) => ({ ...v, age: ageDays(v.publishedDate, today) }))
     .filter((v) => v.age >= 0 && v.age < 2)
     .sort((a, b) => a.age - b.age)
+  const week = videos
+    .filter((v) => v.publishedDate && Number.isFinite(v.views))
+    .map((v) => ({ ...v, age: ageDays(v.publishedDate, today) }))
+    .filter((v) => v.age >= 0 && v.age < 7)
+    .sort((a, b) => String(b.publishedAt ?? b.publishedDate).localeCompare(String(a.publishedAt ?? a.publishedDate)))
   const shareRate = (v) => (v.reach ? v.shares / v.reach : 0)
   const line = (v) => {
     const t = transcripts[sc(v.instagramUrl)]
@@ -53,7 +58,12 @@ WEAKEST:
 ${weak.map(line).join('\n')}${fresh.length ? `
 
 JUST POSTED (under 2 days old, views still growing):
-${fresh.map(line).join('\n')}` : ''}`
+${fresh.map(line).join('\n')}` : ''}${week.length ? `
+
+POSTED IN THE LAST 7 DAYS (newest first):
+${week.map((v) => `${v.age}d ago: ${line(v).slice(2)}`).join('\n')}` : ''}
+
+LATEST-DATA RULES: weigh the last 7 days above older reels. Do not suggest something he just posted. If a recent reel beats his median, build on it; if recent reels are weak, say what to change.`
 }
 
 export const IDEAS_SCHEMA = {

@@ -32,6 +32,8 @@ describe('accountContext', () => {
     const c = accountContext([...videos, fresh], transcripts, [], '2026-11-22')
     expect(c).toContain('JUST POSTED')
     expect(c).toContain('Fresh one')
+    expect(c).toContain('POSTED IN THE LAST 7 DAYS')
+    expect(c).toContain('0d ago:')
     expect(accountContext(videos, transcripts, [], '2026-11-22')).not.toContain('JUST POSTED')
   })
 })
