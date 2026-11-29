@@ -47,7 +47,9 @@ import { dmHandle } from './dmui.mjs'
 
 // Cron schedules (UTC) — must match "triggers.crons" in wrangler.jsonc.
 export const CRON_MORNING = '30 2 * * *' // 8:00 am IST daily — starts the GitHub sync
+export const CRON_REFRESH = '30 11 * * *' // 5:00 pm IST daily — light re-sync before the nudge
 export const CRON_EVENING = '15 12 * * *' // 5:45 pm IST daily
+const REFRESH_DAILY_CAP = 3 // on-demand /refresh runs per day (Instagram + GitHub rate limits)
 export const CRON_WEEKLY = '30 13 * * SUN' // 7:00 pm IST Sunday
 const MUTE_KEY = 'tg:muted'
 
@@ -55,7 +57,7 @@ const RAW = 'https://raw.githubusercontent.com/Nathamuni/nathamuni-platform/main
 
 async function loadJson(name, fallback) {
   try {
-    const res = await fetch(`${RAW}/${name}`, { cf: { cacheTtl: 600, cacheEverything: true } })
+    const res = await fetch(`${RAW}/${name}`, { cf: { cacheTtl: 120, cacheEverything: true } })
     return res.ok ? await res.json() : fallback
   } catch {
     return fallback
@@ -124,6 +126,7 @@ export const MENU_COMMANDS = [
   { command: 'ideas', description: '5 AI reel ideas' },
   { command: 'idea', description: 'AI rates your idea' },
   { command: 'caption', description: 'AI captions + hashtags for a video' },
+  { command: 'refresh', description: 'Pull the latest reels and views now' },
   { command: 'dm', description: 'Comment → DM: create, pause, delete' },
   { command: 'cancel', description: 'Stop a guided setup' },
   { command: 'mute', description: 'Pause reminders' },
@@ -339,6 +342,10 @@ export async function handleTelegram(request, env) {
     await send(env, msg.chat.id, await dmCommand(env, msg.text.trim().slice(rawCmdLength(msg.text))))
     return new Response('ok')
   }
+  if (cmd === '/refresh') {
+    await send(env, msg.chat.id, await refreshNow(env))
+    return new Response('ok')
+  }
   if (cmd === '/caption') {
     await send(env, msg.chat.id, await captionFor(env, msg.text.trim().slice(rawCmdLength(msg.text)).trim()))
     return new Response('ok')
@@ -457,7 +464,7 @@ export function scheduledMessage(cron, data, today) {
  * a fine-grained PAT limited to this repo with Actions read/write. On failure, tell the owner —
  * the workflow's fallback schedule still runs later in the day.
  */
-export async function dispatchSync(env) {
+export async function dispatchSync(env, mode = 'full') {
   if (!env.GH_DISPATCH_TOKEN) return console.warn('GH_DISPATCH_TOKEN not set — relying on the fallback schedule')
   const res = await fetch(
     'https://api.github.com/repos/Nathamuni/nathamuni-platform/actions/workflows/instagram-sync.yml/dispatches',
@@ -469,15 +476,31 @@ export async function dispatchSync(env) {
         'user-agent': 'nathamuni-site-worker',
         'content-type': 'application/json',
       },
-      body: JSON.stringify({ ref: 'main' }),
+      body: JSON.stringify(mode === 'full' ? { ref: 'main' } : { ref: 'main', inputs: { mode } }),
     },
   )
-  if (res.status !== 204) {
+  if (res.status === 204) return true
+  {
     console.error('dispatch failed:', res.status, (await res.text()).slice(0, 200))
     if (env.TELEGRAM_BOT_TOKEN && env.TELEGRAM_CHAT_ID) {
-      await send(env, env.TELEGRAM_CHAT_ID, `⚠️ Couldn't start the 8 am sync (GitHub said ${res.status}). The GitHub token may have expired; the backup run will still happen later today.`)
+      const what = mode === 'full' ? 'the 8 am sync' : 'the data refresh'
+      await send(env, env.TELEGRAM_CHAT_ID, `⚠️ Couldn't start ${what} (GitHub said ${res.status}). The GitHub token may have expired; the 8 am run still happens daily.`)
     }
+    return false
   }
+}
+
+/** /refresh: start a light re-sync now (new reels + fresh views), capped per day. */
+export async function refreshNow(env) {
+  if (!env.GH_DISPATCH_TOKEN) return 'Refresh is not set up (GH_DISPATCH_TOKEN missing).'
+  const key = `tg:refresh:${istToday()}`
+  const used = Number((await env.INBOX.get(key)) ?? 0)
+  if (used >= REFRESH_DAILY_CAP) return `Already refreshed ${REFRESH_DAILY_CAP} times today. Data also refreshes at 8 AM and 5 PM.`
+  await env.INBOX.put(key, String(used + 1), { expirationTtl: 2 * 86400 })
+  const ok = await dispatchSync(env, 'refresh')
+  return ok
+    ? '🔄 Refresh started. New reels and views will show in about 10 minutes. Then try /today or /caption again.'
+    : '⚠️ Could not start the refresh. Try again later.'
 }
 
 export async function handleScheduled(controller, env) {
@@ -486,6 +509,7 @@ export async function handleScheduled(controller, env) {
     await ensureWebhook(env).catch(() => {})
     return dispatchSync(env)
   }
+  if (controller.cron === CRON_REFRESH) return dispatchSync(env, 'refresh')
   if (!env.TELEGRAM_BOT_TOKEN || !env.TELEGRAM_CHAT_ID) return
   if (await env.INBOX.get(MUTE_KEY)) return
   const text = scheduledMessage(controller.cron, await loadData(), istToday())

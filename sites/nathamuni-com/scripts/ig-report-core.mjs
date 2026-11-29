@@ -140,7 +140,13 @@ export function buildReport({ videos, insights, history, today }) {
           : null
   }
 
-  return { today, followers, med, alerts, pick, counts, top, recent, watchNote }
+  // The newest posts, whatever their views, so a fresh upload is always visible.
+  const latest = withAge
+    .filter((v) => Number.isFinite(v.views))
+    .sort((a, b) => String(b.publishedAt ?? b.publishedDate).localeCompare(String(a.publishedAt ?? a.publishedDate)))
+    .slice(0, 3)
+
+  return { today, followers, med, alerts, pick, counts, top, recent, latest, watchNote }
 }
 
 export function fmt(n) {
@@ -180,6 +186,17 @@ export function renderTelegram(r) {
   lines.push(`• Time: ${e(BEST_TIME)}`)
   lines.push('• Aim for shares: end with a line people send to a friend')
   lines.push('')
+
+  if (r.latest?.length) {
+    lines.push('<b>🆕 Latest posts</b>')
+    for (const v of r.latest) {
+      const when = v.age === 0 ? 'today' : v.age === 1 ? 'yesterday' : `${v.age}d ago`
+      const vs = r.med.views ? ` (${(v.views / r.med.views).toFixed(1)}× median)` : ''
+      const growing = v.age < RULES.settledAgeDays ? ', still growing' : ''
+      lines.push(`• <a href="${e(v.instagramUrl)}">${e(v.title)}</a>: ${fmt(v.views)} views${vs}, ${when}${growing}`)
+    }
+    lines.push('')
+  }
 
   if (r.top) {
     const t = r.top
@@ -236,11 +253,12 @@ export function renderHelp() {
     '/ideas — 5 AI reel ideas (fresh each morning)',
     '/idea &lt;your idea&gt; — AI rates it + hook + caption',
     '/caption &lt;video details&gt; — top 3 captions + 5 hashtags',
+    '/refresh — pull the latest reels and views now (ready in ~10 min)',
     '/dm new — set up a comment → DM rule step by step (/dm lists them)',
     '/mute · /unmute — pause or resume reminders',
     '/cancel — stop a guided setup · /menu — refresh this command list',
     '',
-    '<i>Data refreshes daily at 8 AM.</i>',
+    '<i>Data refreshes at 8 AM and 5 PM, or on /refresh.</i>',
   ].join('\n')
 }
 

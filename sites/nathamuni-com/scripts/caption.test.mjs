@@ -12,4 +12,10 @@ describe('/caption', () => {
   it('prompt carries the details and niche', () => {
     expect(captionPrompt('ctx', 'protein breakfast')).toContain('protein breakfast')
   })
+  it('puts the video first and forbids borrowing topics from past reels', () => {
+    const p = captionPrompt('TOP REELS: Long hair routine', '5 workout types: mobility, stretches, strength, explosive, cardio')
+    expect(p.indexOf('mobility')).toBeLessThan(p.indexOf('Long hair'))
+    expect(p).toMatch(/Never mention a topic/)
+    expect(p).toMatch(/name them in the caption/)
+  })
 })

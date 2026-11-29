@@ -27,6 +27,13 @@ describe('accountContext', () => {
     expect(c).toContain('WEAKEST')
     expect(ideasPrompt(c, '2026-11-22')).toContain('5 NEW reel ideas')
   })
+  it('lists reels under 2 days old as JUST POSTED instead of hiding them', () => {
+    const fresh = { title: 'Fresh one', instagramUrl: 'https://www.instagram.com/reel/CCC/', publishedDate: '2026-11-22', category: 'Calisthenics & Fitness', views: 3000, reach: 2500, shares: 10, avgWatchTimeMs: 9000 }
+    const c = accountContext([...videos, fresh], transcripts, [], '2026-11-22')
+    expect(c).toContain('JUST POSTED')
+    expect(c).toContain('Fresh one')
+    expect(accountContext(videos, transcripts, [], '2026-11-22')).not.toContain('JUST POSTED')
+  })
 })
 
 describe('renderers', () => {

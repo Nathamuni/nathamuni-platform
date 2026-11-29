@@ -112,3 +112,14 @@ describe('postingWindows', () => {
     expect(w[0]).toMatchObject({ n: 4, median: 10000 })
   })
 })
+
+describe('latest posts', () => {
+  it('shows the newest posts first, including one posted today, marked as still growing', () => {
+    const r = run([{ ...baseline[0], title: 'Posted today', publishedDate: TODAY, views: 900 }])
+    expect(r.latest[0].title).toBe('Posted today')
+    expect(r.latest).toHaveLength(3)
+    const text = renderTelegram(r)
+    expect(text).toContain('🆕 Latest posts')
+    expect(text).toMatch(/Posted today<\/a>: 900 views \(0\.2× median\), today, still growing/)
+  })
+})
