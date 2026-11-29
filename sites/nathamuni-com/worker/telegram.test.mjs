@@ -191,3 +191,36 @@ describe('ensureWebhook', () => {
     vi.unstubAllGlobals()
   })
 })
+
+describe('refresh', () => {
+  const kv = (initial = {}) => {
+    const m = new Map(Object.entries(initial))
+    return { get: async (k) => m.get(k) ?? null, put: async (k, v) => m.set(k, v), delete: async (k) => m.delete(k) }
+  }
+  it('dispatches the workflow in refresh mode', async () => {
+    const { dispatchSync } = await import('./telegram.mjs')
+    const calls = []
+    const orig = globalThis.fetch
+    globalThis.fetch = async (url, init) => (calls.push({ url, init }), new Response(null, { status: 204 }))
+    try {
+      expect(await dispatchSync({ GH_DISPATCH_TOKEN: 't' }, 'refresh')).toBe(true)
+    } finally {
+      globalThis.fetch = orig
+    }
+    expect(JSON.parse(calls[0].init.body)).toEqual({ ref: 'main', inputs: { mode: 'refresh' } })
+  })
+  it('/refresh stops at the daily cap without calling GitHub', async () => {
+    const { refreshNow } = await import('./telegram.mjs')
+    const { istToday } = await import('../scripts/ig-report-core.mjs')
+    const orig = globalThis.fetch
+    let called = false
+    globalThis.fetch = async () => ((called = true), new Response(null, { status: 204 }))
+    try {
+      const out = await refreshNow({ GH_DISPATCH_TOKEN: 't', INBOX: kv({ [`tg:refresh:${istToday()}`]: '3' }) })
+      expect(out).toContain('Already refreshed')
+      expect(called).toBe(false)
+    } finally {
+      globalThis.fetch = orig
+    }
+  })
+})

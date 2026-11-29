@@ -14,6 +14,12 @@ export function accountContext(videos, transcripts, history, today) {
     .filter((v) => v.publishedDate && Number.isFinite(v.views))
     .map((v) => ({ ...v, age: ageDays(v.publishedDate, today) }))
     .filter((v) => v.age >= 2 && v.age <= 120)
+  // Posted in the last 2 days: views still growing, so kept out of medians but shown to the model.
+  const fresh = videos
+    .filter((v) => v.publishedDate && Number.isFinite(v.views))
+    .map((v) => ({ ...v, age: ageDays(v.publishedDate, today) }))
+    .filter((v) => v.age >= 0 && v.age < 2)
+    .sort((a, b) => a.age - b.age)
   const shareRate = (v) => (v.reach ? v.shares / v.reach : 0)
   const line = (v) => {
     const t = transcripts[sc(v.instagramUrl)]
@@ -44,7 +50,10 @@ MOST SHARED (others):
 ${shared.map(line).join('\n')}
 
 WEAKEST:
-${weak.map(line).join('\n')}`
+${weak.map(line).join('\n')}${fresh.length ? `
+
+JUST POSTED (under 2 days old, views still growing):
+${fresh.map(line).join('\n')}` : ''}`
 }
 
 export const IDEAS_SCHEMA = {
@@ -129,22 +138,26 @@ export const CAPTION_SCHEMA = {
 }
 
 export function captionPrompt(context, details) {
-  return `You write Instagram captions for this Tamil fitness creator (Chennai, diet, workout, Tamil calisthenics). Match his voice: Tamil + English (Tanglish), plain, punchy, no corporate tone.
+  return `You write Instagram captions for ONE specific video by this Tamil fitness creator. Match his voice: Tamil + English (Tanglish), plain, punchy, no corporate tone.
 
+THE VIDEO (this is the only subject of the captions):
+"""${details.slice(0, 1200)}"""
+
+Background on the account, ONLY to copy his voice and what makes people share. Do NOT borrow its topics:
 ${context}
 
-Details of the video he is posting:
-"""${details.slice(0, 800)}"""
-
-- captions: exactly 3 different captions, best first. Each under 220 characters: a strong hook line, then one line of value or a call to action (save / share / comment). Vary the angle (curiosity, relatable, direct). Emojis sparingly.
-- hashtags: exactly 5, without the # sign. Mix 1-2 trending fitness tags with niche ones that fit THIS video (Chennai, Tamil, diet, calisthenics, workout). No banned or spammy tags.`
+Rules:
+- Every caption is about THE VIDEO above. Never mention a topic, place, problem or product from the background (for example hair, scalp, oil, water, a past challenge) unless THE VIDEO mentions it.
+- If THE VIDEO lists steps, types or items, name them in the caption (short, in the same order), e.g. "1. Mobility 2. Stretches ...".
+- captions: exactly 3 different captions, best first. Each under 400 characters: a hook line about the video, the key points of the video, then one call to action (save / share / comment / tag a friend). Vary the angle (curiosity, relatable, direct). Emojis sparingly.
+- hashtags: exactly 5, without the # sign. They must fit THIS video's subject. Mix 1-2 broad fitness tags with niche Tamil / Chennai ones. No banned or spammy tags.`
 }
 
 export function renderCaptions(r, details) {
   const caps = (r.captions ?? []).slice(0, 3)
   const tags = (r.hashtags ?? []).slice(0, 5).map((h) => '#' + escapeHtml(String(h).replace(/^#/, '').replace(/\s+/g, '')))
   return [
-    `<b>✍️ Captions</b> <i>${escapeHtml(details.slice(0, 60))}</i>`,
+    `<b>✍️ Captions</b> <i>${escapeHtml(details.length > 120 ? details.slice(0, 119) + '…' : details)}</i>`,
     ...caps.flatMap((c, i) => ['', `<b>${i + 1}.</b> ${escapeHtml(c)}`]),
     '',
     `#️⃣ ${tags.join(' ')}`,
