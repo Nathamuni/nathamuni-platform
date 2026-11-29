@@ -47,7 +47,6 @@ import { dmHandle } from './dmui.mjs'
 
 // Cron schedules (UTC) — must match "triggers.crons" in wrangler.jsonc.
 export const CRON_MORNING = '30 2 * * *' // 8:00 am IST daily — starts the GitHub sync
-export const CRON_REFRESH = '30 11 * * *' // 5:00 pm IST daily — light re-sync before the nudge
 export const CRON_EVENING = '15 12 * * *' // 5:45 pm IST daily
 const REFRESH_DAILY_CAP = 3 // on-demand /refresh runs per day (Instagram + GitHub rate limits)
 export const CRON_WEEKLY = '30 13 * * SUN' // 7:00 pm IST Sunday
@@ -509,7 +508,8 @@ export async function handleScheduled(controller, env) {
     await ensureWebhook(env).catch(() => {})
     return dispatchSync(env)
   }
-  if (controller.cron === CRON_REFRESH) return dispatchSync(env, 'refresh')
+  // The account is at its cron limit, so the evening tick also starts a light re-sync.
+  if (controller.cron === CRON_EVENING) await dispatchSync(env, 'refresh').catch(() => {})
   if (!env.TELEGRAM_BOT_TOKEN || !env.TELEGRAM_CHAT_ID) return
   if (await env.INBOX.get(MUTE_KEY)) return
   const text = scheduledMessage(controller.cron, await loadData(), istToday())
