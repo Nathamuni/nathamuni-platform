@@ -2623,6 +2623,11 @@ html[data-theme] .pg-head-stat.is-link:hover .pg-head-stat-label {
     border-bottom-left-radius: 0.4rem;
   }
 
+  /* ---- who it is for ---- */
+  .diet-audience {
+    @apply mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4;
+  }
+
   /* ---- what's new + versions ---- */
   .diet-two {
     @apply grid gap-5 md:grid-cols-2 items-start;

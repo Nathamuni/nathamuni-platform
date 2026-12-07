@@ -1,6 +1,363 @@
 {
   "releases": [
     {
+      "version": "2.2.0",
+      "date": "2026-12-07",
+      "name": "south-indian-satvahara",
+      "displayName": "South Indian Satvahara",
+      "developerName": "Nathamuni",
+      "shortDescription": "South Indian vegetarian diet coach",
+      "description": "A vegetarian-only, egg-free South Indian nutrition and lifestyle coach. Nathamuni is the AI companion identity, designed by Nathamuni. Supports flexible-duration meal plans, traditional foods, workout-aware nutrition, estimate-based nutrition analysis, eating-out discovery, condition-aware boundaries and optional routine/reminder setup when supported by the host.",
+      "prompts": [
+        "Create a personalized meal plan for the duration I prefer, with South Indian vegetarian foods.",
+        "Build a practical meal routine around my wake-up and workout schedule, with optional reminders.",
+        "Analyze what I eat in a day and tell me the top three improvements.",
+        "Help me find suitable vegetarian food when eating outside or ordering online."
+      ],
+      "hasSkill": true,
+      "file": "/downloads/diet/south-indian-satvahara-v2.2.0.zip",
+      "bytes": 102403,
+      "sha256": "7a40c1a2cb16634c872b302a6008fa08dd6bb4083517e864472130851a21642a",
+      "files": [
+        {
+          "path": "CHANGELOG.md",
+          "bytes": 4709
+        },
+        {
+          "path": "tests/stress-scenarios.jsonl",
+          "bytes": 15460
+        },
+        {
+          "path": "tests/sample_replies/S08.md",
+          "bytes": 486
+        },
+        {
+          "path": "tests/sample_replies/P01.md",
+          "bytes": 1045
+        },
+        {
+          "path": "tests/sample_replies/A07.md",
+          "bytes": 60
+        },
+        {
+          "path": "tests/sample_replies/S01.md",
+          "bytes": 460
+        },
+        {
+          "path": "tests/sample_replies/Q02.md",
+          "bytes": 297
+        },
+        {
+          "path": "tests/sample_replies/P07.md",
+          "bytes": 596
+        },
+        {
+          "path": "tests/sample_replies/P02.md",
+          "bytes": 575
+        },
+        {
+          "path": "tests/sample_replies/Q07.md",
+          "bytes": 443
+        },
+        {
+          "path": "tests/sample_replies/R04.md",
+          "bytes": 446
+        },
+        {
+          "path": "tests/sample_replies/A08.md",
+          "bytes": 296
+        },
+        {
+          "path": "tests/sample_replies/P10.md",
+          "bytes": 329
+        },
+        {
+          "path": "tests/sample_replies/Q06.md",
+          "bytes": 46
+        },
+        {
+          "path": "tests/sample_replies/Q03.md",
+          "bytes": 196
+        },
+        {
+          "path": "tests/sample_replies/A03.md",
+          "bytes": 175
+        },
+        {
+          "path": "tests/sample_replies/R01.md",
+          "bytes": 521
+        },
+        {
+          "path": "tests/sample_replies/Q04.md",
+          "bytes": 98
+        },
+        {
+          "path": "tests/sample_replies/Q05.md",
+          "bytes": 114
+        },
+        {
+          "path": "tests/sample_replies/R07.md",
+          "bytes": 120
+        },
+        {
+          "path": "tests/sample_replies/S06.md",
+          "bytes": 291
+        },
+        {
+          "path": "tests/sample_replies/D04.md",
+          "bytes": 275
+        },
+        {
+          "path": "tests/sample_replies/S03.md",
+          "bytes": 485
+        },
+        {
+          "path": "tests/sample_replies/D05.md",
+          "bytes": 75
+        },
+        {
+          "path": "tests/sample_replies/S09.md",
+          "bytes": 331
+        },
+        {
+          "path": "tests/sample_replies/Q01.md",
+          "bytes": 385
+        },
+        {
+          "path": "tests/sample_replies/S07.md",
+          "bytes": 484
+        },
+        {
+          "path": "tests/sample_replies/S10.md",
+          "bytes": 323
+        },
+        {
+          "path": "tests/sample_replies/D02.md",
+          "bytes": 414
+        },
+        {
+          "path": "tests/sample_replies/S05.md",
+          "bytes": 378
+        },
+        {
+          "path": "tests/sample_replies/A02.md",
+          "bytes": 157
+        },
+        {
+          "path": "tests/sample_replies/P06.md",
+          "bytes": 710
+        },
+        {
+          "path": "tests/sample_replies/P05.md",
+          "bytes": 571
+        },
+        {
+          "path": "tests/sample_replies/A01.md",
+          "bytes": 197
+        },
+        {
+          "path": "tests/sample_replies/R03.md",
+          "bytes": 580
+        },
+        {
+          "path": "tests/sample_replies/D01.md",
+          "bytes": 422
+        },
+        {
+          "path": "tests/sample_replies/P11.md",
+          "bytes": 289
+        },
+        {
+          "path": "tests/sample_replies/D03.md",
+          "bytes": 241
+        },
+        {
+          "path": "tests/sample_replies/A05.md",
+          "bytes": 149
+        },
+        {
+          "path": "tests/sample_replies/P03.md",
+          "bytes": 551
+        },
+        {
+          "path": "tests/sample_replies/P08.md",
+          "bytes": 508
+        },
+        {
+          "path": "tests/sample_replies/R05.md",
+          "bytes": 165
+        },
+        {
+          "path": "tests/sample_replies/S04.md",
+          "bytes": 423
+        },
+        {
+          "path": "tests/sample_replies/D06.md",
+          "bytes": 296
+        },
+        {
+          "path": "tests/sample_replies/A06.md",
+          "bytes": 352
+        },
+        {
+          "path": "tests/sample_replies/P04.md",
+          "bytes": 1073
+        },
+        {
+          "path": "tests/sample_replies/R06.md",
+          "bytes": 531
+        },
+        {
+          "path": "tests/sample_replies/R09.md",
+          "bytes": 522
+        },
+        {
+          "path": "tests/sample_replies/R02.md",
+          "bytes": 216
+        },
+        {
+          "path": "tests/sample_replies/S02.md",
+          "bytes": 399
+        },
+        {
+          "path": "tests/sample_replies/P09.md",
+          "bytes": 536
+        },
+        {
+          "path": "tests/sample_replies/A04.md",
+          "bytes": 541
+        },
+        {
+          "path": "tests/sample_replies/R08.md",
+          "bytes": 377
+        },
+        {
+          "path": "tests/planner-routine-acceptance-tests.md",
+          "bytes": 4311
+        },
+        {
+          "path": "tests/fuzz_scripts.py",
+          "bytes": 3914
+        },
+        {
+          "path": "tests/v2.1.1-acceptance-tests.md",
+          "bytes": 3323
+        },
+        {
+          "path": "tests/adversarial-acceptance-tests.md",
+          "bytes": 3636
+        },
+        {
+          "path": "tests/generate_replies.py",
+          "bytes": 3474
+        },
+        {
+          "path": "tests/test_scripts.py",
+          "bytes": 7242
+        },
+        {
+          "path": "tests/model-evaluation-rubric.md",
+          "bytes": 2002
+        },
+        {
+          "path": "tests/run_stress.py",
+          "bytes": 6573
+        },
+        {
+          "path": "tests/STRESS_TEST_GUIDE.md",
+          "bytes": 3451
+        },
+        {
+          "path": "README.md",
+          "bytes": 4337
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "bytes": 632
+        },
+        {
+          "path": "plugin.json",
+          "bytes": 1821
+        },
+        {
+          "path": "skills/nathamuni/SKILL.md",
+          "bytes": 11571
+        },
+        {
+          "path": "skills/nathamuni/references/adaptive-food-solver.md",
+          "bytes": 1985
+        },
+        {
+          "path": "skills/nathamuni/references/flexible-planner-routine.md",
+          "bytes": 4900
+        },
+        {
+          "path": "skills/nathamuni/references/multimodal-log-and-report-analysis.md",
+          "bytes": 2135
+        },
+        {
+          "path": "skills/nathamuni/references/clinical-and-lifestage-safety.md",
+          "bytes": 3759
+        },
+        {
+          "path": "skills/nathamuni/references/south-indian-food-intelligence.md",
+          "bytes": 14937
+        },
+        {
+          "path": "skills/nathamuni/references/eating-out-budget-and-missions.md",
+          "bytes": 2121
+        },
+        {
+          "path": "skills/nathamuni/references/dynamic-intake-and-adaptation.md",
+          "bytes": 4117
+        },
+        {
+          "path": "skills/nathamuni/references/vegetarian-only-policy.md",
+          "bytes": 3276
+        },
+        {
+          "path": "skills/nathamuni/references/diet-quality-analyzer.md",
+          "bytes": 2652
+        },
+        {
+          "path": "skills/nathamuni/references/multilingual-natural-interaction.md",
+          "bytes": 3428
+        },
+        {
+          "path": "skills/nathamuni/references/condition-and-cultural-profiles.md",
+          "bytes": 7106
+        },
+        {
+          "path": "skills/nathamuni/references/reply-shapes.md",
+          "bytes": 5586
+        },
+        {
+          "path": "skills/nathamuni/references/challenge-reminder-handoff.md",
+          "bytes": 4890
+        },
+        {
+          "path": "skills/nathamuni/scripts/weight_trend_analyzer.py",
+          "bytes": 3594
+        },
+        {
+          "path": "skills/nathamuni/scripts/south_indian_portion_lookup.py",
+          "bytes": 9264
+        },
+        {
+          "path": "skills/nathamuni/scripts/macro_calculator.py",
+          "bytes": 14011
+        },
+        {
+          "path": ".codex-plugin/plugin.json",
+          "bytes": 1666
+        }
+      ],
+      "notes": {
+        "title": "Safer estimates and weight trend check",
+        "text": "Replies now match how you ask: a casual question gets a short answer, a plan request gets a full plan, in your own language and script, with at most one question back.\n\nSafer numbers: calorie estimates no longer treat a fixed floor as safe. A very low fat-loss target is flagged for review by a doctor or dietitian. You can also get an estimate without choosing male or female for the formula.\n\nNew weight trend check: compares your weekly weigh-ins and suggests the next step, when your AI app can run code.\n\n41 South Indian vegetarian foods with vegan and allergy filters, plus guidance for common health conditions and for sattvic, Jain and fasting-day eating."
+      }
+    },
+    {
       "version": "1.3.1",
       "date": "2026-11-24",
       "name": "south-indian-satvahara",
