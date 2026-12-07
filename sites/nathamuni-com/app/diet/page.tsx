@@ -44,6 +44,26 @@ function Notes({ notes }: { notes: DietRelease["notes"] }) {
   );
 }
 
+/** Who the coach is for. Each line is a feature the plugin's README states. */
+const AUDIENCES = [
+  {
+    title: "South Indian home food",
+    text: "Plans built on idli, sambar, kootu, poriyal and millets. 41 foods with portion estimates.",
+  },
+  {
+    title: "Gym and fitness on veg",
+    text: "Muscle gain, fat loss or recomposition, with protein targets from vegetarian food. For adults.",
+  },
+  {
+    title: "Health conditions",
+    text: "Careful food guidance for diabetes, PCOS, thyroid, anaemia, cholesterol and BP. Not medical advice.",
+  },
+  {
+    title: "Your own language",
+    text: "Ask in Tamil, Tanglish, Telugu, Kannada, Malayalam, Hindi or English.",
+  },
+];
+
 function EmptyState() {
   return (
     <section className="section diet-page" data-testid="diet-page">
@@ -89,14 +109,10 @@ export default function DietPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      {latest.version === "1.3.1" && (
-        <aside className="diet-update" data-testid="diet-update" aria-label="What is new in v1.3.1">
-          <strong className="diet-update-tag">New in v1.3.1</strong>
-          <p>
-            Gives a real diet only when it has enough information. If it has to assume something
-            (what you eat, your routine), it says so. Strictly vegetarian and egg-free: no
-            non-veg suggestion, even when you ask for conflicting things.
-          </p>
+      {latest.notes?.title && (
+        <aside className="diet-update" data-testid="diet-update" aria-label={`What is new in v${latest.version}`}>
+          <strong className="diet-update-tag">New in v{latest.version}</strong>
+          <p>{latest.notes.title}</p>
         </aside>
       )}
 
@@ -165,6 +181,19 @@ export default function DietPage() {
           </div>
         </aside>
       </header>
+
+      <div className="diet-block">
+        <h2 className="diet-h2">Made for vegetarians like you</h2>
+        <p className="diet-sub">Strictly vegetarian and egg-free. Vegan works too.</p>
+        <ul className="diet-audience" data-testid="diet-audience">
+          {AUDIENCES.map((a) => (
+            <li key={a.title} className="diet-card">
+              <h3 className="diet-h3">{a.title}</h3>
+              <p className="diet-muted">{a.text}</p>
+            </li>
+          ))}
+        </ul>
+      </div>
 
       <div className="diet-block diet-install" id="install">
         <h2 className="diet-h2">Install it, step by step</h2>
