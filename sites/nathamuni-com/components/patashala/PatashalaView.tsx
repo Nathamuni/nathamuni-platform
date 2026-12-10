@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { mapsUrl, whatsappUrl, type Patashala } from '@/lib/patashala'
 import { Badge } from './Badge'
+import { Disclaimer } from './Disclaimer'
 
 export function PatashalaView() {
   const [item, setItem] = useState<Patashala | null>(null)
@@ -58,6 +59,8 @@ export function PatashalaView() {
         {item.students ? ` · ${item.students} students` : ''}
       </p>
 
+      <Disclaimer />
+
       <div className="pt-actions">
         <a className="pt-btn is-primary" href={`tel:${item.phone}`}>Call</a>
         <a className="pt-btn" href={whatsappUrl(item)} target="_blank" rel="noopener noreferrer">WhatsApp</a>
@@ -73,10 +76,7 @@ export function PatashalaView() {
       <h2 className="pt-h2">Contact</h2>
       <p className="pt-words">{`${item.contact_name}\n${item.phone}\n${item.address}`}</p>
 
-      <p className="pt-note">
-        {item.verified ? '' : 'This entry has not been checked yet. '}
-        Speak to the pathashala before giving anything. This site does not collect money.
-      </p>
+      {!item.verified && <p className="pt-note">This entry has not been checked yet.</p>}
       <button type="button" className="pt-report" onClick={report}>Report this entry</button>
       <p role="status" className="pt-note">{note}</p>
     </article>
