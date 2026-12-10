@@ -6,6 +6,13 @@ import { useState } from 'react'
 
 const TURNSTILE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY
 
+const EXAMPLES = [
+  'A doctor visit once in 2 weeks',
+  '50 kg rice every month',
+  'Warm blankets for 20 students before winter',
+  'Someone to repair the roof of the study hall',
+]
+
 const FIELDS = [
   { name: 'name', label: 'Pathashala name', max: 120, auto: 'organization' },
   { name: 'contact', label: 'Contact person', max: 80, auto: 'name' },
@@ -87,13 +94,19 @@ export function PostForm() {
         <span className="pt-meta" role="status">{pinNote || 'Optional. Press this while at the pathashala.'}</span>
       </div>
       <label>
-        <span>Number of students (optional)</span>
-        <input className="pt-input" name="students" type="number" inputMode="numeric" min={1} max={5000} />
+        <span>Number of students</span>
+        <input className="pt-input" name="students" type="number" inputMode="numeric" min={1} max={5000} required />
       </label>
 
       <fieldset className="pt-fieldset">
         <legend className="pt-h2">What do you need?</legend>
         <p className="pt-meta">Write in your own words, in any language. It is shown exactly as you type it.</p>
+        <div className="pt-meta">
+          For example:
+          <ul className="pt-examples">
+            {EXAMPLES.map((example) => <li key={example}>{example}</li>)}
+          </ul>
+        </div>
         {needs.map((value, i) => (
           <div key={i} className="pt-need-row">
             <textarea
@@ -101,7 +114,7 @@ export function PostForm() {
               rows={3}
               maxLength={600}
               aria-label={`Need ${i + 1}`}
-              placeholder={i === 0 ? 'e.g. 50 kg rice every month for 20 students' : 'Another need'}
+              placeholder={`e.g. ${EXAMPLES[i % EXAMPLES.length]}`}
               value={value}
               required={i === 0}
               onChange={(e) => setNeeds(needs.map((n, j) => (j === i ? e.target.value : n)))}
