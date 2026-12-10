@@ -127,6 +127,7 @@ export const MENU_COMMANDS = [
   { command: 'caption', description: 'AI captions + hashtags for a video' },
   { command: 'refresh', description: 'Pull the latest reels and views now' },
   { command: 'dm', description: 'Comment → DM: create, pause, delete' },
+  { command: 'patashala', description: 'Patashala posts: verify or hide' },
   { command: 'cancel', description: 'Stop a guided setup' },
   { command: 'mute', description: 'Pause reminders' },
   { command: 'unmute', description: 'Resume reminders' },
@@ -335,6 +336,10 @@ export async function handleTelegram(request, env) {
       (menuOk ? '✅ Command menu updated. Close and reopen the chat if the “/” list looks old.' : '⚠️ Could not update the menu.') +
         (hook.ok ? `\n✅ Buttons enabled (before: ${hook.before}${hook.lastError ? `; last error: ${esc(hook.lastError)}` : ''}).` : '\n⚠️ Could not check the button setting.'),
     )
+    return new Response('ok')
+  }
+  if (cmd === '/patashala') {
+    await send(env, msg.chat.id, await patashalaCommand(env, msg.text.trim().slice(rawCmdLength(msg.text))))
     return new Response('ok')
   }
   if (cmd === '/dm') {

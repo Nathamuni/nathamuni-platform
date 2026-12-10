@@ -163,7 +163,7 @@ export async function handleDietFile(request, env) {
   return new Response(res.body, { status: res.status, headers })
 }
 
-async function turnstileOk(secret, token, ip) {
+export async function turnstileOk(secret, token, ip) {
   if (typeof token !== 'string' || !token) return false
   try {
     const res = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {

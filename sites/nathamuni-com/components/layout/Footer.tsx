@@ -26,6 +26,7 @@ const READ_LINKS: FooterLink[] = [
 const MORE_LINKS: FooterLink[] = [
   { href: '/projects', label: 'Projects' },
   { href: '/stats', label: 'Stats' },
+  { href: '/patashala', label: 'Pathashala needs' },
   { href: '/ask', label: 'Ask' },
   { href: '/privacy', label: 'Privacy' },
 ]
