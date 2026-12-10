@@ -8,6 +8,7 @@
  */
 
 import { normalisePhone, turnstileOk } from './diet.mjs'
+import { ROLES } from '../lib/patashala-form.mjs'
 
 export const PATASHALA_PATH = '/api/patashala'
 export const POSTS_PER_IP_HOURLY = 3
@@ -17,7 +18,7 @@ export const MAX_NEEDS = 15
 const NEED_MAX = 600
 const DAY_MS = 86_400_000
 
-const PUBLIC_COLUMNS = 'id, at, name, contact_name, phone, place, address, lat, lng, students, needs, verified'
+const PUBLIC_COLUMNS = 'id, at, name, contact_name, contact_role, phone, office_phone, place, address, lat, lng, students, needs, verified'
 
 const json = (obj, status = 200) => Response.json(obj, { status, headers: { 'cache-control': 'no-store' } })
 
@@ -40,10 +41,20 @@ export function cleanPost(body) {
   if (!name) return fail('name', 'Please enter the pathashala name (up to 120 characters).')
   const contact = text(body?.contact, 80)
   if (!contact) return fail('contact', 'Please enter the contact person.')
-  const phone = normalisePhone(body?.phone, '91')
-  if (!phone) return fail('phone', 'Please enter a valid 10 digit Indian mobile number.')
-  const place = text(body?.place, 80)
-  if (!place) return fail('place', 'Please enter the town and district.')
+  const role = ROLES.includes(body?.role) ? body.role : null
+  if (!role) return fail('role', 'Please choose who the contact person is.')
+  const phone = normalisePhone(body?.phone, body?.country)
+  if (!phone) return fail('phone', 'Please enter a valid personal mobile number for the selected country.')
+  let officePhone = null
+  if (String(body?.officePhone ?? '').trim()) {
+    officePhone = normalisePhone(body.officePhone, body?.officeCountry)
+    if (!officePhone) return fail('officePhone', 'Please check the pathashala number, or leave it empty.')
+  }
+  const town = text(body?.town, 80)
+  if (!town) return fail('town', 'Please enter the town or village.')
+  const district = text(body?.district, 60)
+  if (!district) return fail('district', 'Please enter the district.')
+  const place = `${town}, ${district}`
   const address = text(body?.address, 400)
   if (!address) return fail('address', 'Please enter the full address.')
   const students = Number(body?.students)
@@ -60,7 +71,7 @@ export function cleanPost(body) {
   const hasPin = lat !== null && lng !== null
   return {
     post: {
-      name, contact_name: contact, phone, place, address, students, needs: filled,
+      name, contact_name: contact, contact_role: role, phone, office_phone: officePhone, place, address, students, needs: filled,
       lat: hasPin ? lat : null, lng: hasPin ? lng : null,
     },
   }
@@ -152,13 +163,14 @@ export async function handlePatashala(request, env, ctx) {
   const id = crypto.randomUUID().slice(0, 8)
   const expires = new Date(Date.now() + LIVE_DAYS * DAY_MS).toISOString()
   await env.DB.prepare(
-    'INSERT INTO patashala (id, at, expires_at, name, contact_name, phone, place, address, lat, lng, students, needs, ip_hash) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)'
+    'INSERT INTO patashala (id, at, expires_at, name, contact_name, phone, place, address, lat, lng, students, needs, ip_hash, contact_role, office_phone) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)'
   )
-    .bind(id, now, expires, post.name, post.contact_name, post.phone, post.place, post.address, post.lat, post.lng, post.students, JSON.stringify(post.needs), ipH)
+    .bind(id, now, expires, post.name, post.contact_name, post.phone, post.place, post.address, post.lat, post.lng, post.students, JSON.stringify(post.needs), ipH, post.contact_role, post.office_phone)
     .run()
   await later(tellOwner(env, [
     `🪔 New patashala post (live now): ${post.name}, ${post.place}`,
-    `${post.contact_name} ${post.phone}`,
+    `${post.contact_name} (${post.contact_role}) ${post.phone}`,
+    ...(post.office_phone ? [`Pathashala: ${post.office_phone}`] : []),
     '',
     ...post.needs.map((n) => `• ${n}`),
     '',

@@ -70,11 +70,24 @@ export function PatashalaView() {
 
       <h2 className="pt-h2">What they need</h2>
       <ol className="pt-needs">
-        {item.needs.map((n, i) => <li key={i} className="pt-need">{n}</li>)}
+        {item.needs.map((n, i) => (
+          <li key={i} className="pt-need-row">
+            <span className="pt-num" aria-hidden="true">{i + 1}</span>
+            <p className="pt-need pt-need-body">{n}</p>
+          </li>
+        ))}
       </ol>
 
       <h2 className="pt-h2">Contact</h2>
-      <p className="pt-words">{`${item.contact_name}\n${item.phone}\n${item.address}`}</p>
+      <p className="pt-words">
+        {[
+          item.contact_role ? `${item.contact_name}, ${item.contact_role}` : item.contact_name,
+          `Personal: ${item.phone}`,
+          ...(item.office_phone ? [`Pathashala: ${item.office_phone}`] : []),
+          item.address,
+        ].join('\n')}
+      </p>
+      {item.office_phone && <a className="pt-btn" href={`tel:${item.office_phone}`}>Call the pathashala</a>}
 
       {!item.verified && <p className="pt-note">This entry has not been checked yet.</p>}
       <button type="button" className="pt-report" onClick={report}>Report this entry</button>
