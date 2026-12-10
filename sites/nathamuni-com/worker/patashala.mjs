@@ -41,10 +41,13 @@ export function cleanPost(body) {
   if (!name) return fail('name', 'Please enter the pathashala name (up to 120 characters).')
   const contact = text(body?.contact, 80)
   if (!contact) return fail('contact', 'Please enter the contact person.')
-  const role = ROLES.includes(body?.role) ? body.role : null
-  if (!role) return fail('role', 'Please choose who the contact person is.')
+  const picked = ROLES.includes(body?.role) ? body.role : null
+  const role = picked === 'Other' ? text(body?.roleOther, 60) : picked
+  if (!role) return fail('role', 'Please say who the contact person is.')
   const phone = normalisePhone(body?.phone, body?.country)
   if (!phone) return fail('phone', 'Please enter a valid personal mobile number for the selected country.')
+  const pincode = String(body?.pincode ?? '').trim()
+  if (!/^\d{6}$/.test(pincode)) return fail('pincode', 'Please enter the 6 digit PIN code.')
   let officePhone = null
   if (String(body?.officePhone ?? '').trim()) {
     officePhone = normalisePhone(body.officePhone, body?.officeCountry)
@@ -71,7 +74,7 @@ export function cleanPost(body) {
   const hasPin = lat !== null && lng !== null
   return {
     post: {
-      name, contact_name: contact, contact_role: role, phone, office_phone: officePhone, place, address, students, needs: filled,
+      name, contact_name: contact, contact_role: role, phone, office_phone: officePhone, place, address: `${address} - ${pincode}`, students, needs: filled,
       lat: hasPin ? lat : null, lng: hasPin ? lng : null,
     },
   }
