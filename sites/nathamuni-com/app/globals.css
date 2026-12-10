@@ -2829,6 +2829,14 @@ html[data-motion='still'] .diet-step::before {
     background: var(--surface-glass);
     border: 1px solid var(--border-subtle);
   }
+  .pt-disclaimer {
+    @apply flex flex-col gap-2 self-stretch my-5 p-4 text-sm leading-relaxed;
+    color: var(--text-primary);
+    background: rgb(251 191 36 / 0.08);
+    border: 1px solid rgb(251 191 36 / 0.45);
+    border-radius: var(--radius-md);
+  }
+  .pt-disclaimer strong { color: var(--color-amber-tint); }
   .pt-examples { @apply mt-1 list-disc pl-5; }
   .pt-fieldset { @apply flex flex-col gap-3; }
   .pt-need-row { @apply flex flex-col items-end; }
