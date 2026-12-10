@@ -46,11 +46,8 @@ export function cleanPost(body) {
   if (!place) return fail('place', 'Please enter the town and district.')
   const address = text(body?.address, 400)
   if (!address) return fail('address', 'Please enter the full address.')
-  let students = null
-  if (body?.students !== undefined && body.students !== '') {
-    students = Number(body.students)
-    if (!Number.isInteger(students) || students < 1 || students > 5000) return fail('students', 'Students must be a number from 1 to 5000.')
-  }
+  const students = Number(body?.students)
+  if (!Number.isInteger(students) || students < 1 || students > 5000) return fail('students', 'Please enter the number of students (1 to 5000).')
   const raw = Array.isArray(body?.needs) ? body.needs : []
   const needs = raw.map((n) => text(n, NEED_MAX))
   if (needs.includes(null)) return fail('needs', `Each need can be up to ${NEED_MAX} characters.`)

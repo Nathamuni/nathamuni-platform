@@ -2829,6 +2829,7 @@ html[data-motion='still'] .diet-step::before {
     background: var(--surface-glass);
     border: 1px solid var(--border-subtle);
   }
+  .pt-examples { @apply mt-1 list-disc pl-5; }
   .pt-fieldset { @apply flex flex-col gap-3; }
   .pt-need-row { @apply flex flex-col items-end; }
   .pt-row { @apply flex flex-wrap items-center gap-3; }

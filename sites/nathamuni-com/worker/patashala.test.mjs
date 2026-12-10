@@ -3,7 +3,7 @@ import { cleanPost, handlePatashala, patashalaCommand } from './patashala.mjs'
 
 const good = {
   name: 'Sri Veda Pathashala', contact: 'Raman', phone: '98765 43210', place: 'Kumbakonam, Thanjavur',
-  address: '1 North Street', needs: ['  50 kg அரிசி  \nevery month ', ''], consent: true,
+  address: '1 North Street', students: '12', needs: ['  50 kg அரிசி  \nevery month ', ''], consent: true,
 }
 
 describe('cleanPost', () => {
@@ -15,6 +15,7 @@ describe('cleanPost', () => {
     ['phone', { phone: '12345' }],
     ['consent', { consent: false }],
     ['students', { students: '-2' }],
+    ['students', { students: '' }],
     ['needs', { needs: ['x'.repeat(601)] }],
   ])('rejects a bad %s', (field, change) => {
     expect(cleanPost({ ...good, ...change }).field).toBe(field)
