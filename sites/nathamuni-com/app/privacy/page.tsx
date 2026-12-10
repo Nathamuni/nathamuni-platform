@@ -33,7 +33,8 @@ export default function PrivacyPage() {
               <strong className="text-white/90">Pathashala needs.</strong> What you submit on the
               pathashala form (name, contact person, mobile number, address, location if shared and
               the needs) is shown publicly. It stops showing after 60 days, and can be removed on
-              request. A hashed form of your IP address is kept to limit spam.
+              request. If you press &ldquo;Use my current location&rdquo;, your coordinates are sent to OpenStreetMap to
+              look up the address, and a typed PIN code is sent to India Post&apos;s lookup service. A hashed form of your IP address is kept to limit spam.
             </li>
             <li>
               <strong className="text-white/90">Optional accounts.</strong> If you choose to
