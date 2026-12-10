@@ -12,6 +12,7 @@ const NAV_LINKS = [
   { href: '/courses', label: 'Courses' },
   { href: '/sessions', label: 'Sessions' },
   { href: '/blog', label: 'Blog' },
+  { href: '/patashala', label: 'Pathashala' },
   { href: '/pulse', label: 'Pulse' },
   { href: '/ask', label: 'Ask' },
 ]
@@ -49,6 +50,8 @@ const TAB_ICONS: Record<string, React.ReactNode> = {
   moments: <TabSvg d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" extra={<circle cx="12" cy="12" r="3.2" />} />,
   // Neural-network glyph for Pulse: connected nodes.
   pulse: <TabSvg d="M6 5.5 12 9m0 0 6-3.5M12 9v6m0 0-5 3m5-3 5 3" extra={<><circle cx="6" cy="5.5" r="2" /><circle cx="18" cy="5.5" r="2" /><circle cx="12" cy="9" r="2" /><circle cx="7" cy="18" r="2" /><circle cx="17" cy="18" r="2" /></>} />,
+  // Open book, for the pathashala needs page.
+  pathashala: <TabSvg d="M12 7c-2-1.7-4.8-2.2-8-1.5V18c3.2-.7 6-.2 8 1.5 2-1.7 4.8-2.2 8-1.5V5.5C16.8 4.8 14 5.3 12 7Z" extra={<path d="M12 7v12.5" />} />,
   about: <TabSvg d="M20 21a8 8 0 0 0-16 0" extra={<circle cx="12" cy="8" r="4.2" />} />,
 }
 
@@ -57,6 +60,7 @@ const TAB_LINKS = [
   { href: '/', label: 'Home', icon: TAB_ICONS.home },
   { href: '/videos', label: 'Videos', icon: TAB_ICONS.videos },
   { href: '/moments', label: 'Moments', icon: TAB_ICONS.moments },
+  { href: '/patashala', label: 'Pathashala', icon: TAB_ICONS.pathashala },
   { href: '/pulse', label: 'Pulse', icon: TAB_ICONS.pulse },
   { href: '/about', label: 'About', icon: TAB_ICONS.about },
 ]

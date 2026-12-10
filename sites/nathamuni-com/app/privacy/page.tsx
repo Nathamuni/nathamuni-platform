@@ -30,6 +30,12 @@ export default function PrivacyPage() {
           </p>
           <ul className="list-disc pl-5 space-y-1.5">
             <li>
+              <strong className="text-white/90">Pathashala needs.</strong> What you submit on the
+              pathashala form (name, contact person, mobile number, address, location if shared and
+              the needs) is shown publicly. It stops showing after 60 days, and can be removed on
+              request. A hashed form of your IP address is kept to limit spam.
+            </li>
+            <li>
               <strong className="text-white/90">Optional accounts.</strong> If you choose to
               create one, your email address and a hashed password (PBKDF2-SHA256) are stored.
               Sign-in uses a signed, HttpOnly cookie — not a tracking cookie. Accounts are

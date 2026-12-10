@@ -37,12 +37,13 @@ describe('Nav', () => {
     expect(homeLinks.every((l) => !l.hasAttribute('aria-current'))).toBe(true)
   })
 
-  it('renders the mobile tab bar with the five primary sections', () => {
+  it('renders the mobile tab bar with the six primary sections', () => {
     render(<Nav />)
     const tabBar = screen.getByTestId('tab-bar')
     expect(tabBar).toBeInTheDocument()
     const links = tabBar.querySelectorAll('a')
-    expect(links).toHaveLength(5)
+    expect(links).toHaveLength(6)
+    expect([...links].map((a) => a.getAttribute('href'))).toContain('/patashala')
     expect([...links].map((a) => a.getAttribute('href'))).toContain('/pulse')
   })
 })

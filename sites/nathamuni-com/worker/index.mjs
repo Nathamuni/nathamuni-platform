@@ -13,6 +13,7 @@
  */
 
 import { handleAuth } from './auth.mjs'
+import { handlePatashala, PATASHALA_PATH } from './patashala.mjs'
 import { handleTelegram, handleScheduled, CRON_WEEKLY } from './telegram.mjs'
 import { handleWebhook, refreshToken } from './commentdm.mjs'
 import {
@@ -739,6 +740,14 @@ const worker = {
       } catch (err) {
         console.error('join token fatal:', err.message)
         return new Response('Something went wrong.', { status: 500 })
+      }
+    }
+    if (pathname === PATASHALA_PATH || pathname.startsWith(`${PATASHALA_PATH}/`)) {
+      try {
+        return await handlePatashala(request, env, ctx)
+      } catch (err) {
+        console.error('patashala fatal:', err.message)
+        return Response.json({ error: 'Something went wrong. Please try again.' }, { status: 500 })
       }
     }
     if (pathname === DIET_LATEST_PATH) {

@@ -39,6 +39,10 @@ npm test           # vitest
   IP-bound HMAC token (secret `DIET_TOKEN_SECRET`); the worker serves `/downloads/diet/*.zip` and
   `/diet/latest.zip` only with that token, else redirects to `/diet?get=1` Install-step screenshots live in `public/images/diet/`, cropped to
   the main panel (no sidebar/chat history)
+- **Pathashala needs (/patashala):** no-login posts, public at once, free-text needs (no categories,
+  owner's choice). D1 table `patashala` (`migrations/0003_patashala.sql`, apply with
+  `wrangler d1 migrations apply nathamuni-db --remote` before deploy), API `worker/patashala.mjs`,
+  moderation from Telegram: `/patashala [verify|unverify|hide|show|renew ID]`
 - **Profile/bio copy:** `lib/profile.ts` — single source of truth for hero/about/metadata
 - **Hero:** a static portrait (`components/hero/HeroPortrait.tsx`, `public/images/generated/about-portrait.jpg`);
   the hero video was dropped in v9 and `public/video/` no longer exists
