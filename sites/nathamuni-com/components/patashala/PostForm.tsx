@@ -3,6 +3,8 @@
 import Link from 'next/link'
 import Script from 'next/script'
 import { useState } from 'react'
+import { COUNTRIES, DISTRICTS, ROLES } from '@/lib/patashala-form.mjs'
+import { PhoneField } from './PhoneField'
 
 const TURNSTILE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY
 
@@ -11,13 +13,6 @@ const EXAMPLES = [
   '50 kg rice every month',
   'Warm blankets for 20 students before winter',
   'Someone to repair the roof of the study hall',
-]
-
-const FIELDS = [
-  { name: 'name', label: 'Pathashala name', max: 120, auto: 'organization' },
-  { name: 'contact', label: 'Contact person', max: 80, auto: 'name' },
-  { name: 'phone', label: 'Mobile / WhatsApp number', max: 16, auto: 'tel', type: 'tel' },
-  { name: 'place', label: 'Town and district', max: 80, auto: 'address-level2' },
 ]
 
 export function PostForm() {
@@ -79,12 +74,38 @@ export function PostForm() {
 
   return (
     <form onSubmit={submit} className="pt-form">
-      {FIELDS.map((f) => (
-        <label key={f.name}>
-          <span>{f.label}</span>
-          <input className="pt-input" name={f.name} type={f.type ?? 'text'} autoComplete={f.auto} maxLength={f.max} required />
+      <label>
+        <span>Pathashala name</span>
+        <input className="pt-input" name="name" autoComplete="organization" maxLength={120} required />
+      </label>
+      <div className="pt-two">
+        <label>
+          <span>Contact person</span>
+          <input className="pt-input" name="contact" autoComplete="name" maxLength={80} required />
         </label>
-      ))}
+        <label>
+          <span>Who are they?</span>
+          <select className="pt-input" name="role" defaultValue="" required>
+            <option value="" disabled>Choose one</option>
+            {ROLES.map((role) => <option key={role}>{role}</option>)}
+          </select>
+        </label>
+      </div>
+      <PhoneField label="Personal mobile / WhatsApp" name="phone" codeName="country" countries={COUNTRIES} required />
+      <PhoneField label="Pathashala number (optional)" name="officePhone" codeName="officeCountry" countries={COUNTRIES} />
+      <div className="pt-two">
+        <label>
+          <span>Town or village</span>
+          <input className="pt-input" name="town" autoComplete="address-level2" maxLength={80} required />
+        </label>
+        <label>
+          <span>District</span>
+          <input className="pt-input" name="district" list="pt-districts" placeholder="Start typing" maxLength={60} required />
+          <datalist id="pt-districts">
+            {DISTRICTS.map((district) => <option key={district} value={district} />)}
+          </datalist>
+        </label>
+      </div>
       <label>
         <span>Full address</span>
         <textarea className="pt-input" name="address" rows={3} maxLength={400} required />
@@ -107,25 +128,30 @@ export function PostForm() {
             {EXAMPLES.map((example) => <li key={example}>{example}</li>)}
           </ul>
         </div>
-        {needs.map((value, i) => (
-          <div key={i} className="pt-need-row">
-            <textarea
-              className="pt-input"
-              rows={3}
-              maxLength={600}
-              aria-label={`Need ${i + 1}`}
-              placeholder={`e.g. ${EXAMPLES[i % EXAMPLES.length]}`}
-              value={value}
-              required={i === 0}
-              onChange={(e) => setNeeds(needs.map((n, j) => (j === i ? e.target.value : n)))}
-            />
-            {needs.length > 1 && (
-              <button type="button" className="pt-report" onClick={() => setNeeds(needs.filter((_, j) => j !== i))}>
-                Remove need {i + 1}
-              </button>
-            )}
-          </div>
-        ))}
+        <ol className="pt-need-list">
+          {needs.map((value, i) => (
+            <li key={i} className="pt-need-row">
+              <span className="pt-num" aria-hidden="true">{i + 1}</span>
+              <div className="pt-need-body">
+                <textarea
+                  className="pt-input"
+                  rows={2}
+                  maxLength={600}
+                  aria-label={`Need ${i + 1}`}
+                  placeholder={`e.g. ${EXAMPLES[i % EXAMPLES.length]}`}
+                  value={value}
+                  required={i === 0}
+                  onChange={(e) => setNeeds(needs.map((n, j) => (j === i ? e.target.value : n)))}
+                />
+                {needs.length > 1 && (
+                  <button type="button" className="pt-report" onClick={() => setNeeds(needs.filter((_, j) => j !== i))}>
+                    Remove need {i + 1}
+                  </button>
+                )}
+              </div>
+            </li>
+          ))}
+        </ol>
         {needs.length < 15 && (
           <button type="button" className="pt-btn" onClick={() => setNeeds([...needs, ''])}>+ Add another need</button>
         )}

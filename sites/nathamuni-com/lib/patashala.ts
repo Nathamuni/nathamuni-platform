@@ -4,6 +4,8 @@ export interface Patashala {
   name: string
   contact_name: string
   phone: string
+  contact_role: string | null
+  office_phone: string | null
   place: string
   address: string
   lat: number | null

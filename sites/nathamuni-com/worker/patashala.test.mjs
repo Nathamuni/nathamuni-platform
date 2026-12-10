@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { cleanPost, handlePatashala, patashalaCommand } from './patashala.mjs'
 
 const good = {
-  name: 'Sri Veda Pathashala', contact: 'Raman', phone: '98765 43210', place: 'Kumbakonam, Thanjavur',
+  name: 'Sri Veda Pathashala', contact: 'Raman', role: 'Trustee', phone: '98765 43210', country: '91', town: 'Kumbakonam', district: 'Thanjavur',
   address: '1 North Street', students: '12', needs: ['  50 kg அரிசி  \nevery month ', ''], consent: true,
 }
 
@@ -13,6 +13,9 @@ describe('cleanPost', () => {
   it.each([
     ['needs', { needs: [' '] }],
     ['phone', { phone: '12345' }],
+    ['role', { role: 'King' }],
+    ['officePhone', { officePhone: '12' }],
+    ['district', { district: ' ' }],
     ['consent', { consent: false }],
     ['students', { students: '-2' }],
     ['students', { students: '' }],

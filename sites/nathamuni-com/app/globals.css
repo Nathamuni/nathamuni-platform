@@ -2839,7 +2839,20 @@ html[data-motion='still'] .diet-step::before {
   .pt-disclaimer strong { color: var(--color-amber-tint); }
   .pt-examples { @apply mt-1 list-disc pl-5; }
   .pt-fieldset { @apply flex flex-col gap-3; }
-  .pt-need-row { @apply flex flex-col items-end; }
+  .pt-need-list { @apply flex flex-col gap-3; }
+  .pt-need-row { @apply flex items-start gap-3; }
+  .pt-need-body { @apply flex-1 min-w-0 flex flex-col items-end; }
+  p.pt-need-body { @apply block; }
+  .pt-num {
+    @apply mt-2 grid h-8 w-8 shrink-0 place-items-center rounded-full text-sm font-semibold;
+    background: #6d28d9;
+    color: #fff;
+  }
+  .pt-two { @apply grid gap-4 sm:grid-cols-2; }
+  .pt-phone { @apply flex flex-col gap-1.5 text-sm; color: var(--text-secondary); }
+  .pt-phone > div { @apply flex gap-2; }
+  .pt-phone select.pt-input { @apply w-28 shrink-0; }
+  .pt-form select option { color: #111; }
   .pt-row { @apply flex flex-wrap items-center gap-3; }
   .pt-form .pt-consent { @apply flex-row items-start gap-3 mt-3; }
   .pt-consent input { @apply mt-0.5 h-5 w-5 shrink-0; }
