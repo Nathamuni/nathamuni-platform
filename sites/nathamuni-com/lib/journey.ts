@@ -160,6 +160,15 @@ export const DECISIONS: DecisionNode[] = [
     outcome: 'nathamuni.com, live.',
     hue: 'magenta',
   },
+  {
+    id: 'going-independent',
+    seq: 9,
+    period: 'November 2026',
+    trigger: 'the software job was behind me.',
+    decision: 'work for myself — AI research, consulting and freelance builds for small and mid-sized businesses.',
+    outcome: 'now Chief AI Officer (CAIO) and freelancer.',
+    hue: 'cyan',
+  },
 ]
 
 export const GOALS: Goal[] = [

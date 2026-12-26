@@ -41,7 +41,7 @@ videos by topic — something Instagram's feed actively prevents.
   competitors can't copy. (TECH-BACKLOG has the implementation sketch.)
 - **"Idea of the week" newsletter**: repurpose one video caption per week;
   the writing already exists. Buttondown free tier → embed form on homepage.
-- **Cross-post to YouTube Shorts**: same clips, @LogicAndLaunch, link the
+- **Cross-post to YouTube Shorts**: same clips, @nathamuniofficial, link the
   library. YouTube search has a far longer tail than IG.
 - **Pin a "Start here" comment** on popular reels linking the site.
 

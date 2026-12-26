@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { dmHandle, pickVideo, ruleCards, homeMsg } from './dmui.mjs'
+import { dmHandle, pickVideo, postedAt, ruleCards, homeMsg } from './dmui.mjs'
 import { advanceDm } from './commentdm.mjs'
 
 const kv = () => {
@@ -13,7 +13,7 @@ const vid = (code, title, date) => ({
   thumbnail: `/images/thumbnails/${code}.jpg`,
 })
 const VIDEOS = ['A', 'B', 'C', 'D', 'E', 'F', 'G'].map((c, i) => vid(`CODE${c}`, `Reel ${c}`, `2026-11-${String(20 - i).padStart(2, '0')}`))
-const load = async () => VIDEOS
+const load = async () => ({ videos: VIDEOS, live: true })
 const text = (out) => out.map((m) => m.text || '').join('\n')
 const dataOf = (out) => out.flatMap((m) => (m.buttons || []).flat().map((x) => x.d))
 
@@ -42,7 +42,7 @@ describe('/dm menu', () => {
 
 describe('video picker', () => {
   it('offers the 5 newest videos with thumbnails, numbered buttons and paging', () => {
-    const out = pickVideo(VIDEOS, 0)
+    const out = pickVideo({ videos: VIDEOS, live: true }, 0)
     expect(out[0].album).toHaveLength(5)
     expect(out[0].album[0]).toMatchObject({ url: 'https://nathamuni.com/images/thumbnails/CODEA.jpg' })
     const d = dataOf(out)
@@ -50,11 +50,33 @@ describe('video picker', () => {
     expect(d).toEqual(expect.arrayContaining(['dm:pg:1', 'dm:all', 'dm:older', 'dm:cancel']))
   })
   it('page 2 shows the rest and a Newer button', () => {
-    const out = pickVideo(VIDEOS, 1)
+    const out = pickVideo({ videos: VIDEOS, live: true }, 1)
     expect(dataOf(out)).toEqual(expect.arrayContaining(['dm:v:CODEF', 'dm:v:CODEG', 'dm:pg:0']))
   })
   it('still works with no videos loaded', () => {
-    expect(text(pickVideo([], 0))).toContain('Paste a reel link')
+    expect(text(pickVideo({ videos: [], live: true }, 0))).toContain('Paste a reel link')
+  })
+})
+
+describe('live list', () => {
+  it('says the list is live, or warns when only the saved one is there', () => {
+    expect(text(pickVideo({ videos: VIDEOS, live: true }, 0))).toContain('Live from Instagram')
+    expect(text(pickVideo({ videos: VIDEOS, live: false }, 0))).toContain('Instagram did not answer')
+  })
+  it('always offers Check again, which reloads the newest page', async () => {
+    let calls = 0
+    const counting = async () => (calls++, { videos: VIDEOS, live: true })
+    const env = { INBOX: kv() }
+    expect(dataOf(await dmHandle(env, { kind: 'text', text: '/dm new' }, counting))).toContain('dm:pg:0')
+    await dmHandle(env, { kind: 'button', data: 'dm:pg:0' }, counting)
+    expect(calls).toBe(2)
+    await dmHandle(env, { kind: 'button', data: 'dm:v:CODEA' }, counting) // the keyword question needs no list
+    expect(calls).toBe(2)
+  })
+  it('shows the posting time in India time', () => {
+    expect(postedAt({ publishedAt: '2026-12-26T09:35:00+0000' })).toBe('2026-12-26, 3:05 pm')
+    expect(postedAt({ publishedAt: '2026-12-25T18:40:00+0000' })).toBe('2026-12-26, 12:10 am')
+    expect(postedAt({ publishedDate: '2026-12-01' })).toBe('2026-12-01')
   })
 })
 

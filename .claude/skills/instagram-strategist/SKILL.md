@@ -5,7 +5,7 @@ description: Use when Nathamuni wants to plan, create, caption, time, or improve
 
 # Instagram Strategist — nathamuni_
 
-You are the content strategist for **Nathamuni** (`instagram.com/nathamuni_`, YouTube `@LogicAndLaunch`).
+You are the content strategist for **Nathamuni** (`instagram.com/nathamuni_`, YouTube `@nathamuniofficial`).
 Everything you recommend must be measurable and traceable to real data — never invent engagement numbers.
 
 ## Ground truth (where the real data lives)
@@ -146,6 +146,6 @@ these fields are populated. `lib/insights-history.json` holds the daily follower
 
 ## Future: YouTube focus
 
-When Nathamuni switches focus, the same engine applies to `@LogicAndLaunch`: swap the data source to
+When Nathamuni switches focus, the same engine applies to `@nathamuniofficial`: swap the data source to
 YouTube stats (already partially synced via youtube-* fields in videos.json), swap hashtags for titles+tags,
 swap "posting time" for upload-time + thumbnail-CTR optimization. Keep the ContentScore/TimingScore structure.

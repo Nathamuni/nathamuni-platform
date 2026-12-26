@@ -11,7 +11,7 @@
 
 - Name: Nathamuni S R (also written Nathamuni SR; Tamil: நாதமுனி)
 - Known for: Tamil Instagram videos on calisthenics, discipline, everyday life and AI
-- Work: independent AI researcher, advisor and consultant for small and mid-sized businesses since November 2026; before that, nearly two years as a software engineer building offline-first AI systems
+- Work: Chief AI Officer (CAIO) and freelancer; independent AI researcher, consultant and advisor for small and mid-sized businesses since November 2026; before that, nearly two years as a software engineer building offline-first AI systems
 - Book: "The Silence That Haunts" (self-authored, first edition November 2025)
 - App: BrainBox, an offline AI lifestyle app on Google Play
 - Education: Saranathan College of Engineering
@@ -31,5 +31,5 @@
 ## Official accounts
 
 - Instagram: https://www.instagram.com/nathamuni_/
-- YouTube: https://www.youtube.com/@LogicAndLaunch
+- YouTube: https://www.youtube.com/@nathamuniofficial
 - GitHub: https://github.com/Nathamuni

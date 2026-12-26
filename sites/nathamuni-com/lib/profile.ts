@@ -11,7 +11,8 @@ export const PROFILE = {
   headline: 'Fear lives in one place only... in your Mind 🗿',
   /** Pipe-separated identity roles, shown under the headline. */
   roles: [
-    'Distinguished Engr',
+    'Chief AI Officer (CAIO)',
+    'Freelancer',
     'Author',
     'Calisthenics',
     'Meditation',
@@ -26,24 +27,24 @@ export const PROFILE = {
     'Videos on discipline, calisthenics, and AI — tested on myself first. No endless scrolling: search them.',
   /** Short intro for the homepage About preview. */
   aboutShort:
-    "I'm Nathamuni S R, a Tamil creator, AI researcher and author from Trichy. Self-taught since a childhood where school didn't come easy. Since November 2026 I work independently as an AI researcher, consultant and advisor — studying how expert systems and AI can run inside small and mid-sized businesses without handing their data away. I test everything on myself first, before it becomes a video, a client recommendation or a line of code.",
+    "I'm Nathamuni S R, a Tamil creator, AI researcher and author from Trichy. Self-taught since a childhood where school didn't come easy. I'm a Chief AI Officer (CAIO), and since November 2026 I work independently as a freelancer, AI researcher and consultant — studying how expert systems and AI can run inside small and mid-sized businesses without handing their data away. I test everything on myself first, before it becomes a video, a client recommendation or a line of code.",
   /** Intro paragraphs shown at the top of the about page, beside the portrait. */
   aboutLong: [
-    "I'm Nathamuni S R — twenty-four, from Trichy, Tamil Nadu. On Instagram I'm @nathamuni_, where I post Tamil videos on calisthenics, discipline, everyday life and AI. Since November 2026 I've worked for myself: an AI researcher studying expert systems and AI for SMEs, an AI advisor to the people deciding where to use it, and a freelancer who builds what the research points to. Before that, nearly two years as a software engineer building AI-driven, offline-first systems.",
+    "I'm Nathamuni S R — twenty-four, from Trichy, Tamil Nadu. On Instagram I'm @nathamuni_, where I post Tamil videos on calisthenics, discipline, everyday life and AI. I'm a Chief AI Officer (CAIO), and since November 2026 I've worked for myself: an AI researcher studying expert systems and AI for SMEs, an AI advisor to the people deciding where to use it, and a freelancer who builds what the research points to. Before that, nearly two years as a software engineer building AI-driven, offline-first systems.",
     "Off paper: the same kid who found school hard and decided to teach himself everything else instead. Nothing goes on this site, or into a recommendation, until it survives contact with my own life first. If it didn't hold up under me, it doesn't get taught to you.",
   ],
   /** "Now" status block — what Nathamuni is doing at present. Refresh when it changes. */
   now: {
     since: 'November 2026',
     heading: 'Now',
-    roles: ['AI Researcher', 'AI Advisor', 'Consultant', 'Freelancer'],
+    roles: ['Chief AI Officer (CAIO)', 'Freelancer', 'AI Researcher', 'AI Consultant', 'AI Advisor'],
     summary:
       'Researching how expert systems and AI work for SMEs, advising owners on where AI is worth it (and where it is not), and taking on freelance builds.',
   },
   /** Used in metadata + JSON-LD. */
-  jobTitle: 'AI Researcher, Consultant & Advisor',
+  jobTitle: 'Chief AI Officer (CAIO) & Freelance AI Consultant',
   metaDescription:
-    'Official site of Nathamuni S R (@nathamuni_), Tamil creator, AI researcher and author from Trichy. Videos on calisthenics, discipline and AI.',
+    'Official site of Nathamuni S R (@nathamuni_): Tamil creator, Chief AI Officer, AI freelancer and author from Trichy. Calisthenics, discipline and AI videos.',
 
   /**
    * Entity attributes for structured data. These disambiguate Nathamuni the
@@ -90,12 +91,12 @@ export const PROFILE = {
     {
       question: 'What are his official accounts?',
       answer:
-        'The official website is nathamuni.com. On Instagram he is @nathamuni_, on YouTube @LogicAndLaunch, and on GitHub Nathamuni.',
+        'The official website is nathamuni.com. On Instagram he is @nathamuni_, on YouTube @nathamuniofficial, and on GitHub Nathamuni.',
     },
     {
       question: 'What does Nathamuni do for work?',
       answer:
-        'Since November 2026 he has worked independently as an AI researcher, advisor and consultant for small and mid-sized businesses. Before that he spent nearly two years as a software engineer building offline-first AI systems.',
+        'He is a Chief AI Officer (CAIO) and a freelancer. Since November 2026 he has worked independently as an AI researcher, consultant and advisor for small and mid-sized businesses. Before that he spent nearly two years as a software engineer building offline-first AI systems.',
     },
     {
       question: 'What has Nathamuni written?',

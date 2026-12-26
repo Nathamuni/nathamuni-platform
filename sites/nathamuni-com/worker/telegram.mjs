@@ -6,7 +6,8 @@
  * owner's chat (TELEGRAM_CHAT_ID) gets answers.
  *
  * Data: the daily sync commits videos/insights/transcripts to the public repo; we read
- * them from raw.githubusercontent.com (cached 10 min), so this never calls Instagram.
+ * them from raw.githubusercontent.com (cached 2 min). Only /dm asks Instagram directly
+ * (igmedia.mjs), because a DM is usually for a reel posted after the last sync.
  *
  * Secrets (wrangler secret put): TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, TELEGRAM_WEBHOOK_SECRET
  */
@@ -44,6 +45,7 @@ import {
 import { geminiJson } from '../scripts/gemini.mjs'
 import { dmCommand, esc } from './commentdm.mjs'
 import { dmHandle } from './dmui.mjs'
+import { liveVideos } from './igmedia.mjs'
 
 // Cron schedules (UTC) — must match "triggers.crons" in wrangler.jsonc.
 export const CRON_MORNING = '30 2 * * *' // 8:00 am IST daily — starts the GitHub sync
@@ -247,9 +249,7 @@ async function chartOrNote(env, chatId, top, opts) {
   await send(env, chatId, `📊 Chart could not be drawn (${esc(why)}). The text below is complete.`).catch(() => {})
 }
 
-async function loadVideos() {
-  return (await loadData()).videos
-}
+const savedVideos = () => loadJson('videos.json', [])
 
 async function handleCallback(env, cb) {
   await tg(env, 'answerCallbackQuery', { callback_query_id: cb.id }).catch(() => false)
@@ -258,7 +258,7 @@ async function handleCallback(env, cb) {
   // Remove the buttons that were tapped so a second tap cannot repeat the action.
   await tg(env, 'editMessageReplyMarkup', { chat_id: chatId, message_id: cb.message.message_id, reply_markup: { inline_keyboard: [] } }).catch(() => false)
   try {
-    const out = await dmHandle(env, { kind: 'button', data: cb.data }, loadVideos)
+    const out = await dmHandle(env, { kind: 'button', data: cb.data }, () => liveVideos(env, savedVideos))
     if (out) await playOutbox(env, chatId, out)
   } catch (err) {
     console.error('telegram dm button error:', err.message)
@@ -304,7 +304,7 @@ export async function handleTelegram(request, env) {
     /* never block a reply */
   }
   try {
-    const guided = await dmHandle(env, { kind: 'text', text: msg.text }, loadVideos)
+    const guided = await dmHandle(env, { kind: 'text', text: msg.text }, () => liveVideos(env, savedVideos))
     if (guided !== null) {
       await playOutbox(env, msg.chat.id, guided)
       return new Response('ok')

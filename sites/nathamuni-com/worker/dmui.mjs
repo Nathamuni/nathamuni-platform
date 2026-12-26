@@ -76,13 +76,22 @@ export function ruleCards(settings, videos) {
   return out
 }
 
-export function pickVideo(videos, page = 0) {
+/** "2026-12-26, 3:05 pm" in India time: two reels posted the same day must be tellable apart. */
+export function postedAt(v) {
+  const d = new Date(String(when(v)).replace(/\+0000$/, 'Z'))
+  if (!v.publishedAt || Number.isNaN(d.getTime())) return when(v).slice(0, 10)
+  const ist = new Date(d.getTime() + 5.5 * 3600 * 1000).toISOString()
+  const h = Number(ist.slice(11, 13))
+  return `${ist.slice(0, 10)}, ${h % 12 || 12}:${ist.slice(14, 16)} ${h < 12 ? 'am' : 'pm'}`
+}
+
+export function pickVideo({ videos, live }, page = 0) {
   const list = recent(videos)
   const pages = Math.max(1, Math.ceil(list.length / PAGE))
   const p = Math.min(Math.max(page, 0), pages - 1)
   const slice = list.slice(p * PAGE, p * PAGE + PAGE)
   const album = slice.map((v, i) => ({ url: thumbUrl(v), caption: `${i + 1}. ${short(v.title || code(v), 60)}` })).filter((x) => x.url)
-  const lines = slice.map((v, i) => `${i + 1}. ${esc(short(v.title || code(v), 48))} <i>(${esc(when(v).slice(0, 10))})</i>`)
+  const lines = slice.map((v, i) => `${i + 1}. ${esc(short(v.title || code(v), 48))} <i>(${esc(postedAt(v))})</i>`)
   const rows = []
   if (slice.length) rows.push(slice.map((v, i) => b(String(i + 1), `dm:v:${code(v)}`)))
   const nav = []
@@ -90,8 +99,11 @@ export function pickVideo(videos, page = 0) {
   if (p < pages - 1) nav.push(b('Older ➡', `dm:pg:${p + 1}`))
   if (nav.length) rows.push(nav)
   rows.push([b('🌐 All videos', 'dm:all'), b('🔗 Paste a link', 'dm:older')])
-  rows.push([CANCEL])
-  const text = ['<b>Step 1/4 — Which video?</b>', slice.length ? 'Tap a number, use all videos, or paste the link of an older one.' : 'Paste a reel link, or tap All videos.', '', ...lines].join('\n')
+  rows.push([b('🔄 Check again', 'dm:pg:0'), CANCEL])
+  const source = live
+    ? '🟢 Live from Instagram, newest first.'
+    : '⚠️ Instagram did not answer, so this is the last saved list. Tap Check again, or paste the link of a newer reel.'
+  const text = ['<b>Step 1/4 — Which video?</b>', slice.length ? 'Tap a number, use all videos, or paste the link of an older one.' : 'Paste a reel link, or tap All videos.', source, '', ...lines].join('\n')
   const out = []
   if (album.length >= 2) out.push({ album })
   out.push({ text, buttons: rows })
@@ -112,10 +124,10 @@ function summary(d, videos) {
   ].join('\n')
 }
 
-export function promptFor(flow, videos) {
+export async function promptFor(flow, load) {
   switch (flow.step) {
     case 'reel':
-      return pickVideo(videos, 0)
+      return pickVideo(await load(), 0)
     case 'keywords':
       return [{ text: '<b>Step 2/4 — Keyword</b>\nWhich word should people comment to get the DM?\nSeveral are fine, separated by commas. Example: <code>link, guide</code>', buttons: [[CANCEL]] }]
     case 'dm':
@@ -130,19 +142,19 @@ export function promptFor(flow, videos) {
     case 'replytext':
       return [{ text: 'Type the wording to reply under their comment:', buttons: [[CANCEL]] }]
     case 'confirm':
-      return [{ text: summary(flow.draft, videos), buttons: [[b('💾 Save', 'dm:ok'), CANCEL]] }]
+      return [{ text: summary(flow.draft, (await load()).videos), buttons: [[b('💾 Save', 'dm:ok'), CANCEL]] }]
     default:
       return [homeMsg({ enabled: true, rules: [] })]
   }
 }
 
-async function startFlow(env, videos) {
+async function startFlow(env, load) {
   const flow = newFlow()
   await flowPut(env, flow)
-  return [{ text: 'Let’s create a DM. You can tap <b>Cancel</b> any time.' }, ...promptFor(flow, await videos())]
+  return [{ text: 'Let’s create a DM. You can tap <b>Cancel</b> any time.' }, ...(await promptFor(flow, load))]
 }
 
-async function advance(env, flow, input, videos) {
+async function advance(env, flow, input, load) {
   if (flow.step === 'edit') return applyEdit(env, flow, input)
   const out = advanceDm(flow, input)
   if (out.error) return [{ text: `⚠️ ${out.error}`, buttons: [[CANCEL]] }]
@@ -162,7 +174,7 @@ async function advance(env, flow, input, videos) {
     ]
   }
   await flowPut(env, out.flow)
-  return promptFor(out.flow, await videos())
+  return promptFor(out.flow, load)
 }
 
 const FIELD_NAME = { dm: 'DM text', reply: 'public reply', keywords: 'keyword' }
@@ -213,7 +225,7 @@ async function startEdit(env, code, id) {
 
 const expired = [{ text: 'That setup expired. Tap below to start again.', buttons: [MENU_ROW] }]
 
-async function onButton(env, data, videos) {
+async function onButton(env, data, load) {
   const [, action, arg, arg2] = data.split(':')
   const settings = async () => loadSettings(env)
   switch (action) {
@@ -222,14 +234,14 @@ async function onButton(env, data, videos) {
     case 'close':
       return []
     case 'new':
-      return startFlow(env, videos)
+      return startFlow(env, load)
     case 'list':
-      return ruleCards(await settings(), await videos())
+      return ruleCards(await settings(), (await load()).videos)
     case 'cancel':
       await flowDel(env)
       return [{ text: 'Cancelled. Nothing was saved.', buttons: [MENU_ROW] }]
     case 'pg':
-      return pickVideo(await videos(), Number(arg) || 0)
+      return pickVideo(await load(), Number(arg) || 0)
     case 'older':
       return [{ text: 'Paste the link of the video (instagram.com/reel/…).', buttons: [[CANCEL]] }]
     case 'g': {
@@ -275,18 +287,18 @@ async function onButton(env, data, videos) {
   if (!flow) return expired
   switch (action) {
     case 'v':
-      return advance(env, flow, `https://www.instagram.com/reel/${arg}/`, videos)
+      return advance(env, flow, `https://www.instagram.com/reel/${arg}/`, load)
     case 'all':
-      return advance(env, flow, 'all', videos)
+      return advance(env, flow, 'all', load)
     case 'ok':
-      return advance(env, flow, 'yes', videos)
+      return advance(env, flow, 'yes', load)
     case 'rep':
       if (arg === 'custom') {
         const next = { ...flow, step: 'replytext' }
         await flowPut(env, next)
-        return promptFor(next, await videos())
+        return promptFor(next, load)
       }
-      return advance(env, flow, arg, videos)
+      return advance(env, flow, arg, load)
     default:
       return expired
   }
@@ -295,24 +307,24 @@ async function onButton(env, data, videos) {
 /**
  * Entry point for the owner's Telegram messages and button taps. Returns an outbox array, or
  * null when this is not a /dm interaction (so other commands carry on as usual).
- * input: { kind: 'text', text } | { kind: 'button', data }; loadVideos: () => Promise<video[]>.
+ * input: { kind: 'text', text } | { kind: 'button', data }; loadVideos: () => Promise<{ videos, live }>
+ * (igmedia.mjs), called only by the steps that show videos because it asks Instagram.
  */
 export async function dmHandle(env, input, loadVideos) {
-  const videos = async () => (loadVideos ? (await loadVideos()) || [] : [])
-  if (input.kind === 'button') return onButton(env, String(input.data || ''), videos)
+  if (input.kind === 'button') return onButton(env, String(input.data || ''), loadVideos)
 
   const t = String(input.text || '').trim()
   if (/^\/dm(@\w+)?$/i.test(t)) {
     // Plain /dm shows every saved DM with its Edit / Pause / Delete buttons; the home menu only when there are none.
     const s = await loadSettings(env)
-    return s.rules.length ? ruleCards(s, await videos()) : [homeMsg(s)]
+    return s.rules.length ? ruleCards(s, (await loadVideos()).videos) : [homeMsg(s)]
   }
-  if (/^\/dm(@\w+)?\s+list\s*$/i.test(t)) return ruleCards(await loadSettings(env), await videos())
-  if (/^\/dm(@\w+)?\s+(new|add)\s*$/i.test(t)) return startFlow(env, videos)
+  if (/^\/dm(@\w+)?\s+list\s*$/i.test(t)) return ruleCards(await loadSettings(env), (await loadVideos()).videos)
+  if (/^\/dm(@\w+)?\s+(new|add)\s*$/i.test(t)) return startFlow(env, loadVideos)
 
   const flow = await flowGet(env)
   if (!flow) return null
-  if (/^\/cancel(@\w+)?$/i.test(t)) return onButton(env, 'dm:cancel', videos)
+  if (/^\/cancel(@\w+)?$/i.test(t)) return onButton(env, 'dm:cancel', loadVideos)
   if (t.startsWith('/')) return null // other commands keep working; the setup waits
-  return advance(env, flow, t, videos)
+  return advance(env, flow, t, loadVideos)
 }

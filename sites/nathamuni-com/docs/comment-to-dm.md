@@ -20,7 +20,7 @@ Code: `worker/commentdm.mjs` (tests beside it). Rules live in KV (`ig:rules`), e
 
 ## Telegram
 `/dm` opens a button menu (Create a DM, My DMs, Turn ALL OFF/ON, Recent activity). Create asks one question at a
-time: video (5 newest with thumbnails, paging, All videos, or paste any link) → keyword → DM text → public reply
+time: video (5 newest with thumbnails, read live from Instagram by `worker/igmedia.mjs`, paging, Check again, All videos, or paste any link) → keyword → DM text → public reply
 (auto / none / own wording) → Save. My DMs shows one card per rule (thumbnail, Pause/Resume, Delete with confirm).
 Typed shortcuts still work: `/dm add keywords | message | reel link`, `/dm off 2`, `/dm del 2`, `/dm log`.
 UI code: `worker/dmui.mjs`; state machine and rules: `worker/commentdm.mjs`; `/menu` re-registers the "/" list.
