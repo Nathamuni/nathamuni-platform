@@ -1,5 +1,72 @@
 [
   {
+    "slug": "sundaram-coffee-works-chidambaram",
+    "title": "Building a Website for a Coffee Shop That Opened in 1943",
+    "excerpt": "Filter coffee from Chidambaram since 1943, ground only after you order. I built the shop’s website. The short version, with photos.",
+    "category": "AI & Builds",
+    "tags": [
+      "filter coffee",
+      "chidambaram",
+      "web design",
+      "small business"
+    ],
+    "publishedDate": "2026-12-26",
+    "photos": [
+      {
+        "src": "/images/blog/sundaram-coffee-works-shopfront-chidambaram.webp",
+        "width": 900,
+        "height": 1350,
+        "alt": "Shopfront of Sundaram Coffee Works in Chidambaram in the evening, with the Tamil name board lit",
+        "caption": "The shopfront. The building is the real one; this picture of it was enhanced with AI.",
+        "beforeHeading": "Ground after you order"
+      },
+      {
+        "src": "/images/blog/sundaram-coffee-works-counter-chidambaram.webp",
+        "width": 1000,
+        "height": 750,
+        "alt": "Rajagopalan N. handing a bag of coffee to a customer across the counter of Sundaram Coffee Works, Chidambaram",
+        "caption": "Rajagopalan N. at the counter in Chidambaram.",
+        "beforeHeading": "Three coffees"
+      },
+      {
+        "src": "/images/blog/sundaram-chikmagalur-filter-coffee-pack.webp",
+        "width": 640,
+        "height": 960,
+        "alt": "Gold pack of Sundaram Chikmagalur 80:20 filter coffee powder",
+        "caption": "The Chikmagalur 80:20 pack.",
+        "beforeHeading": "How I built the site"
+      },
+      {
+        "src": "/images/blog/sundaram-coffee-works-shop-counter.webp",
+        "width": 1000,
+        "height": 750,
+        "alt": "A staff member hands a yellow Sundaram Coffee Works bag across the counter to a customer in a red sari",
+        "caption": "The counter, 13 May 2024.",
+        "beforeHeading": "Make a cup"
+      },
+      {
+        "src": "/images/blog/sundaram-coffee-works-customer-chidambaram.webp",
+        "width": 1000,
+        "height": 750,
+        "alt": "A Sundaram Coffee Works bag handed across the counter to an elderly customer, with the street behind",
+        "caption": "Another customer, the same day.",
+        "beforeHeading": "Where to find it"
+      }
+    ],
+    "kind": "note",
+    "body": "Sundaram Coffee Works has sold filter coffee powder in Chidambaram since 13 May 1943. The same family still runs it. I built its website, so these are the builder's notes, not a neutral review.\n\n## Ground after you order\n\nSundaram Iyengar started the shop. Rajagopalan N., of the same family, runs it today. They roast, blend, grind and pack everything themselves.\n\nYour pack is ground only after you order it. Coffee starts losing its aroma the day it is ground, so this matters more than any discount.\n\n## Three coffees\n\nChikmagalur, Sundaram Delicious and Sundaram Special. Each comes with chicory or as 100% coffee, from 100 g.\n\n80:20 means 80% coffee and 20% chicory. Chicory makes the cup darker and thicker, so it holds up to milk. 100% coffee is cleaner and lighter. Here is [how the ratios compare](https://sundaramcoffee.com/learn/coffee-and-chicory/).\n\n## How I built the site\n\nI kept two rules.\n\nNothing goes up unless the owner confirms it. No invented stories, no made-up customer quotes. The evening picture of the shopfront was enhanced with AI, so its caption says so.\n\nPhones come first. Small pictures, words before everything else. In my lab test, a product page went from 57 to 83 out of 100 for speed on a phone.\n\n## Make a cup\n\nFor two tumblers, put three heaped tablespoons of powder in the top of a South Indian filter and press it lightly. Pour in about 150 ml of water just off the boil. Cover it and wait 15 to 20 minutes.\n\nMix one part of that decoction with two to three parts of hot milk. Add sugar if you like, and pour it back and forth until it froths. The [full guide](https://sundaramcoffee.com/learn/how-to-make-filter-coffee/) covers what to do if it goes wrong.\n\n## Where to find it\n\n180, Kasukadai Street (Bazaar Street), Chidambaram, opposite the west gate of the Nadaraja temple. Anywhere else in India, order from [Sundaram Coffee Works, Chidambaram](https://sundaramcoffee.com/).",
+    "references": [
+      {
+        "label": "Sundaram Coffee Works, Chidambaram: official website",
+        "url": "https://sundaramcoffee.com/"
+      },
+      {
+        "label": "Sundaram Coffee Works: the shop’s story and photographs",
+        "url": "https://sundaramcoffee.com/story/"
+      }
+    ]
+  },
+  {
     "slug": "real-confidence-is-not-a-posture",
     "title": "Real Confidence Is Not a Posture",
     "excerpt": "Sitting up straight and mirroring body language treats the symptom. Confidence is decided somewhere else entirely — in how you interpret your own internal doubt.",

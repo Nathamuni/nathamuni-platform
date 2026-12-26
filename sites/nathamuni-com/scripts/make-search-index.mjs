@@ -35,7 +35,7 @@ const postDocs = posts.map((p) => ({
   title: p.title,
   category: p.category,
   tags: p.tags ?? [],
-  text: `${p.excerpt ?? ''}\n${p.body ?? ''}`.slice(0, 1200),
+  text: `${p.excerpt ?? ''}\n${p.body ?? ''}`.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').slice(0, 1200),
 }))
 
 const index = [...videoDocs, ...postDocs]

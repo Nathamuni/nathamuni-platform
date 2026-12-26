@@ -5,6 +5,16 @@ export interface PostReference {
   url: string
 }
 
+export interface PostPhoto {
+  src: string
+  width: number
+  height: number
+  alt: string
+  caption: string
+  /** The `## ` heading this photo is shown above. */
+  beforeHeading: string
+}
+
 export interface Post {
   slug: string
   title: string
@@ -12,8 +22,12 @@ export interface Post {
   category: string
   tags: string[]
   publishedDate: string
+  /** A `note` is a short post (250-600 words); everything else is a full essay. */
+  kind?: 'note'
   relatedVideoId?: string
+  /** Paragraphs split by blank lines; `## ` starts a heading; `[text](https://…)` is a link. */
   body: string
+  photos?: PostPhoto[]
   references?: PostReference[]
   readingMinutes?: number
 }

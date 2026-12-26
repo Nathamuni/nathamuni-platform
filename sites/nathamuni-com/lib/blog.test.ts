@@ -23,7 +23,7 @@ describe('blog', () => {
     expect(getPostBySlug('nope')).toBeUndefined()
   })
 
-  it('every post is a substantial 900-1400 word essay with a real category', () => {
+  it('every essay is a substantial 900-1400 words, every note 250-600, with a real category', () => {
     const validCategories = new Set([
       'Mind & Discipline',
       'Calisthenics & Fitness',
@@ -33,8 +33,9 @@ describe('blog', () => {
     ])
     for (const post of getAllPosts()) {
       const wordCount = post.body.trim().split(/\s+/).length
-      expect(wordCount, `${post.slug} word count`).toBeGreaterThanOrEqual(900)
-      expect(wordCount, `${post.slug} word count`).toBeLessThanOrEqual(1400)
+      const [min, max] = post.kind === 'note' ? [250, 600] : [900, 1400]
+      expect(wordCount, `${post.slug} word count`).toBeGreaterThanOrEqual(min)
+      expect(wordCount, `${post.slug} word count`).toBeLessThanOrEqual(max)
       expect(validCategories.has(post.category), `${post.slug} category`).toBe(true)
     }
   })

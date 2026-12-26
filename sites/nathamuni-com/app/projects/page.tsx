@@ -41,7 +41,15 @@ export default function ProjectsPage() {
             >
               {project.statusLabel}
             </span>
-            <h2 className="font-display text-lg sm:text-xl">{project.name}</h2>
+            <h2 className="font-display text-lg sm:text-xl">
+              {project.url ? (
+                <a href={project.url} className="underline underline-offset-4">
+                  {project.name}
+                </a>
+              ) : (
+                project.name
+              )}
+            </h2>
             <p className="text-white/60 text-sm italic">{project.problem}</p>
             <p className="text-white/80 text-sm leading-relaxed">{project.built}</p>
             <ul className="video-card-tags mt-1">
@@ -56,7 +64,7 @@ export default function ProjectsPage() {
       </div>
 
       <p className="text-white/50 text-sm mt-8" data-reveal>
-        That&apos;s the featured seven — sixteen-plus applications shipped in total, several on
+        That&apos;s the featured eight — sixteen-plus applications shipped in total, several on
         the Play Store, including a college game and a YouTube spam-comment finder-and-remover bot
         nobody asked for but everybody&apos;s inbox needed.
       </p>

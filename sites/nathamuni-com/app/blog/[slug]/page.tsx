@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { Fragment } from 'react'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { getAllPosts, getPostBySlug, getReadingMinutes } from '@/lib/blog'
@@ -7,6 +8,20 @@ import { getCategoryMeta } from '@/lib/categoryMeta'
 import { SITE_URL } from '@/lib/site'
 import { personRef } from '@/lib/person'
 import { VideoCard } from '@/components/video/VideoCard'
+
+/** Turns `[text](https://…)` in a paragraph into a link; everything else stays plain text. */
+function withLinks(text: string) {
+  return text.split(/(\[[^\]]+\]\(https:\/\/[^)\s]+\))/).map((part, i) => {
+    const link = /^\[([^\]]+)\]\((.+)\)$/.exec(part)
+    return link ? (
+      <a key={i} href={link[2]} className="text-accent underline underline-offset-4">
+        {link[1]}
+      </a>
+    ) : (
+      part
+    )
+  })
+}
 
 export function generateStaticParams() {
   return getAllPosts().map((post) => ({ slug: post.slug }))
@@ -87,16 +102,32 @@ export default async function BlogPostPage({
         {post.body.split('\n\n').map((block) => {
           if (block.startsWith('## ')) {
             const heading = block.slice(3)
+            const photo = post.photos?.find((p) => p.beforeHeading === heading)
             return (
-              <h2
-                key={heading}
-                className="text-lg sm:text-xl text-white font-display mt-6 first:mt-0"
-              >
-                {heading}
-              </h2>
+              <Fragment key={heading}>
+                {photo && (
+                  <figure className="mt-4">
+                    {/* eslint-disable-next-line @next/next/no-img-element -- static export, fixed size */}
+                    <img
+                      src={photo.src}
+                      alt={photo.alt}
+                      width={photo.width}
+                      height={photo.height}
+                      loading="lazy"
+                      // width set from the ratio, so the space is held before the photo loads
+                      style={{ width: `min(100%, ${((70 * photo.width) / photo.height).toFixed(1)}vh)` }}
+                      className="rounded-xl h-auto"
+                    />
+                    <figcaption className="text-xs text-white/55 mt-2">{photo.caption}</figcaption>
+                  </figure>
+                )}
+                <h2 className="text-lg sm:text-xl text-white font-display mt-6 first:mt-0">
+                  {heading}
+                </h2>
+              </Fragment>
             )
           }
-          return <p key={block.slice(0, 32)}>{block}</p>
+          return <p key={block.slice(0, 32)}>{withLinks(block)}</p>
         })}
       </div>
       {post.references && post.references.length > 0 && (

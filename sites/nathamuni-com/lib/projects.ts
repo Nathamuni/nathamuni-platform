@@ -13,6 +13,8 @@ export interface Project {
   stack: string[]
   status: ProjectStatus
   statusLabel: string
+  /** Public address, when there is one to visit. */
+  url?: string
 }
 
 export const PROJECTS: Project[] = [
@@ -25,6 +27,17 @@ export const PROJECTS: Project[] = [
     stack: ['React Native', 'llama.rn / GGUF', 'Ollama', 'WatermelonDB', 'React Native Skia', 'Computer Vision'],
     status: 'live',
     statusLabel: 'Live on Google Play · early 2026',
+  },
+  {
+    slug: 'sundaram-coffee-works',
+    name: 'Sundaram Coffee Works',
+    problem: 'A coffee shop open in Chidambaram since 1943 needed to take orders from anywhere in India.',
+    built:
+      'The website of a family-run filter coffee shop: products, online orders and payments, brewing guides and a Tamil page, built for phones first.',
+    stack: ['Next.js', 'Cloudflare Workers', 'D1', 'Razorpay'],
+    status: 'live',
+    statusLabel: 'Live · sundaramcoffee.com',
+    url: 'https://sundaramcoffee.com/',
   },
   {
     slug: 'research-web-generation-pipeline',
