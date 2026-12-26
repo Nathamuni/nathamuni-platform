@@ -5,7 +5,8 @@ import { AboutContent } from './AboutContent'
 describe('AboutContent', () => {
   it('renders the page heading, key sections, and social buttons', () => {
     render(<AboutContent />)
-    expect(screen.getByRole('heading', { level: 1, name: 'About' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 1, name: 'About Nathamuni' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 3, name: 'Who is Nathamuni?' })).toBeInTheDocument()
     expect(screen.getByRole('heading', { level: 2, name: 'The arc' })).toBeInTheDocument()
     expect(
       screen.getByRole('heading', { level: 2, name: 'Tested on myself first' })
@@ -21,7 +22,7 @@ describe('AboutContent', () => {
     render(<AboutContent />)
     expect(screen.getByTestId('about-portrait-img')).toHaveAttribute(
       'src',
-      '/images/generated/about-portrait.jpg'
+      '/images/nathamuni-s-r.jpg'
     )
     expect(screen.getByTestId('about-projects-link')).toHaveAttribute('href', '/projects')
     expect(screen.getByTestId('about-books-link')).toHaveAttribute('href', '/books')

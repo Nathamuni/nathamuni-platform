@@ -2,9 +2,10 @@ import type { Metadata } from 'next'
 import { BOOK } from '@/lib/book'
 import { SOCIAL_LINKS } from '@/lib/social'
 import { SITE_URL } from '@/lib/site'
+import { personRef } from '@/lib/person'
 
 export const metadata: Metadata = {
-  title: `${BOOK.title} — the book`,
+  title: { absolute: `${BOOK.title}, a book by Nathamuni S R` },
   description: `${BOOK.tagline} ${BOOK.pitch.slice(0, 120)}…`,
   alternates: { canonical: '/books' },
 }
@@ -13,7 +14,7 @@ const bookJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Book',
   name: BOOK.title,
-  author: { '@type': 'Person', name: BOOK.author, url: SITE_URL },
+  author: { ...personRef, name: BOOK.author },
   datePublished: '2025-11-25',
   inLanguage: 'en',
   url: `${SITE_URL}/books`,

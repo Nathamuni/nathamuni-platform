@@ -14,6 +14,7 @@ import {
   type MotionId,
   type ThemeId,
 } from '@/lib/themes'
+import { HERO_BG, PORTRAIT, webpSrcSet } from '@/lib/art'
 
 /**
  * Floating colour / background / motion picker, plus "auto-change" (the colour moves to
@@ -52,11 +53,17 @@ function setAttr(name: string, value: string, isDefault: boolean, storageKey: st
 /** Warm the next theme's art so the crossfade lands on a painted image, not a blank. */
 function preloadArt(id: ThemeId): Promise<void> {
   const suffix = id === 'violet' ? '' : `-${id}`
-  const loads = ['hero-bg', 'about-portrait'].map(
-    (base) =>
+  const loads = [
+    { base: 'hero-bg', art: HERO_BG },
+    { base: 'about-portrait', art: PORTRAIT },
+  ].map(
+    ({ base, art }) =>
       new Promise<void>((resolve) => {
         const img = new Image()
         img.onload = img.onerror = () => resolve()
+        // sizes before srcset, so the browser warms the same file the page will show.
+        img.sizes = art.sizes
+        img.srcset = webpSrcSet(`/images/generated/${base}${suffix}`, art.widths)
         img.src = `/images/generated/${base}${suffix}.jpg`
       })
   )

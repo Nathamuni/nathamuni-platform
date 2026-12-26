@@ -5,6 +5,7 @@ import { getAllPosts, getPostBySlug, getReadingMinutes } from '@/lib/blog'
 import { getVideoBySlug } from '@/lib/videos'
 import { getCategoryMeta } from '@/lib/categoryMeta'
 import { SITE_URL } from '@/lib/site'
+import { personRef } from '@/lib/person'
 import { VideoCard } from '@/components/video/VideoCard'
 
 export function generateStaticParams() {
@@ -57,7 +58,8 @@ export default async function BlogPostPage({
     headline: post.title,
     description: post.excerpt,
     datePublished: post.publishedDate,
-    author: { '@type': 'Person', name: 'Nathamuni', url: SITE_URL },
+    author: personRef,
+    image: `${SITE_URL}/images/generated/og-banner.jpg`,
     url: `${SITE_URL}/blog/${post.slug}`,
   }
 

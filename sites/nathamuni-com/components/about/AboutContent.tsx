@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { SocialButtons } from '@/components/layout/SocialButtons'
 import { PROFILE } from '@/lib/profile'
+import { PERSON_IMAGE } from '@/lib/person'
 
 const EXPERIMENTS = [
   {
@@ -55,7 +56,7 @@ export function AboutContent() {
   return (
     <>
       <section className="section about-content" data-testid="about-content" data-reveal>
-        <h1 className="section-title">About</h1>
+        <h1 className="section-title">About Nathamuni</h1>
         <div className="flex flex-col sm:flex-row gap-6 sm:gap-10 sm:items-center">
           <div
             className="glass-card w-48 sm:w-64 aspect-[4/5] overflow-hidden flex-shrink-0 mx-auto sm:mx-0"
@@ -63,8 +64,10 @@ export function AboutContent() {
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/generated/about-portrait.jpg"
-              alt="Nathamuni"
+              src={PERSON_IMAGE}
+              alt="Nathamuni S R, Tamil content creator and AI researcher from Trichy"
+              width={900}
+              height={1125}
               className="w-full h-full object-cover"
               data-testid="about-portrait-img"
             />
@@ -76,6 +79,19 @@ export function AboutContent() {
               </p>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="section" data-reveal data-testid="about-faq">
+        <h2 className="section-title">Quick answers</h2>
+        <p className="section-sub">The short version, for anyone searching the name.</p>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          {PROFILE.faq.map((item) => (
+            <div key={item.question} className="glass-card p-5 flex flex-col gap-2">
+              <h3 className="font-display text-base">{item.question}</h3>
+              <p className="text-white/70 text-sm leading-relaxed">{item.answer}</p>
+            </div>
+          ))}
         </div>
       </section>
 

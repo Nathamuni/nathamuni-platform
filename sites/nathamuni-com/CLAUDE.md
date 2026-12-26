@@ -44,6 +44,9 @@ npm test           # vitest
   `wrangler d1 migrations apply nathamuni-db --remote` before deploy), API `worker/patashala.mjs`,
   moderation from Telegram: `/patashala [verify|unverify|hide|show|renew ID]`
 - **Profile/bio copy:** `lib/profile.ts` — single source of truth for hero/about/metadata
+- **Search identity:** `lib/person.ts` (Person schema), `PROFILE.faq` in `lib/profile.ts` and
+  `public/llms.txt` state the same facts; change them together. `lib/video-seo.ts` cleans reel captions
+  into search titles. Owner's to-do list: `docs/seo-manual-tasks.md`
 - **Hero:** a static portrait (`components/hero/HeroPortrait.tsx`, `public/images/generated/about-portrait.jpg`);
   the hero video was dropped in v9 and `public/video/` no longer exists
 - **Watch in place:** reels with `youtubeStatus: "public"` play via the click-to-load

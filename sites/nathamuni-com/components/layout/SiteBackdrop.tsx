@@ -1,4 +1,5 @@
 import { ThemedImage } from '@/components/ui/ThemedImage'
+import { HERO_BG } from '@/lib/art'
 
 /**
  * The fixed layer behind every page: themed art, soft orbs and (optionally) a drifting
@@ -16,6 +17,7 @@ export function SiteBackdrop() {
           ariaHidden
           loading="eager"
           fetchPriority="low"
+          {...HERO_BG}
           className="site-backdrop-img"
         />
       </div>
