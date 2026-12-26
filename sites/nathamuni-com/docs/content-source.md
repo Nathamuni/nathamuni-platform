@@ -10,10 +10,10 @@ is not publishable without asking him. **Never invent facts.**
 - Nathamuni S R, 24, Tiruchirappalli (Trichy), Tamil Nadu, India. Tamil is core
   to his identity. Ethos he cites: *"Yaadhum oore yaavarum kelir"* (யாதும் ஊரே
   யாவரும் கேளிர்) — "every town is my town, everyone is my kin."
-- Identity line (exact): `☬ Fear lives in one place only... Thats in you Mind🗿 —
-  Distinguished Engr | Author | Calisthenics | Meditation | Memer | AI Architect | Generalist`
+- Identity line (first role changed by the owner, 2026-12-26): `☬ Fear lives in one place only... Thats in you Mind🗿 —
+  Chief AI Officer (CAIO) | Freelancer | Author | Calisthenics | Meditation | Memer | AI Architect | Generalist`
 - BE Computer Science & Engineering, Saranathan College of Engineering, 2020–2024.
-- **Current (since November 2026): independent — AI researcher (expert systems and AI for SMEs), AI advisor, consultant and freelancer. Not based in Chennai any more (worked there before); do not state a current city. Do not invent clients, rates or outcomes.**
+- **Current (since November 2026): independent — AI researcher (expert systems and AI for SMEs), AI advisor, consultant and freelancer. Also Chief AI Officer (CAIO), owner-confirmed 2026-12-26: company and start date not given, so never name one. Not based in Chennai any more (worked there before); do not state a current city. Do not invent clients, rates or outcomes.**
 - Previous: Software Engineer (Contract) → Engineer at Reveal IT Solutions
   (Jun 2024 – Mar 2026). Specializes in AI-driven ecosystems and offline-first
   mobile solutions. The "distinguished engineer at a startup" phrasing is his

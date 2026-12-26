@@ -20,8 +20,8 @@ that Nathamuni S R (@nathamuni_) is a separate, present-day person.
       Inspection: request indexing for `https://nathamuni.com/` and `https://nathamuni.com/about`.
 - [ ] **Bing Webmaster Tools**: https://www.bing.com/webmasters, then "Import from Google Search Console".
 - [ ] **Instagram**: Name field `Nathamuni S R | Tamil Creator`, website `https://nathamuni.com`.
-- [ ] **YouTube**: rename the channel to include "Nathamuni" and add `https://nathamuni.com` to its links.
-      "LogicAndLaunch" gives Google no reason to connect the channel to you.
+- [ ] **YouTube** (@nathamuniofficial, name already fine): add `https://nathamuni.com` to the channel links,
+      and replace the old "Logic & Launch" channel keywords with "Nathamuni", "Nathamuni S R".
 - [ ] **GitHub**: profile, Website, `https://nathamuni.com`.
 - [ ] **LinkedIn, Play Store developer page (BrainBox), any book listing**: same name, same link.
 

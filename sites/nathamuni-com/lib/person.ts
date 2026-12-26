@@ -25,7 +25,7 @@ export const personJsonLd = {
   url: SITE_URL,
   mainEntityOfPage: `${SITE_URL}/about`,
   image: `${SITE_URL}${PERSON_IMAGE}`,
-  jobTitle: ['Content Creator', PROFILE.jobTitle, 'Author'],
+  jobTitle: ['Content Creator', 'Chief AI Officer', 'Freelance AI Consultant', 'AI Researcher', 'Author'],
   description: PROFILE.metaDescription,
   disambiguatingDescription: PROFILE.disambiguation,
   nationality: { '@type': 'Country', name: 'India' },

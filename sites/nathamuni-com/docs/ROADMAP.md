@@ -46,7 +46,7 @@ abandoned; complete data with modest features reads as serious.
 
 ## Phase 4 — Scale & monetize (month 4+)
 
-- [ ] YouTube channel revival (@LogicAndLaunch): long-form versions of the
+- [ ] YouTube channel revival (@nathamuniofficial): long-form versions of the
       top-performing library topics; embed on detail pages (site becomes
       dual-source).
 - [ ] Digital product: course/cohort on the discipline-systems material, or

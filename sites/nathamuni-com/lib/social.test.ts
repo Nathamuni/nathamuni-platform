@@ -7,6 +7,6 @@ describe('SOCIAL_LINKS', () => {
   })
 
   it('has the exact YouTube channel URL', () => {
-    expect(SOCIAL_LINKS.youtube).toBe('https://www.youtube.com/@LogicAndLaunch')
+    expect(SOCIAL_LINKS.youtube).toBe('https://www.youtube.com/@nathamuniofficial')
   })
 })

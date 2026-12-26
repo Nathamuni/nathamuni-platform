@@ -177,8 +177,8 @@ async function graphPost(env, path, body) {
   return data
 }
 
-async function graphGet(env, path) {
-  const res = await fetch(`${GRAPH}${path}`, { headers: { authorization: `Bearer ${await getToken(env)}` } })
+export async function graphGet(env, path, signal) {
+  const res = await fetch(`${GRAPH}${path}`, { headers: { authorization: `Bearer ${await getToken(env)}` }, signal })
   const data = await res.json().catch(() => ({}))
   if (!res.ok) throw new Error(data?.error?.message || `Graph ${res.status}`)
   return data
