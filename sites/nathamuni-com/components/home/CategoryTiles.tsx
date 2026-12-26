@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { getCategoryCounts } from '@/lib/videos'
 import { getCategoryMeta } from '@/lib/categoryMeta'
+import { TILE, webpSrcSet } from '@/lib/art'
 import { TiltCard } from '@/components/fx/TiltCard'
 
 export function CategoryTiles() {
@@ -22,7 +23,14 @@ export function CategoryTiles() {
               <span className="category-tile-media">
                 {meta.image ? (
                   // eslint-disable-next-line @next/next/no-img-element
-                  <img src={meta.image} alt="" loading="lazy" className="category-tile-art" />
+                  <img
+                    srcSet={webpSrcSet(meta.image.replace(/\.jpg$/, ''), TILE.widths)}
+                    sizes={TILE.sizes}
+                    src={meta.image}
+                    alt=""
+                    loading="lazy"
+                    className="category-tile-art"
+                  />
                 ) : (
                   <span className="category-tile-icon" aria-hidden>
                     {meta.icon}

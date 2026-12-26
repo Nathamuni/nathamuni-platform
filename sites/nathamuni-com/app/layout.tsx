@@ -12,10 +12,9 @@ import { Footer } from '@/components/layout/Footer'
 import { AuthProvider } from '@/components/account/AuthProvider'
 import { AccountWidget } from '@/components/account/AccountWidget'
 import { SaveNudgeHost } from '@/components/account/SaveNudge'
-import { SOCIAL_LINKS } from '@/lib/social'
 import { SITE_URL } from '@/lib/site'
 import { PROFILE } from '@/lib/profile'
-import { BOOK } from '@/lib/book'
+import { PERSON_ID, personJsonLd } from '@/lib/person'
 import './globals.css'
 
 const outfit = Outfit({
@@ -31,7 +30,7 @@ const inter = Inter({
   variable: '--font-inter',
 })
 
-const defaultTitle = `${PROFILE.name} — Engineer, Author, Calisthenics, AI Architect`
+const defaultTitle = `${PROFILE.name} (@nathamuni_) — Tamil Creator, Calisthenics & AI`
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -43,9 +42,8 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     siteName: PROFILE.name,
-    url: SITE_URL,
-    title: defaultTitle,
-    description: PROFILE.metaDescription,
+    // No title, description or url here: every page inherits this object, so setting them
+    // made each shared link look like the homepage. Next fills them from the page's own.
     images: [{ url: '/images/generated/og-banner.jpg', width: 1200, height: 630 }],
   },
   twitter: {
@@ -65,35 +63,6 @@ export const viewport: Viewport = {
   themeColor: '#07070c',
 }
 
-// Rich Person entity. The extra attributes (full name, education, location,
-// expertise, authored book) exist to disambiguate this living creator from the
-// historical Sri Vaishnava saint "Nathamuni" — the decisive factor for Google
-// treating him as his own entity in branded search. @id makes the node
-// referenceable so other pages' schema can point at the same person.
-const personJsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'Person',
-  '@id': `${SITE_URL}/#person`,
-  name: PROFILE.name,
-  alternateName: PROFILE.alternateNames,
-  url: SITE_URL,
-  mainEntityOfPage: SITE_URL,
-  image: `${SITE_URL}/images/generated/about-portrait.jpg`,
-  jobTitle: PROFILE.jobTitle,
-  description: PROFILE.metaDescription,
-  nationality: PROFILE.nationality,
-  birthPlace: { '@type': 'Place', name: PROFILE.birthPlace },
-  homeLocation: { '@type': 'Place', name: PROFILE.homeLocation },
-  alumniOf: { '@type': 'CollegeOrUniversity', name: PROFILE.alumniOf },
-  knowsAbout: PROFILE.knowsAbout,
-  author: {
-    '@type': 'Book',
-    name: BOOK.title,
-    author: { '@id': `${SITE_URL}/#person` },
-  },
-  sameAs: [SOCIAL_LINKS.instagram, SOCIAL_LINKS.youtube, PROFILE.githubUrl],
-}
-
 // A distinct WebSite node enables the sitelinks search box and names the site
 // entity, so a branded query can surface the site's own search.
 const websiteJsonLd = {
@@ -103,7 +72,7 @@ const websiteJsonLd = {
   url: SITE_URL,
   name: PROFILE.name,
   description: PROFILE.metaDescription,
-  publisher: { '@id': `${SITE_URL}/#person` },
+  publisher: { '@id': PERSON_ID },
   potentialAction: {
     '@type': 'SearchAction',
     target: { '@type': 'EntryPoint', urlTemplate: `${SITE_URL}/videos?q={search_term_string}` },
@@ -125,7 +94,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', ...personJsonLd }) }}
         />
         <script
           type="application/ld+json"

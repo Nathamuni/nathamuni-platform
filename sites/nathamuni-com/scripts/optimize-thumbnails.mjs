@@ -32,6 +32,10 @@ const OUT_DIR = path.join(SITE_ROOT, 'public', 'images', 'thumbnails')
 // Story posters can't move out of public/ — the .mp4 they sit beside must stay
 // served — so WebP siblings are written in place and gitignored.
 const STORIES_DIR = path.join(SITE_ROOT, 'public', 'stories')
+// Hero, portrait and tile art. Same deal: tracked JPEGs, gitignored WebP siblings.
+const ART_DIR = path.join(SITE_ROOT, 'public', 'images', 'generated')
+/** Widths built per file, by name prefix. Keep in step with lib/art.ts. */
+const ART_WIDTHS = { 'hero-bg': [960, 1920], 'about-portrait': [480, 900], 'cat-': [480, 900] }
 
 const WIDTH = 540
 const WEBP_QUALITY = 76
@@ -118,6 +122,31 @@ async function main() {
   }
 
   await optimiseStoryPosters()
+  await optimiseArt()
+}
+
+/**
+ * Emits <name>-<width>.webp beside the hero, portrait and tile JPEGs. The pages request
+ * these unconditionally through srcset, so any failure stops the build.
+ */
+async function optimiseArt() {
+  let built = 0
+  let skipped = 0
+  for (const file of fs.readdirSync(ART_DIR).filter((f) => /\.jpg$/i.test(f))) {
+    const prefix = Object.keys(ART_WIDTHS).find((p) => file.startsWith(p))
+    if (!prefix) continue
+    const src = path.join(ART_DIR, file)
+    for (const width of ART_WIDTHS[prefix]) {
+      const out = path.join(ART_DIR, file.replace(/\.jpg$/i, `-${width}.webp`))
+      if (!isStale(src, out)) {
+        skipped++
+        continue
+      }
+      await sharp(src).resize({ width, withoutEnlargement: true }).webp({ quality: 74 }).toFile(out)
+      built++
+    }
+  }
+  console.log(`optimize-thumbnails: site art — ${built} built, ${skipped} cached`)
 }
 
 /**

@@ -1,31 +1,39 @@
-# SEO — Your Manual Tasks (crisp)
+# SEO: what is done, and what only the owner can do
 
-Everything code-side is done. These need **you** (accounts/logins). ~25 min total, in order:
+Updated 2026-12-26. The problem: "Nathamuni" is also the name of the 9th-10th century Sri
+Vaishnava acharya, so Google and AI assistants answer about him. Every step below tells them
+that Nathamuni S R (@nathamuni_) is a separate, present-day person.
 
-## Do once (this week)
+## Done in code or Cloudflare
 
-- [ ] **1. Google Search Console** (5 min) — https://search.google.com/search-console
-      Add **Domain property** `nathamuni.com` → verify via **DNS TXT** (Cloudflare → DNS → paste the TXT record Google shows).
-- [ ] **2. Submit sitemap** (1 min) — GSC → Sitemaps → add `https://nathamuni.com/sitemap.xml`
-- [ ] **3. Request indexing** (2 min) — GSC → URL Inspection → `https://nathamuni.com/` → **Request indexing**. Repeat for `/about`.
-- [ ] **4. Bing Webmaster Tools** (3 min) — https://www.bing.com/webmasters → **Import from Google Search Console**. (Covers DuckDuckGo + AI search too.)
-- [ ] **5. Instagram bio link** (2 min) — put `https://nathamuni.com` in the @nathamuni_ bio. Google matches this against the site's Person schema.
-- [ ] **6. YouTube channel link** (2 min) — @LogicAndLaunch → Customization → Links → add `https://nathamuni.com`.
-- [ ] **7. Rich Results Test** (3 min) — https://search.google.com/test/rich-results → test `https://nathamuni.com/` after the PR deploys; confirm WebSite + Person detected.
+- `http://` redirects to `https://`; `www.nathamuni.com` redirects to `nathamuni.com`
+- Person + ProfilePage structured data with a "not the acharya" line (`lib/person.ts`)
+- "Quick answers" on /about and a matching `public/llms.txt` (edit both together)
+- Clean search titles for reels whose caption is a link, tags or an emoji (`lib/video-seo.ts`)
+- Image sitemap, portrait at `/images/nathamuni-s-r.jpg`
+- New pages are announced to Bing and others daily (`scripts/indexnow.mjs`)
 
-## Do whenever you touch those profiles (compounding)
+## Only you can do these (about 20 minutes, in order)
 
-- [ ] GitHub profile → website field → `https://nathamuni.com`
-- [ ] LinkedIn / dev.to / any book listing → link the site
-- [ ] Every new backlink from a real site strengthens "Nathamuni = nathamuni.com"
+- [ ] **Google Search Console**: https://search.google.com/search-console. The domain already has a
+      verification record. Sitemaps: submit `https://nathamuni.com/sitemap.xml`. Then URL
+      Inspection: request indexing for `https://nathamuni.com/` and `https://nathamuni.com/about`.
+- [ ] **Bing Webmaster Tools**: https://www.bing.com/webmasters, then "Import from Google Search Console".
+- [ ] **Instagram**: Name field `Nathamuni S R | Tamil Creator`, website `https://nathamuni.com`.
+- [ ] **YouTube**: rename the channel to include "Nathamuni" and add `https://nathamuni.com` to its links.
+      "LogicAndLaunch" gives Google no reason to connect the channel to you.
+- [ ] **GitHub**: profile, Website, `https://nathamuni.com`.
+- [ ] **LinkedIn, Play Store developer page (BrainBox), any book listing**: same name, same link.
+
+## What moves the ranking after that
+
+- Links from other sites: interviews, podcasts, guest posts, college or event pages. Ask each one
+  to write "Nathamuni S R" and link to nathamuni.com.
+- A Wikidata entry, once two or three independent articles about you exist. Before that it is
+  likely to be deleted.
 
 ## Check monthly
 
-- [ ] GSC → **Performance** → query "nathamuni": watch impressions + average position.
-      Expect movement 1–4 weeks after step 1–3.
-
-## Reality check
-
-The 10th-century acharya's Wikipedia page also ranks for "Nathamuni". You'll own the
-site-name display and navigational results fast; outranking Wikipedia on the bare query
-needs the backlink steps above plus time. No code change can shortcut that.
+- Search Console, Performance, queries containing "nathamuni": impressions and position.
+- Expect "Nathamuni S R", "nathamuni instagram" and "nathamuni calisthenics" to move first. The
+  bare word "Nathamuni" competes with Wikipedia and may never be a guaranteed first place.

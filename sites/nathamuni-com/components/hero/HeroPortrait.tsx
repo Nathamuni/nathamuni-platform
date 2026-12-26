@@ -1,4 +1,5 @@
 import { ThemedImage } from '@/components/ui/ThemedImage'
+import { PORTRAIT } from '@/lib/art'
 
 export function HeroPortrait() {
   return (
@@ -6,7 +7,8 @@ export function HeroPortrait() {
       <span className="hero-portrait-ring" aria-hidden />
       <ThemedImage
         base="/images/generated/about-portrait"
-        alt="Nathamuni portrait"
+        alt="Nathamuni S R, Tamil creator and AI researcher from Trichy"
+        {...PORTRAIT}
         className="hero-portrait-img"
         fetchPriority="high"
         testId="hero-portrait-img"

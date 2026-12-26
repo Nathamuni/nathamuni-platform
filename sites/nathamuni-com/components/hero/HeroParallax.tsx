@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from 'react'
 import { ThemedImage } from '@/components/ui/ThemedImage'
+import { HERO_BG } from '@/lib/art'
 
 /**
  * Renders the hero section with pointer-parallax depth: floating gradient
@@ -54,7 +55,9 @@ export function HeroParallax({ children }: { children: React.ReactNode }) {
           alt=""
           ariaHidden
           loading="eager"
-          fetchPriority="low"
+          // The largest thing painted on phones, so it must not queue behind the scripts.
+          fetchPriority="high"
+          {...HERO_BG}
           className="hero-backdrop"
         />
       </div>

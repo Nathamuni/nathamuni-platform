@@ -47,6 +47,8 @@ public/videos.json
 public/images/thumbnails/
 # WebP siblings generated beside the tracked story posters
 public/stories/*.webp
+# Responsive WebP variants of the hero, portrait and tile art
+public/images/generated/*.webp
 
 # wrangler dev local state and bundle scratch (miniflare sqlite, temp bundles)
 .wrangler/

@@ -1,4 +1,5 @@
 import { ALT_THEME_IDS } from '@/lib/themes'
+import { webpSrcSet } from '@/lib/art'
 
 /**
  * An image with a recoloured twin per theme (`<base>-<theme>.<ext>`).
@@ -18,6 +19,8 @@ export function ThemedImage({
   loading,
   fetchPriority,
   ariaHidden,
+  widths,
+  sizes,
 }: {
   base: string
   ext?: string
@@ -27,11 +30,17 @@ export function ThemedImage({
   loading?: 'eager' | 'lazy'
   fetchPriority?: 'high' | 'low' | 'auto'
   ariaHidden?: boolean
+  /** Built WebP widths (lib/art.ts). Omit to serve the plain file only. */
+  widths?: readonly number[]
+  sizes?: string
 }) {
+  const responsive = (path: string) =>
+    widths ? { srcSet: webpSrcSet(path, widths), sizes } : {}
   return (
     <>
       {/* eslint-disable @next/next/no-img-element */}
       <img
+        {...responsive(base)}
         src={`${base}.${ext}`}
         alt={alt}
         aria-hidden={ariaHidden || undefined}
@@ -43,6 +52,7 @@ export function ThemedImage({
       {ALT_THEME_IDS.map((id) => (
         <img
           key={id}
+          {...responsive(`${base}-${id}`)}
           src={`${base}-${id}.${ext}`}
           alt=""
           aria-hidden="true"

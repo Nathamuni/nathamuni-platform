@@ -124,6 +124,10 @@ jobs:
         with:
           node-version: 22
 
+      # Covers the last 3 days, so a reel whose deploy is still running goes out tomorrow.
+      - name: Tell search engines about new pages (IndexNow)
+        run: node scripts/indexnow.mjs
+
       # 1 Gemini call/day → lib/ideas.json (read by /ideas and the report). Fail-soft.
       - name: Generate today's reel ideas
         env:
