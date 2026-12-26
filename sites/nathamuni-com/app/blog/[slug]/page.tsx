@@ -114,7 +114,9 @@ export default async function BlogPostPage({
                       width={photo.width}
                       height={photo.height}
                       loading="lazy"
-                      className="rounded-xl max-h-[70vh] w-auto max-w-full"
+                      // width set from the ratio, so the space is held before the photo loads
+                      style={{ width: `min(100%, ${((70 * photo.width) / photo.height).toFixed(1)}vh)` }}
+                      className="rounded-xl h-auto"
                     />
                     <figcaption className="text-xs text-white/55 mt-2">{photo.caption}</figcaption>
                   </figure>
