@@ -22,6 +22,8 @@ export interface Post {
   category: string
   tags: string[]
   publishedDate: string
+  /** A `note` is a short post (250-600 words); everything else is a full essay. */
+  kind?: 'note'
   relatedVideoId?: string
   /** Paragraphs split by blank lines; `## ` starts a heading; `[text](https://…)` is a link. */
   body: string
