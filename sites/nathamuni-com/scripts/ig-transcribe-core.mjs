@@ -35,3 +35,15 @@ export function mergeResults(existing, results, meta, { model, now }) {
   )
   return { transcripts: sorted, added }
 }
+
+/**
+ * What the public reel page needs from Gemini's answer: a search title, and a `hold` that keeps
+ * the text private unless Gemini says the creator is the one speaking (lib/transcript-rule.mjs).
+ */
+export function publishFields(r) {
+  const topic = String(r.topic ?? '').replace(/\s+/g, ' ').trim()
+  return {
+    ...(topic && topic.length <= 60 ? { topic } : {}),
+    ...(r.own_words === true ? {} : { hold: 'not the creator speaking' }),
+  }
+}

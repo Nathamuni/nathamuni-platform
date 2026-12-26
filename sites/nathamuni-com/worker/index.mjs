@@ -27,7 +27,8 @@ import {
 
 const MODEL = '@cf/baai/bge-m3'
 const TOP_K = 12
-const EMBED_BATCH = 90
+// Documents now carry reel transcripts (about 1,800 characters each), so keep each call well under the model limit.
+const EMBED_BATCH = 30
 
 // @cf/meta/llama-3.1-8b-instruct (the model this project would have reached
 // for by default) was deprecated by Cloudflare on 2026-05-30. glm-4.7-flash

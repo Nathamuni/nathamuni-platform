@@ -46,7 +46,7 @@ npm test           # vitest
 - **Profile/bio copy:** `lib/profile.ts` — single source of truth for hero/about/metadata
 - **Search identity:** `lib/person.ts` (Person schema), `PROFILE.faq` in `lib/profile.ts` and
   `public/llms.txt` state the same facts; change them together. `lib/video-seo.ts` cleans reel captions
-  into search titles. Owner's to-do list: `docs/seo-manual-tasks.md`
+  into search titles. Reel transcripts (`lib/transcripts.json`) are public on reel pages and in search unless `lib/transcript-rule.mjs` keeps them back; add `"hold": "reason"` to an entry to hide it, `"topic"` to set its search title. Owner's to-do list: `docs/seo-manual-tasks.md`
 - **Hero:** a static portrait (`components/hero/HeroPortrait.tsx`, `public/images/generated/about-portrait.jpg`);
   the hero video was dropped in v9 and `public/video/` no longer exists
 - **Watch in place:** reels with `youtubeStatus: "public"` play via the click-to-load

@@ -20,7 +20,7 @@
 
 - [About](https://nathamuni.com/about): who he is, quick answers, full story
 - [Home](https://nathamuni.com/): latest videos and writing
-- [Videos](https://nathamuni.com/videos): searchable video library
+- [Videos](https://nathamuni.com/videos): searchable video library; most reel pages carry the full transcript in English and Tamil
 - [Blog](https://nathamuni.com/blog): essays on training, ADHD, local-first AI, meditation
 - [Books](https://nathamuni.com/books): "The Silence That Haunts", with a free sample
 - [Courses](https://nathamuni.com/courses): free courses on consistency, flexibility, calisthenics, diet and local AI

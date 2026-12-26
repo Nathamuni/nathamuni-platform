@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next'
 import { getAllVideos } from '@/lib/videos'
+import { getTranscript } from '@/lib/transcripts'
 import { getAllPosts } from '@/lib/blog'
 import { getAllCourses } from '@/lib/courses'
 import { getAllSessions } from '@/lib/sessions'
@@ -47,7 +48,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }))
   const videoRoutes: MetadataRoute.Sitemap = getAllVideos().map((video) => ({
     url: `${SITE_URL}/videos/${video.id}`,
-    lastModified: video.publishedDate,
+    lastModified: getTranscript(video)?.updated ?? video.publishedDate,
     priority: 0.7,
     images: video.thumbnail ? [`${SITE_URL}${video.thumbnail}`] : undefined,
   }))

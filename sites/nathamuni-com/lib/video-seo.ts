@@ -46,7 +46,9 @@ function isMeaningful(cleaned: string): boolean {
   return (cleaned.match(/\p{L}/gu) ?? []).length >= 6
 }
 
-export function videoSeoTitle(video: Video): string {
+/** `topic` comes from the reel's transcript and wins: it says what the reel is about. */
+export function videoSeoTitle(video: Video, topic?: string): string {
+  if (topic) return clip(topic, MAX_TITLE)
   const cleaned = cleanCaption(video.title)
   if (isMeaningful(cleaned)) return clip(cleaned, MAX_TITLE)
   // Several untitled posts can share a day; the sync numbers their ids -2, -3, …
@@ -54,7 +56,10 @@ export function videoSeoTitle(video: Video): string {
   return `${video.category} ${kindOf(video)}, ${niceDate(video.publishedDate)}${nth ? ` (${nth})` : ''}`
 }
 
-export function videoSeoDescription(video: Video): string {
+export function videoSeoDescription(video: Video, topic?: string): string {
+  if (topic) {
+    return `${topic}${/[.!?]$/.test(topic) ? '' : '.'} Reel by Nathamuni S R (@nathamuni_), Tamil creator from Trichy, with the full transcript in English and Tamil. ${niceDate(video.publishedDate)}.`
+  }
   const lead = cleanCaption(video.shortDescription)
   const credit = `${kindOf(video)} by Nathamuni S R (@nathamuni_), Tamil creator from Trichy. ${video.category}, ${niceDate(video.publishedDate)}.`
   if (!isMeaningful(lead)) return credit

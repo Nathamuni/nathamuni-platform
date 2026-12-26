@@ -32,4 +32,15 @@ describe('VideoDetail', () => {
     render(<VideoDetail video={video} />)
     expect(screen.queryByTestId('video-detail-lessons')).not.toBeInTheDocument()
   })
+
+  it('shows the transcript with its topic as a heading, and nothing without one', () => {
+    const video = getVideoBySlug('ready-to-not-quit')!
+    const transcript = { topic: 'Do Not Quit', english: ['Wake up early.'], original: ['சீக்கிரம் எழு.'], updated: '2026-12-26' }
+    const { unmount } = render(<VideoDetail video={video} transcript={transcript} />)
+    expect(screen.getByRole('heading', { name: 'Do Not Quit' })).toBeInTheDocument()
+    expect(screen.getByText('Wake up early.')).toBeInTheDocument()
+    unmount()
+    render(<VideoDetail video={video} />)
+    expect(screen.queryByTestId('reel-transcript')).not.toBeInTheDocument()
+  })
 })
