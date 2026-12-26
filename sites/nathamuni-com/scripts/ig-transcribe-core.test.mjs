@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { selectPending, mergeResults, shortcodeOf } from './ig-transcribe-core.mjs'
+import { selectPending, mergeResults, shortcodeOf, publishFields } from './ig-transcribe-core.mjs'
 
 const m = (sc, ts, type = 'VIDEO') => ({
   media_type: type,
@@ -60,5 +60,14 @@ describe('mergeResults', () => {
     const { transcripts, added } = mergeResults(existing, {}, {}, opts)
     expect(added).toBe(0)
     expect(transcripts.z.text).toBe('old')
+  })
+})
+
+describe('publishFields', () => {
+  it('keeps the search title and holds back anything not clearly his own speech', () => {
+    expect(publishFields({ topic: ' Rice  Water for Hair ', own_words: true })).toEqual({ topic: 'Rice Water for Hair' })
+    expect(publishFields({ topic: 'A song', own_words: false }).hold).toBeTruthy()
+    expect(publishFields({}).hold).toBeTruthy()
+    expect(publishFields({ topic: 'x'.repeat(61), own_words: true })).toEqual({})
   })
 })

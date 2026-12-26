@@ -5,13 +5,23 @@ import { PlaceholderArt } from './PlaceholderArt'
 import { VideoCard } from './VideoCard'
 import { Thumbnail } from '@/components/ui/Thumbnail'
 import { YouTubePlayer } from './YouTubePlayer'
+import { ReelTranscript } from './ReelTranscript'
+import type { Transcript } from '@/lib/transcripts'
 
 function formatDate(iso: string): string {
   const d = new Date(iso + 'T00:00:00')
   return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })
 }
 
-export function VideoDetail({ video, related = [] }: { video: Video; related?: Video[] }) {
+export function VideoDetail({
+  video,
+  related = [],
+  transcript = null,
+}: {
+  video: Video
+  related?: Video[]
+  transcript?: Transcript | null
+}) {
   const meta = getCategoryMeta(video.category)
   return (
     <>
@@ -83,6 +93,7 @@ export function VideoDetail({ video, related = [] }: { video: Video; related?: V
           </a>
         </div>
       </article>
+      {transcript && <ReelTranscript transcript={transcript} />}
       {related.length > 0 && (
         <section className="section" data-testid="related-videos">
           <h2 className="section-title">More like this</h2>

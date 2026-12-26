@@ -4,6 +4,7 @@ import { getAllVideos, getVideoBySlug } from '@/lib/videos'
 import { SITE_URL } from '@/lib/site'
 import { personRef } from '@/lib/person'
 import { videoSeoDescription, videoSeoTitle } from '@/lib/video-seo'
+import { getTranscript } from '@/lib/transcripts'
 import { VideoDetail } from '@/components/video/VideoDetail'
 
 export function generateStaticParams() {
@@ -18,8 +19,9 @@ export async function generateMetadata({
   const { slug } = await params
   const video = getVideoBySlug(slug)
   if (!video) return {}
-  const title = videoSeoTitle(video)
-  const description = videoSeoDescription(video)
+  const topic = getTranscript(video)?.topic
+  const title = videoSeoTitle(video, topic)
+  const description = videoSeoDescription(video, topic)
   return {
     title,
     description,
@@ -51,11 +53,14 @@ export default async function VideoDetailPage({
     .filter((v) => v.category === video.category && v.id !== video.id)
     .slice(0, 4)
 
+  const transcript = getTranscript(video)
+
   const videoJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'VideoObject',
-    name: videoSeoTitle(video),
-    description: videoSeoDescription(video),
+    name: videoSeoTitle(video, transcript?.topic),
+    description: videoSeoDescription(video, transcript?.topic),
+    transcript: transcript?.english.join('\n\n'),
     thumbnailUrl: video.thumbnail ? `${SITE_URL}${video.thumbnail}` : undefined,
     // Google wants a time zone here; a bare date is reported as an invalid value.
     uploadDate: new Date(video.publishedAt ?? `${video.publishedDate}T00:00:00Z`).toISOString(),
@@ -80,10 +85,10 @@ export default async function VideoDetailPage({
       {video.mediaType !== 'post' && (
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(videoJsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(videoJsonLd).replace(/</g, '\\u003c') }}
         />
       )}
-      <VideoDetail video={video} related={related} />
+      <VideoDetail video={video} related={related} transcript={transcript} />
     </>
   )
 }

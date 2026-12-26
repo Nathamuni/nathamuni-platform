@@ -12,6 +12,7 @@
 import { readFileSync, writeFileSync, unlinkSync } from 'node:fs'
 import { execFileSync } from 'node:child_process'
 import path from 'node:path'
+import { publishFields } from './ig-transcribe-core.mjs'
 
 const KEY = process.env.GEMINI_API_KEY
 const MODEL = process.env.TRANSCRIBE_MODEL || 'gemini-3.5-flash'
@@ -28,7 +29,9 @@ Return JSON only.
 - language: "ta", "en" or "mixed".
 - transcript: exactly what he says, in order. Write Tamil words in Tamil script and English words in English letters, as spoken. Do not translate, summarise or invent. Mark unclear parts as [unclear].
 - english: a faithful English translation of the whole transcript.
-- hook: his first sentence, exactly as spoken (same script rules as transcript).`
+- hook: his first sentence, exactly as spoken (same script rules as transcript).
+- topic: a plain English search title for what the reel is about, at most 50 characters, no emoji, no hashtags, no clickbait. Example: Rice Water for Hair: Tamil Hair Care Tips.
+- own_words: true only if the main speech is the creator talking. false if it is a song, a film or TV clip, or someone else's audio.`
 
 const SCHEMA = {
   type: 'OBJECT',
@@ -38,8 +41,10 @@ const SCHEMA = {
     transcript: { type: 'STRING' },
     english: { type: 'STRING' },
     hook: { type: 'STRING' },
+    topic: { type: 'STRING' },
+    own_words: { type: 'BOOLEAN' },
   },
-  required: ['speech', 'language', 'transcript', 'english', 'hook'],
+  required: ['speech', 'language', 'transcript', 'english', 'hook', 'topic', 'own_words'],
 }
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
@@ -86,7 +91,7 @@ for (const { shortcode, wav } of manifest) {
     results[shortcode] =
       !r.speech || !text
         ? { status: 'no-speech' }
-        : { status: 'ok', lang: r.language, text, english: (r.english ?? '').trim(), hook: (r.hook ?? '').trim() }
+        : { status: 'ok', lang: r.language, text, english: (r.english ?? '').trim(), hook: (r.hook ?? '').trim(), ...publishFields(r) }
     console.log(`${shortcode}: ${results[shortcode].status} ${r.language ?? ''} in ${Math.round((Date.now() - t) / 1000)}s`)
   } catch (err) {
     console.log(`${shortcode}: error ${err.message}`)

@@ -7,7 +7,8 @@
     "hook": "ஏம்மா சுமதி அக்கா, கொஞ்சமாவது மனசாட்சி வேணாமாடா? என் வாழ்க்கையில இந்த மாதிரி ஒரு மட்டமான சாஃப்ட்வேர எங்கேயுமே பார்த்தது கிடையாது.",
     "publishedAt": "2026-12-24T13:14:30+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-25T02:44:31.678Z"
+    "transcribedAt": "2026-12-25T02:44:31.678Z",
+    "topic": "Bad Billing Software: A Tamil Comedy Story"
   },
   "DhQTKhLxHZA": {
     "status": "ok",
@@ -17,7 +18,8 @@
     "hook": "உனக்கு நான் புரோடாக்ட் அனுப்புறேன், நீ எனக்கு இந்த அளவுக்கு வீடியோ போடு, உனக்கு முன்னாடியே பே பண்ணிடுறேன்.",
     "publishedAt": "2026-12-22T14:50:26+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-23T02:34:08.921Z"
+    "transcribedAt": "2026-12-23T02:34:08.921Z",
+    "topic": "Selling Filter Coffee on the Street: Interview"
   },
   "DhPUCmdxuat": {
     "status": "ok",
@@ -27,7 +29,8 @@
     "hook": "ஹாய் எல்லாருக்கும் வணக்கம்ங்கையா. இன்னைக்கு நம்ம ஹேர் கேர் சீரிஸ்ல நம்ம முடிய எப்படி ஆர்கானிக்கா சாஃப்ட்டா அப்படியே சில்க் மாதிரி ஆக்கலாம் அப்படின்றத பாக்கலாமா?",
     "publishedAt": "2026-12-22T05:35:29+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-23T02:34:08.921Z"
+    "transcribedAt": "2026-12-23T02:34:08.921Z",
+    "topic": "Rice Water for Hair: Tamil Hair Care Tips"
   },
   "DhGCEh5RiPH": {
     "status": "ok",
@@ -37,7 +40,8 @@
     "hook": "போன வீடியோல ரோஸ்ட் வீடியோன்னு நினைச்சு டிரிகர் ஆன சில பேரு 'ப்ரோ ஃப்ரீடம் ஆப் ஸ்பீச்ன்னா என்னன்னு தெரியுமா? அவங்க கருத்த அவங்க வெளிப்படுத்துறாங்க அதுல என்ன தப்பு?' அப்படின்னு சொல்லிட்டு கேட்டாங்க.",
     "publishedAt": "2026-12-18T15:08:40+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-19T02:34:41.214Z"
+    "transcribedAt": "2026-12-19T02:34:41.214Z",
+    "topic": "How Instagram Metrics Really Work"
   },
   "DhA5lMKRouN": {
     "status": "ok",
@@ -47,7 +51,8 @@
     "hook": "views-க்காக likes-க்காக மட்டும் வீடியோ போடலைங்க.",
     "publishedAt": "2026-12-16T15:15:14+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-17T02:34:30.799Z"
+    "transcribedAt": "2026-12-17T02:34:30.799Z",
+    "topic": "How to Make Reels: Hooks and Retention"
   },
   "Dg-IiGwRQ-3": {
     "status": "ok",
@@ -57,7 +62,8 @@
     "hook": "Actually எனக்கு நிறைய கேள்வி இருக்கு.",
     "publishedAt": "2026-12-15T13:27:34+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-16T00:43:21.608Z"
+    "transcribedAt": "2026-12-16T00:43:21.608Z",
+    "hold": "interviewer speaking"
   },
   "Dgxo_grhusx": {
     "status": "ok",
@@ -67,7 +73,8 @@
     "hook": "என்ன சொல்றது?",
     "publishedAt": "2026-12-10T18:12:55+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-11T02:34:05.849Z"
+    "transcribedAt": "2026-12-11T02:34:05.849Z",
+    "topic": "Why Vedic Patashala Students Need Support"
   },
   "DguLydmvljC": {
     "status": "ok",
@@ -77,7 +84,8 @@
     "hook": "நான் சின்ன வயசுல இருந்து பார்த்தேனா ஒரு ஒரு 9 இயர்ஸா பாடசாலையில படிச்சேன்.",
     "publishedAt": "2026-12-09T08:50:31+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-09T12:20:02.159Z"
+    "transcribedAt": "2026-12-09T12:20:02.159Z",
+    "topic": "Food and Fitness for Patashala Students"
   },
   "DgnEgLyP8yY": {
     "status": "ok",
@@ -87,7 +95,8 @@
     "hook": "நண்பர்களே வாழ்க்கையே சிரமமா இருக்கு நண்பர்களே.",
     "publishedAt": "2026-12-06T14:47:33+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-07T02:33:25.229Z"
+    "transcribedAt": "2026-12-07T02:33:25.229Z",
+    "hold": "film dialogue"
   },
   "Dgm9mKpvyAw": {
     "status": "ok",
@@ -97,7 +106,8 @@
     "hook": "இது RAM series part 5.",
     "publishedAt": "2026-12-06T13:39:58+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-07T02:33:25.229Z"
+    "transcribedAt": "2026-12-07T02:33:25.229Z",
+    "topic": "Ram The Nobody, Part 5: The Rotten Mangoes"
   },
   "Dgjw1ByRDq5": {
     "status": "ok",
@@ -107,7 +117,8 @@
     "hook": "இது ராம் சீரீஸ் பார்ட் 4.",
     "publishedAt": "2026-12-05T07:42:26+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-05T12:17:45.130Z"
+    "transcribedAt": "2026-12-05T12:17:45.130Z",
+    "topic": "Ram The Nobody, Part 4: A Month’s Salary Lost"
   },
   "DgiOMr-TSAM": {
     "status": "ok",
@@ -117,7 +128,8 @@
     "hook": "நண்பர்களே யார்கிட்டையும் சொல்ல வேண்டாம்.",
     "publishedAt": "2026-12-04T17:22:10+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-05T02:34:07.668Z"
+    "transcribedAt": "2026-12-05T02:34:07.668Z",
+    "topic": "Making Animated Stories with AI"
   },
   "DghvVWNBNkQ": {
     "status": "ok",
@@ -127,17 +139,19 @@
     "hook": "இது RAM series part 3.",
     "publishedAt": "2026-12-04T12:58:07+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-05T02:34:07.668Z"
+    "transcribedAt": "2026-12-05T02:34:07.668Z",
+    "topic": "Ram The Nobody, Part 3: The Fruit Shop"
   },
   "DgfIu_nvJry": {
     "status": "ok",
     "lang": "mixed",
-    "text": "இன்னைக்கு ராம்நாத் கோவிந்த் series part 2 பாப்போமா? சுமாரா படிச்ச இந்த பையனுக்கு எந்த வேலையும் கிடைக்கல. வீட்ல கடன் இருக்கு. என்ன பண்றதுனே தெரியாம திண்டாடிக்கிட்டு இருக்கான். படிச்ச படிப்புக்கு தான் வேலை இல்ல. பக்கத்துல இருக்கிற கடையிலயாச்சு வேலை தேடுவோம்னு போகும்போது ஒரு பழக்கடைக்காரன்கிட்ட போய் வேலை கேட்கிறான். அவரும் இவனோட நிலைமையை பார்த்துட்டு ஏதாச்சும் வேலை கொடுக்கலாம்னு யோசிக்கிறாரு. உனக்கு ஏதாச்சும் வேலை தெரியுமாப்பா அப்படின்னு கேட்கும்போது எனக்கு வேலையெல்லாம் பெருசா தெரியாதுங்க. ஆனா பார்த்து கத்துப்பேங்க அப்படின்னு சொல்றான். சரிப்பா நீ நாளைக்கு காலம்பர 6 மணிக்கு வந்துரு அப்படின்னு இவர் சொல்லி அனுப்புறாரு. அதே மாதிரி மறுநாள் காலம்பர 6 மணிக்கே அவனும் வந்து நிக்கிறான். காலம்பர இடத்தை சுத்தம் பண்றது, பெட்டி தூக்கி வைக்கிறது, customer-ட்ட பேசுறது போன்ற எல்லா வேலையும் இவனே பாக்குறான். முதல் நாள் முடிவுல யாருமே இவனை பெருசா கண்டுக்கல. ஆனா இவனுக்கு அதை பத்தி ஒரு கவலையும் இல்ல. கிடைச்சது சின்ன வேலையா இருந்தாலுமே அதுல என்ன கத்துக்கலாம் அப்படின்றது மட்டும் தான் இவன் மண்டைக்குள்ள ஓடிக்கிட்டு இருக்கு. இப்படியே நாட்கள் ஓடுது, ஒரு மாசம் கிட்ட ஆகுது. வெறும் பழம் விக்கிறதை மட்டும் இல்லாம அந்த பழம் எவ்வளவு ரூபாய்க்கு வாங்குறாங்க, அது வேஸ்ட் ஆகாம இருக்குறதுக்கு என்னென்ன பண்றாங்க அப்படின்ற மொத்த விஷயத்தையும் இவன் கத்துக்குறான். இன்னைக்கு நான் சின்ன இடத்துல குறைந்த சம்பளத்துல ஒரு வேலைய பாக்கலாம். ஆனா ஒரு நாள் கண்டிப்பா எல்லாம் மாறும் அப்படின்ற நம்பிக்கை மட்டும் இவனுக்கு குறையல. இந்த part-ோட continuation பங்கமா இருக்க போகுது. மறக்காம follow பண்ணிக்கோங்க.",
-    "english": "Shall we watch Part 2 of the Ram Nath Kovind series today? This average-studying guy didn't get any job. There is debt at home. He is struggling, not knowing what to do. Since he didn't get a job related to his studies, when he goes to look for a job at a nearby shop, he asks for work from a fruit seller. Seeing his situation, the seller thinks about giving him some work. When he asks, 'Do you know any work, kid?', he replies, 'I don't know much work, sir. But I will watch and learn.' The seller sends him off saying, 'Alright, come tomorrow morning at 6 AM.' Similarly, the next day at 6 AM, he comes and stands ready. Cleaning the place in the morning, lifting boxes, talking to customers—he handles all these tasks himself. At the end of the first day, no one really paid attention to him. But he had no worries about that. Even if it was a small job he got, his mind was only focused on what he could learn from it. Days pass like this, nearly a month goes by. Not just selling fruit, he learns everything—how much the fruit is bought for, what they do to prevent it from getting wasted, and all the details. 'Today I might be working in a small place for low pay. But one day, everything will definitely change'—his faith never wavered. The continuation of this part is going to be epic. Don't forget to follow!",
-    "hook": "இன்னைக்கு ராம்நாத் கோவிந்த் series part 2 பாப்போமா?",
+    "text": "இன்னைக்கு Ram The Nobody series part 2 பாப்போமா? சுமாரா படிச்ச இந்த பையனுக்கு எந்த வேலையும் கிடைக்கல. வீட்ல கடன் இருக்கு. என்ன பண்றதுனே தெரியாம திண்டாடிக்கிட்டு இருக்கான். படிச்ச படிப்புக்கு தான் வேலை இல்ல. பக்கத்துல இருக்கிற கடையிலயாச்சு வேலை தேடுவோம்னு போகும்போது ஒரு பழக்கடைக்காரன்கிட்ட போய் வேலை கேட்கிறான். அவரும் இவனோட நிலைமையை பார்த்துட்டு ஏதாச்சும் வேலை கொடுக்கலாம்னு யோசிக்கிறாரு. உனக்கு ஏதாச்சும் வேலை தெரியுமாப்பா அப்படின்னு கேட்கும்போது எனக்கு வேலையெல்லாம் பெருசா தெரியாதுங்க. ஆனா பார்த்து கத்துப்பேங்க அப்படின்னு சொல்றான். சரிப்பா நீ நாளைக்கு காலம்பர 6 மணிக்கு வந்துரு அப்படின்னு இவர் சொல்லி அனுப்புறாரு. அதே மாதிரி மறுநாள் காலம்பர 6 மணிக்கே அவனும் வந்து நிக்கிறான். காலம்பர இடத்தை சுத்தம் பண்றது, பெட்டி தூக்கி வைக்கிறது, customer-ட்ட பேசுறது போன்ற எல்லா வேலையும் இவனே பாக்குறான். முதல் நாள் முடிவுல யாருமே இவனை பெருசா கண்டுக்கல. ஆனா இவனுக்கு அதை பத்தி ஒரு கவலையும் இல்ல. கிடைச்சது சின்ன வேலையா இருந்தாலுமே அதுல என்ன கத்துக்கலாம் அப்படின்றது மட்டும் தான் இவன் மண்டைக்குள்ள ஓடிக்கிட்டு இருக்கு. இப்படியே நாட்கள் ஓடுது, ஒரு மாசம் கிட்ட ஆகுது. வெறும் பழம் விக்கிறதை மட்டும் இல்லாம அந்த பழம் எவ்வளவு ரூபாய்க்கு வாங்குறாங்க, அது வேஸ்ட் ஆகாம இருக்குறதுக்கு என்னென்ன பண்றாங்க அப்படின்ற மொத்த விஷயத்தையும் இவன் கத்துக்குறான். இன்னைக்கு நான் சின்ன இடத்துல குறைந்த சம்பளத்துல ஒரு வேலைய பாக்கலாம். ஆனா ஒரு நாள் கண்டிப்பா எல்லாம் மாறும் அப்படின்ற நம்பிக்கை மட்டும் இவனுக்கு குறையல. இந்த part-ோட continuation பங்கமா இருக்க போகுது. மறக்காம follow பண்ணிக்கோங்க.",
+    "english": "Shall we watch Part 2 of the Ram The Nobody series today? This average-studying guy didn't get any job. There is debt at home. He is struggling, not knowing what to do. Since he didn't get a job related to his studies, when he goes to look for a job at a nearby shop, he asks for work from a fruit seller. Seeing his situation, the seller thinks about giving him some work. When he asks, 'Do you know any work, kid?', he replies, 'I don't know much work, sir. But I will watch and learn.' The seller sends him off saying, 'Alright, come tomorrow morning at 6 AM.' Similarly, the next day at 6 AM, he comes and stands ready. Cleaning the place in the morning, lifting boxes, talking to customers—he handles all these tasks himself. At the end of the first day, no one really paid attention to him. But he had no worries about that. Even if it was a small job he got, his mind was only focused on what he could learn from it. Days pass like this, nearly a month goes by. Not just selling fruit, he learns everything—how much the fruit is bought for, what they do to prevent it from getting wasted, and all the details. 'Today I might be working in a small place for low pay. But one day, everything will definitely change'—his faith never wavered. The continuation of this part is going to be epic. Don't forget to follow!",
+    "hook": "இன்னைக்கு Ram The Nobody series part 2 பாப்போமா?",
     "publishedAt": "2026-12-03T12:35:37+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-04T02:43:56.987Z"
+    "transcribedAt": "2026-12-04T02:43:56.987Z",
+    "topic": "Ram The Nobody, Part 2: Finding a Job"
   },
   "DgckIcmxBxP": {
     "status": "ok",
@@ -147,7 +161,8 @@
     "hook": "சேர்ந்து சிரிக்க மட்டும்தான் செய்யணுமா? சேர்ந்து அழக்கூடாதா? சேர்ந்து அழுவோம் ஃபிரண்ட்ஸ், சேர்ந்து ஒப்பாரி வைப்போம்...",
     "publishedAt": "2026-12-02T12:41:01+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-03T03:08:24.226Z"
+    "transcribedAt": "2026-12-03T03:08:24.226Z",
+    "topic": "Following Tradition Without Hurting Others"
   },
   "DgaaUdrzsnc": {
     "status": "ok",
@@ -157,7 +172,8 @@
     "hook": "சில்லு பொண்ணு வரட்டம் மட்டம் அப்பாமேல ஆணை!",
     "publishedAt": "2026-12-01T16:30:21+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-02T02:39:02.533Z"
+    "transcribedAt": "2026-12-02T02:39:02.533Z",
+    "hold": "film or song audio"
   },
   "DgZ1LswTKim": {
     "status": "ok",
@@ -167,7 +183,8 @@
     "hook": "என்னைக்காவது ஒரு இன்ட்ரோவெர்ட்டோட லைஃப் எப்படி இருக்கும்னு யோசிச்சு பார்த்து இருக்கீங்களா?",
     "publishedAt": "2026-12-01T11:13:09+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-01T12:20:45.305Z"
+    "transcribedAt": "2026-12-01T12:20:45.305Z",
+    "topic": "Ram The Nobody, Part 1: An Introvert’s Life"
   },
   "DgXSjurT12D": {
     "status": "ok",
@@ -177,7 +194,8 @@
     "hook": "இப்ப திருப்பரங்குன்றம் பிரச்சனைய விட பெரிய பிரச்சனை ஒன்னு போயிட்டு இருக்கு.",
     "publishedAt": "2026-11-30T12:15:57+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-30T12:24:32.798Z"
+    "transcribedAt": "2026-11-30T12:24:32.798Z",
+    "hold": "names a live religious dispute"
   },
   "DgWcVZFhI-8": {
     "status": "ok",
@@ -187,7 +205,8 @@
     "hook": "இதுல்லாம்த்து ஆண்டின மார்னிங் ஒரு ரொட்டீன் வைக்கணும் ஈவினிங் ஒரு ரொட்டீன் வைக்கணும் இல்ல மார்னிங்கோ ஈவினிங்கோ ஏதோ ஒன்னு பண்ணியே ஆகணும் அப்படின்னு நீங்க நினைச்சீங்கனா எந்த கம்போசிஷன்ல இத பண்ணலாம் அப்படின்றது உங்களுக்கு முக்கியமான ஒரு கேள்வி.",
     "publishedAt": "2026-11-30T03:30:06+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-30T12:24:32.798Z"
+    "transcribedAt": "2026-11-30T12:24:32.798Z",
+    "topic": "How to Structure a Daily Workout Routine"
   },
   "DgRPmseRuRc": {
     "status": "ok",
@@ -197,7 +216,8 @@
     "hook": "சட்டையைக் கழட்டுனா தான் எவனுக்காவது தெரியுது.",
     "publishedAt": "2026-11-28T03:09:16+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-29T02:41:35.697Z"
+    "transcribedAt": "2026-11-29T02:41:35.697Z",
+    "topic": "Types of Workout: What a Complete Workout Needs"
   },
   "DgPrUkFz6kM": {
     "status": "ok",
@@ -207,7 +227,8 @@
     "hook": "నేను ఫిట్‌నెస్ గురించి ఒక చాలా ముఖ్యమైన విషయం మాట్లాడబోతున్నాను",
     "publishedAt": "2026-11-27T12:39:25+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-28T02:39:34.858Z"
+    "transcribedAt": "2026-11-28T02:39:34.858Z",
+    "topic": "Which Workout Is Right for Fat Loss?"
   },
   "DgM96-QTLQd": {
     "status": "ok",
@@ -217,7 +238,8 @@
     "hook": "hair growth tips குடுப்பா அப்படின்னு கேட்டா அதுக்கெல்லாம் ஒரு யோகராசி வேணும்.",
     "publishedAt": "2026-11-26T11:37:56+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-27T02:41:12.495Z"
+    "transcribedAt": "2026-11-27T02:41:12.495Z",
+    "topic": "Long Hair Growth Tips in Tamil"
   },
   "DgH9c9Uh2qZ": {
     "status": "ok",
@@ -227,7 +249,8 @@
     "hook": "காலம்ற எந்திச்ச உடனே என்னமா சாப்பிடுவீங்க?",
     "publishedAt": "2026-11-24T12:30:05+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-25T02:44:15.762Z"
+    "transcribedAt": "2026-11-25T02:44:15.762Z",
+    "topic": "My Free Diet Planner, Tested on Myself"
   },
   "Df7rjpaPh08": {
     "status": "ok",
@@ -237,7 +260,8 @@
     "hook": "டேய் மோட்டிவேஷனா? உன்னோட போஸ்ட் உன்னோட இன்ஸ்டா ஃபீட் போய் பாருடா!",
     "publishedAt": "2026-11-19T18:08:26+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-22T10:05:57.372Z"
+    "transcribedAt": "2026-11-22T10:05:57.372Z",
+    "topic": "Be Your Own Motivation"
   },
   "Df5CfEWvFmQ": {
     "status": "ok",
@@ -247,7 +271,8 @@
     "hook": "இந்த மாதிரி கீழ விழாம பண்ணனும், அதான் உன்னோட சேலஞ்ச்.",
     "publishedAt": "2026-11-18T17:31:52+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-22T10:05:57.372Z"
+    "transcribedAt": "2026-11-22T10:05:57.372Z",
+    "topic": "Single-Arm Push-Up Challenge"
   },
   "Df4VkqfPluK": {
     "status": "ok",
@@ -257,7 +282,8 @@
     "hook": "இது வந்து நார்மலா நடக்கக்கூடிய விஷயம், பட் அதை எடுத்துக்கிற விதம் அப்படின்னு ஒன்னு இருக்கு.",
     "publishedAt": "2026-11-18T10:56:19+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-22T10:05:57.372Z"
+    "transcribedAt": "2026-11-22T10:05:57.372Z",
+    "topic": "Doing Work You Believe In"
   },
   "Df0s690hU7d": {
     "status": "ok",
@@ -267,7 +293,8 @@
     "hook": "அந்த ஒரு இம்பார்ட்டன்ட் ஸ்கில் என்ன? அப்படின்னு கேட்டா...",
     "publishedAt": "2026-11-17T00:55:52+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-22T18:52:21.631Z"
+    "transcribedAt": "2026-11-22T18:52:21.631Z",
+    "topic": "How to Solve Problems: State It in One Line"
   },
   "DfxSQeGP1b5": {
     "status": "ok",
@@ -277,7 +304,8 @@
     "hook": "இந்த வீடியோல பார்த்தீங்கன்னா உங்க லைஃப்ல ஒரு சின்ன ஒரு ஸ்பார்க் உண்டாகும் அப்படிங்கிறதை மட்டும் நான் ப்ராமிஸ் பண்ணிக்கிறேன்.",
     "publishedAt": "2026-11-15T17:41:02+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-22T18:52:21.631Z"
+    "transcribedAt": "2026-11-22T18:52:21.631Z",
+    "topic": "Thinking About a Career Change"
   },
   "Dfs8ukHBTsL": {
     "status": "ok",
@@ -287,7 +315,8 @@
     "hook": "5 km ஒருத்தன் ஓடுறான்.",
     "publishedAt": "2026-11-14T00:45:07+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-22T18:52:21.631Z"
+    "transcribedAt": "2026-11-22T18:52:21.631Z",
+    "topic": "How I Kept My Abs for 8 Years"
   },
   "DfrrhV1vx0w": {
     "status": "ok",
@@ -297,7 +326,8 @@
     "hook": "நீங்க வொர்க்அவுட் ஆரம்பிக்கிறது அப்படிங்கறது ஒரு தனி கஷ்டமான ஒரு விஷயமா நீங்க நினைக்காதீங்க.",
     "publishedAt": "2026-11-13T13:12:25+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-22T18:52:21.631Z"
+    "transcribedAt": "2026-11-22T18:52:21.631Z",
+    "topic": "Start Workouts Lightly: NEAT and Sleep"
   },
   "DfpJL6BvaWM": {
     "status": "ok",
@@ -307,7 +337,8 @@
     "hook": "ரொம்ப நாளுக்கு அப்புறமா என் வீட்டுக்கே வந்து properly என் ரூம்லயே workout பண்றேன்.",
     "publishedAt": "2026-11-12T13:18:42+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-22T18:52:21.631Z"
+    "transcribedAt": "2026-11-22T18:52:21.631Z",
+    "topic": "Learning the Handstand: 8 Months of Practice"
   },
   "Dfmw5VwPi5i": {
     "status": "ok",
@@ -317,7 +348,8 @@
     "hook": "எனக்கு தெரிஞ்சு எனக்குத் தெரிஞ்சது 30.",
     "publishedAt": "2026-11-11T15:08:00+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-22T18:52:21.631Z"
+    "transcribedAt": "2026-11-22T18:52:21.631Z",
+    "topic": "Getting More Results from Your Workout"
   },
   "DfhVTbnvfEM": {
     "status": "ok",
@@ -327,7 +359,8 @@
     "hook": "என்ன ஃபாலோ பண்றதுனால உங்களுக்கு என்ன கிடைக்கும் அப்படின்னா, ஃபர்ஸ்ட் விஷயம் பின்னாடி இருக்குல்ல, அதுதான் என் Official Website.",
     "publishedAt": "2026-11-09T12:55:43+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-22T18:52:21.631Z"
+    "transcribedAt": "2026-11-22T18:52:21.631Z",
+    "topic": "From 8,000 to 10,000 Followers: Who I Am"
   },
   "DfccWnZxWdq": {
     "status": "ok",
@@ -337,7 +370,8 @@
     "hook": "First u first-உ நானு ஜிம்முக்கு போறவங்கள பாத்து இன்ஸ்பையர் ஆனேன் என்னாது அன்னைக்குதான்.",
     "publishedAt": "2026-11-07T14:56:20+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-22T18:52:21.631Z"
+    "transcribedAt": "2026-11-22T18:52:21.631Z",
+    "topic": "How to Start Working Out at Home"
   },
   "DfZgj2IvXN9": {
     "status": "ok",
@@ -347,7 +381,8 @@
     "hook": "நான் முன்னாடி வீடியோல சொல்லிருந்தேன், வாரத்துக்கு ரெண்டு தார எண்ணெய் தேச்சு குளிக்கணும் அப்படின்னு.",
     "publishedAt": "2026-11-06T11:40:38+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-22T18:52:21.631Z"
+    "transcribedAt": "2026-11-22T18:52:21.631Z",
+    "topic": "Natural Hair Pack: Indigo, Black Seed, Cloves"
   },
   "DfXlmelvIbl": {
     "status": "ok",
@@ -357,7 +392,8 @@
     "hook": "கடைசியா ஒரு 20 நாளா நாங்க என்ன பண்ணோம் அப்படின்னா existing எல்லா filter coffee brand-உம் என்ன என்னலாம் பேரு தெரியுதோ அது எல்லாத்தையுமே வாங்கி normal ever silver filter-ல போடுற அதே process-ல ஒவ்வொரு coffee-யும் நாங்க போட்டு பார்த்தோம்.",
     "publishedAt": "2026-11-05T17:41:36+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-22T18:52:21.631Z"
+    "transcribedAt": "2026-11-22T18:52:21.631Z",
+    "topic": "Filter Coffee Brands Compared: 20-Day Test"
   },
   "DfV_TFvhNQg": {
     "status": "ok",
@@ -367,7 +403,8 @@
     "hook": "நைதர் சோலி ஆகணும்... நீ பயங்கர போல்ட் அப்படின்லாம் சொல்லி எனக்கு பலபேர் நான் வேலையை விடுறதுக்கு DM லாம் பண்ணிருந்தீங்க.",
     "publishedAt": "2026-11-05T02:45:08+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-22T18:52:21.631Z"
+    "transcribedAt": "2026-11-22T18:52:21.631Z",
+    "topic": "Quitting a Job: Bold or Foolish?"
   },
   "DfSZYFgTRhw": {
     "status": "ok",
@@ -377,7 +414,8 @@
     "hook": "எந்த ஒரு ஸ்டேட்ல நம்ம பண்ற விஷயம் நல்லா இல்லை அப்படின்னு நமக்கு ஃபீல் ஆகுதோ, அந்த ஸ்டேட்ல நம்ம பண்ற விஷயத்தை கொஞ்சம் யோசிச்சுப் பார்க்கணும், கரெக்டா?",
     "publishedAt": "2026-11-03T17:17:45+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-22T18:52:21.631Z"
+    "transcribedAt": "2026-11-22T18:52:21.631Z",
+    "topic": "How to Switch Careers: 3 Questions to Ask"
   },
   "DfJperKRgTK": {
     "status": "ok",
@@ -387,7 +425,8 @@
     "hook": "Just 30 seconds, கண்ண மூடி நான் சொல்றதை கேளுங்களேன்.",
     "publishedAt": "2026-10-31T07:48:09+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-22T18:52:21.631Z"
+    "transcribedAt": "2026-11-22T18:52:21.631Z",
+    "topic": "Two Reasons You Aren’t Living Your Dream Life"
   },
   "DfGWntshepK": {
     "status": "ok",
@@ -397,7 +436,8 @@
     "hook": "இங்க problem கரெக்ட்டா point out பண்ணனும்னா, நான் ஒரு விஷயத்த ஆரம்பிக்காமயே நல்லா இருக்கேன்.",
     "publishedAt": "2026-10-30T01:00:10+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-22T18:52:21.631Z"
+    "transcribedAt": "2026-11-22T18:52:21.631Z",
+    "topic": "Why We Avoid Starting: Fear of Failure"
   },
   "DfDx0CehV5n": {
     "status": "ok",
@@ -407,7 +447,8 @@
     "hook": "This video is very important for your life.",
     "publishedAt": "2026-10-29T01:00:17+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-22T18:52:21.631Z"
+    "transcribedAt": "2026-11-22T18:52:21.631Z",
+    "topic": "Breaking Out of the Same Daily Routine"
   },
   "DfASyP4zVLj": {
     "status": "ok",
@@ -417,7 +458,8 @@
     "hook": "சரி இந்த சப்ளிமென்ட்ஸ் எடுத்துக்கணுமா வேணாமா அப்படிங்கறதை ஒரு நாளு கேட்டகரியா பிரிப்போம்.",
     "publishedAt": "2026-10-27T16:36:54+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-23T15:24:54.736Z"
+    "transcribedAt": "2026-11-23T15:24:54.736Z",
+    "topic": "Gym Supplements Part 2: Pre-Workout, Caffeine"
   },
   "De8DZifBIAd": {
     "status": "ok",
@@ -427,7 +469,8 @@
     "hook": "இதுக்கெல்லாம் முதல்ல என்ன வேணும்னா",
     "publishedAt": "2026-10-26T01:00:12+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-23T15:24:54.736Z"
+    "transcribedAt": "2026-11-23T15:24:54.736Z",
+    "topic": "Gym Supplements Part 1: Do You Need Them?"
   },
   "De5eijnBp01": {
     "status": "ok",
@@ -437,7 +480,8 @@
     "hook": "இந்த வருஷ ஆரம்பத்துல நான் காண்டன்ட் கிரியேஷன் ஆரம்பிச்சது.",
     "publishedAt": "2026-10-25T01:00:09+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-23T15:24:54.736Z"
+    "transcribedAt": "2026-11-23T15:24:54.736Z",
+    "topic": "Growing to 7,000 Followers Without Controversy"
   },
   "De5epIEBRZG": {
     "status": "ok",
@@ -447,7 +491,8 @@
     "hook": "இந்த வருஷ ஆரம்பத்துல நான் கன்டென்ட் கிரியேஷன் ஆரம்பிச்சது.",
     "publishedAt": "2026-10-25T01:00:08+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-23T15:24:54.736Z"
+    "transcribedAt": "2026-11-23T15:24:54.736Z",
+    "topic": "Why I Started Content Creation"
   },
   "DezXgoezFtY": {
     "status": "ok",
@@ -457,7 +502,8 @@
     "hook": "நல்லா இருந்துச்சா? இப்ப வாங்க மண்டை முடி பிரச்சனைக்கு வருவோம்.",
     "publishedAt": "2026-10-22T16:09:54+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-23T15:24:54.736Z"
+    "transcribedAt": "2026-11-23T15:24:54.736Z",
+    "topic": "Hair Growth Tips Part 2: Natural Hair Oil"
   },
   "DeuS3_MTTiA": {
     "status": "ok",
@@ -467,7 +513,8 @@
     "hook": "நீ என்னதான் வொர்கவுட் டிப்ஸ் போட்டாலும் ஹேர் கிரௌத் டிப்ஸ்க்கு ஒரு தனி ஃபேன் பேஸே இருக்கு.",
     "publishedAt": "2026-10-20T16:51:49+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-23T15:24:54.736Z"
+    "transcribedAt": "2026-11-23T15:24:54.736Z",
+    "topic": "Fenugreek Hair Pack for Dandruff"
   },
   "DereVuvTsAP": {
     "status": "ok",
@@ -477,7 +524,8 @@
     "hook": "Amazing response in Triplicane and I'm very delightful for that.",
     "publishedAt": "2026-10-19T14:35:56+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-23T15:24:54.736Z"
+    "transcribedAt": "2026-11-23T15:24:54.736Z",
+    "topic": "Sundaram Coffee Stall in Triplicane: Lessons"
   },
   "DejRbSLxUZa": {
     "status": "ok",
@@ -487,7 +535,8 @@
     "hook": "வர்ற வழியில நம்ம நிறைய துணிக்கடை பாத்தோம்ல.",
     "publishedAt": "2026-10-16T10:03:30+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-23T15:24:54.736Z"
+    "transcribedAt": "2026-11-23T15:24:54.736Z",
+    "topic": "Why Easy Access Sells More: A Retail Lesson"
   },
   "Dee9CcJTdlM": {
     "status": "ok",
@@ -497,7 +546,8 @@
     "hook": "டேய் என்னடா இப்படி வியாபாரம் பண்றீங்க",
     "publishedAt": "2026-10-14T17:56:40+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-23T15:24:54.736Z"
+    "transcribedAt": "2026-11-23T15:24:54.736Z",
+    "topic": "Starting a Filter Coffee Stall in Triplicane"
   },
   "DeZIWTGBc8x": {
     "status": "no-speech",
@@ -513,7 +563,8 @@
     "hook": "முடி வெட்டக் கூடாதுன்னுலாம் ஒன்னும் இல்ல.",
     "publishedAt": "2026-10-10T19:33:31+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-23T15:24:54.736Z"
+    "transcribedAt": "2026-11-23T15:24:54.736Z",
+    "topic": "Why I Stopped Cutting My Hair"
   },
   "DeRe7udzg2x": {
     "status": "ok",
@@ -523,7 +574,8 @@
     "hook": "Two group of people இருக்காங்க.",
     "publishedAt": "2026-10-09T12:16:33+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-23T15:24:54.736Z"
+    "transcribedAt": "2026-11-23T15:24:54.736Z",
+    "topic": "Planner or Action Taker: Which Are You?"
   },
   "DePfTTPzcEh": {
     "status": "ok",
@@ -533,7 +585,8 @@
     "hook": "ஒரு கண்டென்ட் கிரியேட்டருக்கு இருக்கக்கூடிய பெரிய தலைவலியே அப்படிங்கறது இந்த வீடியோ எடிட்டிங்கு ஆகுற டைம்தான்.",
     "publishedAt": "2026-10-08T17:39:40+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-23T15:24:54.736Z"
+    "transcribedAt": "2026-11-23T15:24:54.736Z",
+    "topic": "An AI Tool That Edits My Videos"
   },
   "DeM4GvXTICr": {
     "status": "ok",
@@ -543,7 +596,8 @@
     "hook": "அவனுக்கு உடம்புதான் ஒன்னும் இல்லைமா.",
     "publishedAt": "2026-10-07T17:24:00+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-23T15:24:54.736Z"
+    "transcribedAt": "2026-11-23T15:24:54.736Z",
+    "hold": "film dialogue"
   },
   "DdyW_0tz8P-": {
     "status": "ok",
@@ -553,7 +607,8 @@
     "hook": "In the year starting-ல நடந்த ஒரு விஷயம்.",
     "publishedAt": "2026-09-27T10:13:09+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-23T15:24:54.736Z"
+    "transcribedAt": "2026-11-23T15:24:54.736Z",
+    "topic": "When Everything Goes Wrong: Why I Started"
   },
   "DdoObdfzMvY": {
     "status": "ok",
@@ -563,7 +618,8 @@
     "hook": "நீ யாரா வேணா இருக்கலாம், ஸ்கூல் படிக்கிற, காலேஜ் படிக்கிற, இல்ல வேலைக்கு போற யாரா வேணா இருந்துக்கோயேன்.",
     "publishedAt": "2026-09-23T11:44:35+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-24T02:55:54.920Z"
+    "transcribedAt": "2026-11-24T02:55:54.920Z",
+    "topic": "Don’t Wait Until 65 to Live Your Dreams"
   },
   "DdjDpRdh7-R": {
     "status": "ok",
@@ -573,7 +629,8 @@
     "hook": "எனக்கு இப்ப Timing ரொம்ப ரொம்ப Important-ஆன ஒரு விஷயமா Feel ஆச்சுனா இந்த வருஷம் January 10th அன்னைக்கு என்னோட First Application-அ Play Store-ல Launch பண்ணேன்.",
     "publishedAt": "2026-09-21T11:30:06+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-24T02:55:54.920Z"
+    "transcribedAt": "2026-11-24T02:55:54.920Z",
+    "topic": "Effort, Timing and When to Change Your Plan"
   },
   "Ddbv9CcTTs2": {
     "status": "ok",
@@ -583,7 +640,8 @@
     "hook": "எனக்கெட்டு கஷ்டப்பட்டு ஒரு விஷயத்தை செஞ்சா, நீ என்னடா அசால்ட்டா, உனக்கென்னடா நேரம் நல்லாயிருக்குனு சொல்லிட்டு போற?",
     "publishedAt": "2026-09-18T15:32:44+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-24T02:55:54.920Z"
+    "transcribedAt": "2026-11-24T02:55:54.920Z",
+    "topic": "Luck or Hard Work? The Truth About Timing"
   },
   "DdRx7XZT7Bd": {
     "status": "ok",
@@ -593,7 +651,8 @@
     "hook": "1500s-ல எர்னான் கோர்டெஸ் அப்படின்னு இருக்கக்கூடிய ஒருத்தர் மெக்சிகோவை காங்கர் பண்றதுக்காக போயிருந்தார்.",
     "publishedAt": "2026-09-14T18:34:22+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-24T02:55:54.920Z"
+    "transcribedAt": "2026-11-24T02:55:54.920Z",
+    "topic": "Fewer Choices: The Burn the Boats Lesson"
   },
   "DdMqugsTV3F": {
     "status": "ok",
@@ -603,7 +662,8 @@
     "hook": "Recent-ஆ என் colleague ரெண்டு பேரு பேசிட்டு இருந்தாங்க.",
     "publishedAt": "2026-09-12T18:52:22+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-24T02:55:54.920Z"
+    "transcribedAt": "2026-11-24T02:55:54.920Z",
+    "topic": "The Zeigarnik Effect and Overthinking"
   },
   "DdCa23vzn4m": {
     "status": "ok",
@@ -613,7 +673,8 @@
     "hook": "என்னடா Instagram algorithm எழுதி வச்சிருக்கீங்க?",
     "publishedAt": "2026-09-08T19:23:03+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-24T02:55:54.920Z"
+    "transcribedAt": "2026-11-24T02:55:54.920Z",
+    "topic": "Why Followers Drop After Every Post"
   },
   "DdCM51hTK0e": {
     "status": "ok",
@@ -623,7 +684,8 @@
     "hook": "ரோ ஆபீஸ் முடிச்சிட்டு வந்து முதுகு பயங்கரமா வலிக்குது.",
     "publishedAt": "2026-09-08T17:20:10+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-24T02:55:54.920Z"
+    "transcribedAt": "2026-11-24T02:55:54.920Z",
+    "topic": "Back Pain Relief Stretch After Office Work"
   },
   "Dc_o3olTtls": {
     "status": "ok",
@@ -633,7 +695,8 @@
     "hook": "முன்னாடியெல்லாம் எனக்கு ஒரு செல்ப்வொர்த்தே கிடையாது.",
     "publishedAt": "2026-09-07T17:38:23+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-24T02:55:54.920Z"
+    "transcribedAt": "2026-11-24T02:55:54.920Z",
+    "topic": "The Downside of Being Self-Taught"
   },
   "Dc34PnPTygz": {
     "status": "ok",
@@ -643,7 +706,8 @@
     "hook": "உண்மையாவே ஒரு சந்தேகம் பா.",
     "publishedAt": "2026-09-04T17:06:50+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-25T02:44:15.762Z"
+    "transcribedAt": "2026-11-25T02:44:15.762Z",
+    "topic": "Confidence vs Ego: What Builds Each"
   },
   "DcykLevz9J3": {
     "status": "ok",
@@ -653,7 +717,8 @@
     "hook": "நான் பிளான்ஸ் பண்ணிட்டேன் பேசவேனு நினைச்சீங்கன்னா அதெல்லாம் கிடையாது.",
     "publishedAt": "2026-09-02T15:34:01+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-25T02:44:15.762Z"
+    "transcribedAt": "2026-11-25T02:44:15.762Z",
+    "topic": "My Daily Diet: A Simple Full-Day Plan"
   },
   "DcnqG3zRvtm": {
     "status": "ok",
@@ -663,7 +728,8 @@
     "hook": "என்னடி இது?",
     "publishedAt": "2026-08-29T09:52:37+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-25T02:44:15.762Z"
+    "transcribedAt": "2026-11-25T02:44:15.762Z",
+    "hold": "film audio"
   },
   "DcjTSY4Ti97": {
     "status": "ok",
@@ -673,7 +739,8 @@
     "hook": "என் ஃப்ரெண்ட் ஒரு விஷயம் சொன்னான், which I'm gonna follow from now.",
     "publishedAt": "2026-08-27T17:20:00+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-25T02:44:15.762Z"
+    "transcribedAt": "2026-11-25T02:44:15.762Z",
+    "topic": "Stop Asking Everyone for Advice"
   },
   "DcgMQEkzi48": {
     "status": "no-speech",
@@ -689,7 +756,8 @@
     "hook": "When you are right, you are right.",
     "publishedAt": "2026-08-26T08:52:50+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-25T02:44:15.762Z"
+    "transcribedAt": "2026-11-25T02:44:15.762Z",
+    "topic": "When Asking for Opinions Backfires"
   },
   "DcbvnM5TuLC": {
     "status": "ok",
@@ -699,7 +767,8 @@
     "hook": "இப்ப நீங்க பாக்க போறது ரொம்பவே ஒரு இம்பார்ட்டன்ட்டான வீடியோ.",
     "publishedAt": "2026-08-24T18:55:38+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-25T02:44:15.762Z"
+    "transcribedAt": "2026-11-25T02:44:15.762Z",
+    "topic": "AI Projects That Win Real Clients"
   },
   "DcYzG1kzJ1k": {
     "status": "ok",
@@ -709,7 +778,8 @@
     "hook": "Couple of days back I was invited for an AWS partner event.",
     "publishedAt": "2026-08-23T15:28:02+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-25T02:44:15.762Z"
+    "transcribedAt": "2026-11-25T02:44:15.762Z",
+    "topic": "From AI Prototype to Real Clients"
   },
   "DcLUvW6RgG2": {
     "status": "ok",
@@ -719,7 +789,8 @@
     "hook": "Practice makes a man perfect, இதத்தான் நானும் கேட்டும் வளர்ந்தேன்.",
     "publishedAt": "2026-08-18T09:49:58+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-25T02:44:15.762Z"
+    "transcribedAt": "2026-11-25T02:44:15.762Z",
+    "topic": "Break Big Goals into Small Steps"
   },
   "DcGwiKwT6SS": {
     "status": "ok",
@@ -729,7 +800,8 @@
     "hook": "நான் கற்றுக்கொண்ட விஷயத்தையெல்லாம் ஒருங்கிணைத்து அதைச் சாரமாகப் பிழிந்து உங்கள் வாயில் சொட்டுச் சொட்டாக இறக்க வேண்டும் அந்தச் சீரிய வேலை அல்ல.",
     "publishedAt": "2026-08-16T15:16:02+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-25T02:44:15.762Z"
+    "transcribedAt": "2026-11-25T02:44:15.762Z",
+    "topic": "Step Out of Your Small Circle"
   },
   "DcD6BNcRQ1S": {
     "status": "ok",
@@ -739,7 +811,8 @@
     "hook": "Bro, it's too late to start.",
     "publishedAt": "2026-08-15T12:41:32+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-25T02:44:15.762Z"
+    "transcribedAt": "2026-11-25T02:44:15.762Z",
+    "topic": "Is It Too Late to Start?"
   },
   "Db3eJxnzjdn": {
     "status": "ok",
@@ -749,7 +822,8 @@
     "hook": "Na na na na I can't tell you that brother.",
     "publishedAt": "2026-08-10T16:52:58+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-25T02:44:15.762Z"
+    "transcribedAt": "2026-11-25T02:44:15.762Z",
+    "topic": "The Truth Behind Passion and Discipline"
   },
   "Db0gQ8bTMDl": {
     "status": "ok",
@@ -759,7 +833,8 @@
     "hook": "Amazon-ல கொஞ்ச நாள் முன்னாடி ஒரு phone order பண்ணி வாங்குனேன்.",
     "publishedAt": "2026-08-09T14:23:53+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-25T02:44:15.762Z"
+    "transcribedAt": "2026-11-25T02:44:15.762Z",
+    "topic": "Notice the Good Things You Do"
   },
   "DbtZYVQzosu": {
     "status": "ok",
@@ -769,7 +844,8 @@
     "hook": "If all of this is just a dream, let me out, let me go",
     "publishedAt": "2026-08-06T18:56:51+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-25T02:44:15.762Z"
+    "transcribedAt": "2026-11-25T02:44:15.762Z",
+    "hold": "song"
   },
   "DbmdIgfTfiU": {
     "status": "ok",
@@ -779,7 +855,8 @@
     "hook": "ஒரு பக்கம் பாத்தா இப்படி கமெண்ட்ஸ் இருக்கு.",
     "publishedAt": "2026-08-04T03:24:56+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-26T02:43:17.537Z"
+    "transcribedAt": "2026-11-26T02:43:17.537Z",
+    "topic": "How to Handle Criticism and Hate Comments"
   },
   "DbfZOtHxMp6": {
     "status": "ok",
@@ -789,7 +866,8 @@
     "hook": "புரோ காலைல எந்திருக்கிறது லேட்டு. நீ 15 நிமிஷத்துல என்ன ஒொர்க்அவுட் பண்ணலாம்னு நினைக்கிறியோ அதை மட்டும் சொல்லு.",
     "publishedAt": "2026-08-01T08:25:00+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-26T02:43:17.537Z"
+    "transcribedAt": "2026-11-26T02:43:17.537Z",
+    "topic": "15-Minute Pull-Up and Chin-Up Workout"
   },
   "DbYrfMwTDVl": {
     "status": "ok",
@@ -799,7 +877,8 @@
     "hook": "ஒரு ஊர்ல ஒரு ஸ்கூல் இருந்தது.",
     "publishedAt": "2026-07-29T17:52:34+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-26T02:43:17.537Z"
+    "transcribedAt": "2026-11-26T02:43:17.537Z",
+    "topic": "Is Confidence Something You Can Measure?"
   },
   "DbTcE96T4to": {
     "status": "ok",
@@ -809,7 +888,8 @@
     "hook": "Calisthenics அப்படிங்கிறதோட literal meaning beauty of strength, அவ்வளவுதான்.",
     "publishedAt": "2026-07-27T16:59:30+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-26T02:43:17.537Z"
+    "transcribedAt": "2026-11-26T02:43:17.537Z",
+    "topic": "Calisthenics for Upper Back and V Shape"
   },
   "DbOcfU3zsVp": {
     "status": "ok",
@@ -819,7 +899,8 @@
     "hook": "ஒரு மாசம் முன்னாடி இந்த பிரச்சனை ஆரம்பிச்சது.",
     "publishedAt": "2026-07-25T18:26:01+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-26T02:43:17.537Z"
+    "transcribedAt": "2026-11-26T02:43:17.537Z",
+    "topic": "Sleep Problems: A Mistake I Made"
   },
   "DbJHEiczlIr": {
     "status": "ok",
@@ -829,7 +910,8 @@
     "hook": "2025 January February-ல நான் different RAG system build பண்ணிட்டு இருந்தேன்.",
     "publishedAt": "2026-07-23T16:41:54+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-26T02:43:17.537Z"
+    "transcribedAt": "2026-11-26T02:43:17.537Z",
+    "topic": "Knowledge Graph Search on My Website"
   },
   "DbBnGa-z7tW": {
     "status": "ok",
@@ -839,7 +921,8 @@
     "hook": "இப்ப நான் சொல்லப்போறது எல்லாமே உங்க எல்லாருக்குமே நடக்கக்கூடிய ஒரு விஷயம்தான்.",
     "publishedAt": "2026-07-20T18:46:35+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-26T02:43:17.537Z"
+    "transcribedAt": "2026-11-26T02:43:17.537Z",
+    "topic": "Turning 13 Notebooks into a Searchable Site"
   },
   "Da3SYYGzsZd": {
     "status": "ok",
@@ -849,7 +932,8 @@
     "hook": "கொஞ்ச நாளுக்கு முன்னாடி என் ப்ரெண்டோட மேனேஜர் அவன கூப்பிட்டு,",
     "publishedAt": "2026-07-16T18:37:52+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-26T02:43:17.537Z"
+    "transcribedAt": "2026-11-26T02:43:17.537Z",
+    "topic": "AI Automation: Four Steps I Learned"
   },
   "DayHt1yz2NN": {
     "status": "ok",
@@ -859,7 +943,8 @@
     "hook": "இப்போ என்னதான்டா பண்றதுன்னு யோசிக்கும் போது திடீர்னு மண்டைக்குள்ள ஒரு பல்ப்.",
     "publishedAt": "2026-07-14T18:51:52+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-26T02:43:17.537Z"
+    "transcribedAt": "2026-11-26T02:43:17.537Z",
+    "topic": "Why I Built nathamuni.com"
   },
   "DaxsqrPzwxx": {
     "status": "ok",
@@ -869,7 +954,8 @@
     "hook": "என்னடா குப்பைய அள்ளுறாங்கங்கறாங்க,",
     "publishedAt": "2026-07-14T14:25:44+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-26T02:43:17.537Z"
+    "transcribedAt": "2026-11-26T02:43:17.537Z",
+    "hold": "film dialogue"
   },
   "DavV-7fzokO": {
     "status": "ok",
@@ -879,7 +965,8 @@
     "hook": "Bro நான் ஒன்னு கேட்கட்டா?",
     "publishedAt": "2026-07-13T16:30:56+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-26T02:43:17.537Z"
+    "transcribedAt": "2026-11-26T02:43:17.537Z",
+    "topic": "Testing My New Mic: Noise Cancellation"
   },
   "DafbKNTR_lP": {
     "status": "ok",
@@ -889,7 +976,8 @@
     "hook": "இப்போ சில பேர்லாம் எடுத்துக்கிட்டீங்கன்னா ப்ராப்பரான டெக்ல ஒர்க் அவுட் பண்ணுவாங்க.",
     "publishedAt": "2026-07-07T12:06:30+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-26T02:43:17.537Z"
+    "transcribedAt": "2026-11-26T02:43:17.537Z",
+    "topic": "Discipline: Act Like Who You Want to Be"
   },
   "DaczeEJRhpZ": {
     "status": "ok",
@@ -975,7 +1063,8 @@
     "hook": "ஹாய் புரோ நீங்க வீடியோ எல்லாம் மாஸா போடுறீங்க.",
     "publishedAt": "2026-06-22T18:06:28+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-27T02:41:12.495Z"
+    "transcribedAt": "2026-11-27T02:41:12.495Z",
+    "topic": "Why I Make Long Videos"
   },
   "DZ26CClzpZx": {
     "status": "ok",
@@ -995,7 +1084,8 @@
     "hook": "I think nobody would have told this example to you.",
     "publishedAt": "2026-06-19T18:24:42+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-27T02:41:12.495Z"
+    "transcribedAt": "2026-11-27T02:41:12.495Z",
+    "topic": "Being Educated Won’t Make You Rich"
   },
   "DZvP4B1zadU": {
     "status": "ok",
@@ -1005,7 +1095,8 @@
     "hook": "Listen, இது ஒரு important-ஆன கதை.",
     "publishedAt": "2026-06-18T19:31:37+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-27T02:41:12.495Z"
+    "transcribedAt": "2026-11-27T02:41:12.495Z",
+    "topic": "Afraid of Being Mocked at the Gym?"
   },
   "DZsEGFtTs09": {
     "status": "ok",
@@ -1025,7 +1116,8 @@
     "hook": "வெள்ளைப் புறா ஒன்று ஏங்குது கையில் வராமலே",
     "publishedAt": "2026-06-15T18:14:18+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-27T02:41:12.495Z"
+    "transcribedAt": "2026-11-27T02:41:12.495Z",
+    "hold": "song lyrics"
   },
   "DZiT6vcTg79": {
     "status": "ok",
@@ -1045,7 +1137,8 @@
     "hook": "இன்னைக்கு இங்க இன்னைக்கு இங்க இப்போ ஆபீஸா?",
     "publishedAt": "2026-06-12T16:57:43+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-27T02:41:12.495Z"
+    "transcribedAt": "2026-11-27T02:41:12.495Z",
+    "hold": "garbled"
   },
   "DZdz4GOB5Ki": {
     "status": "ok",
@@ -1055,7 +1148,8 @@
     "hook": "இந்த மாதிரி அட்வைஸ் எல்லாம் வந்து ஆட்டோ பின்னாடி எழுதி வைக்கலாம் அப்படிங்கிற அளவுக்கு ட்ரெண்ட் ஆயிட்டு இருக்கு.",
     "publishedAt": "2026-06-12T00:30:26+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-27T02:41:12.495Z"
+    "transcribedAt": "2026-11-27T02:41:12.495Z",
+    "topic": "How I Solve Problems with ADHD"
   },
   "DZagdkGznAs": {
     "status": "ok",
@@ -1065,7 +1159,8 @@
     "hook": "இந்த மாதிரி அட்வைஸ் எல்லாம் வந்து ஆட்டோ பின்னாடி எழுதி வைக்கலாம் அப்படிங்கிற அளவுக்கு ட்ரெண்ட் ஆயிட்டு இருக்கு.",
     "publishedAt": "2026-06-10T18:00:06+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-28T02:39:34.858Z"
+    "transcribedAt": "2026-11-28T02:39:34.858Z",
+    "topic": "ADHD: Do You Really Need Focus and Balance?"
   },
   "DZXqRDwzQxD": {
     "status": "ok",
@@ -1085,7 +1180,8 @@
     "hook": "Already late ஆயிக்கொண்டிருக்கிறது, but I'm making this video because this is the important series, and this is the part three of the life lesson I have learned.",
     "publishedAt": "2026-06-08T19:12:38+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-28T02:39:34.858Z"
+    "transcribedAt": "2026-11-28T02:39:34.858Z",
+    "topic": "Identity vs Utility: Accept Where You Are"
   },
   "DZS32kuzY3E": {
     "status": "ok",
@@ -1125,7 +1221,8 @@
     "hook": "எப்போதும் போல வொர்க் டைம் முடிச்சுட்டு கேண்டீன்ல உட்கார்ந்து அவலும் புரோட்டீன் பவுடர், பால் விட்டு சாப்பிட்டுட்டு இருக்கேன்.",
     "publishedAt": "2026-06-04T18:24:02+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-28T02:39:34.858Z"
+    "transcribedAt": "2026-11-28T02:39:34.858Z",
+    "topic": "Why Happiness Needs Some Pain"
   },
   "DZIlXMCzuL2": {
     "status": "ok",
@@ -1155,7 +1252,8 @@
     "hook": "Everybody on planet earth has 86,400 seconds a day.",
     "publishedAt": "2026-06-02T00:00:00+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-28T02:39:34.858Z"
+    "transcribedAt": "2026-11-28T02:39:34.858Z",
+    "hold": "employer details"
   },
   "DZA3FEHTy5o": {
     "status": "ok",
@@ -1175,7 +1273,8 @@
     "hook": "எனக்கு ஒரு habit இருக்கு தெரியுமா?",
     "publishedAt": "2026-05-30T10:48:26+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-28T02:39:34.858Z"
+    "transcribedAt": "2026-11-28T02:39:34.858Z",
+    "topic": "Fail 45 Times, Win Five"
   },
   "DYz5yoWTUYl": {
     "status": "ok",
@@ -1185,7 +1284,8 @@
     "hook": "Recently a friend of me taught me a very important lesson.",
     "publishedAt": "2026-05-26T17:59:30+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-28T02:39:34.858Z"
+    "transcribedAt": "2026-11-28T02:39:34.858Z",
+    "topic": "How to Behave Smarter"
   },
   "DYtu2G5R4Wa": {
     "status": "no-speech",
@@ -1201,7 +1301,8 @@
     "hook": "I love to answer this question.",
     "publishedAt": "2026-05-23T16:48:07+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-29T02:41:35.697Z"
+    "transcribedAt": "2026-11-29T02:41:35.697Z",
+    "topic": "Why I Am Spiritual: A Recovery Story"
   },
   "DYmzlYEzVdw": {
     "status": "ok",
@@ -1257,7 +1358,8 @@
     "hook": "நான் சொல்லப் போறது எனக்கு personal-ஆ நடந்த ஒரு விஷயம்.",
     "publishedAt": "2026-05-11T17:51:18+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-29T02:41:35.697Z"
+    "transcribedAt": "2026-11-29T02:41:35.697Z",
+    "topic": "How to Accept Praise and Handle Judgment"
   },
   "DYFk1b5T745": {
     "status": "ok",
@@ -1267,7 +1369,8 @@
     "hook": "நோ காலேஜ்லயோ இல்ல வொர்க் ஸ்பேஸ்லயோ இப்படி ஒரு கேரக்டர்ிருப்பான்ல?",
     "publishedAt": "2026-05-08T18:10:55+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-29T02:41:35.697Z"
+    "transcribedAt": "2026-11-29T02:41:35.697Z",
+    "topic": "How to Become Someone Who Always Delivers"
   },
   "DX9z4FXzZcv": {
     "status": "ok",
@@ -1277,7 +1380,8 @@
     "hook": "உண்மையாவே எனக்கு ஒரு சந்தேகம் பல வருஷமா இருக்கு.",
     "publishedAt": "2026-05-05T18:10:24+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-29T02:41:35.697Z"
+    "transcribedAt": "2026-11-29T02:41:35.697Z",
+    "topic": "Is Helping Others Actually Selfish?"
   },
   "DX3Q4pWxl5m": {
     "status": "ok",
@@ -1297,7 +1401,8 @@
     "hook": "Usually I read a lot of books, do a lot of workout, I concentrate more on my self-improvement, and I do content creation, everything.",
     "publishedAt": "2026-05-01T08:57:19+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-29T02:41:35.697Z"
+    "transcribedAt": "2026-11-29T02:41:35.697Z",
+    "topic": "Building a System Around a Busy Job"
   },
   "DXxEP1fzfQm": {
     "status": "ok",
@@ -1317,7 +1422,8 @@
     "hook": "பிரோ வெஜிடேரியன் சாப்பிட்டு ஹிட் ஆக முடியுமா?",
     "publishedAt": "2026-04-27T11:54:28+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-30T02:39:23.930Z"
+    "transcribedAt": "2026-11-30T02:39:23.930Z",
+    "topic": "Getting Fit on a Vegetarian Diet"
   },
   "DXirR2aETQO": {
     "status": "no-speech",
@@ -1363,7 +1469,8 @@
     "hook": "என்னடா காலைல காலைல இவனெல்லாம் 50 km ஓட விட்டுருக்கீங்க?",
     "publishedAt": "2026-04-20T11:40:08+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-30T02:39:23.930Z"
+    "transcribedAt": "2026-11-30T02:39:23.930Z",
+    "hold": "film dialogue"
   },
   "DXTnW1eEcVe": {
     "status": "ok",
@@ -1383,7 +1490,8 @@
     "hook": "நாற்பத்தி ஒன்னு இருபத்தி ஒன்னு முப்பத்தி எட்டு.",
     "publishedAt": "2026-04-19T04:47:58+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-30T02:39:23.930Z"
+    "transcribedAt": "2026-11-30T02:39:23.930Z",
+    "hold": "film dialogue"
   },
   "DXRmC8KkQCI": {
     "status": "ok",
@@ -1393,7 +1501,8 @@
     "hook": "மைவண்ண நறுங்குஞ்சி குழல்பின்தாழ மகரவுசே குழையிருப்ப ஆட ஆட",
     "publishedAt": "2026-04-18T13:39:12+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-30T02:39:23.930Z"
+    "transcribedAt": "2026-11-30T02:39:23.930Z",
+    "hold": "hymn or song"
   },
   "DXQwRHSkZUc": {
     "status": "ok",
@@ -1403,7 +1512,8 @@
     "hook": "Bro என்னோட ஆல்கஹால் அடிக்ஷன்ல இருந்து வெளிய வரணும்னு பாக்குறேன், என்னென்னமோ மெஷர் பண்ணிட்டேன், என்னால வரவே முடியல.",
     "publishedAt": "2026-04-18T05:55:49+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-30T02:39:23.930Z"
+    "transcribedAt": "2026-11-30T02:39:23.930Z",
+    "topic": "Stop Blaming Others: Build Your Identity"
   },
   "DXMB9FjEdAS": {
     "status": "ok",
@@ -1423,7 +1533,8 @@
     "hook": "முத்துமணி மாலை என்ன தொட்டு தொட்டு தாலாட்ட",
     "publishedAt": "2026-04-16T04:33:28+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-30T02:39:23.930Z"
+    "transcribedAt": "2026-11-30T02:39:23.930Z",
+    "topic": "How Learning Really Works"
   },
   "DXJU5lMEXeB": {
     "status": "ok",
@@ -1443,7 +1554,8 @@
     "hook": "First of all, என்மேல உண்மையாலுமே அக்கறை இருக்கக் கூடியவங்கள்ல சில பேரு ஒரு விஷயம் சொல்லிருந்தாங்க.",
     "publishedAt": "2026-04-14T18:07:29+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-11-30T02:39:23.930Z"
+    "transcribedAt": "2026-11-30T02:39:23.930Z",
+    "topic": "Why Motivation Videos Alone Don’t Work"
   },
   "DXHN4dMkWf4": {
     "status": "ok",
@@ -1453,7 +1565,8 @@
     "hook": "இவர் பேரு ராஜசேகர ஸ்ரீனிவாசன திருச்சிப்பள்ளி எக்கப்பரம்பீல பெரம்பதூர் சின்னசுவாமி முத்துசுவாமி வேணுகோபால ஐயர்.",
     "publishedAt": "2026-04-14T12:56:55+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-01T02:40:16.776Z"
+    "transcribedAt": "2026-12-01T02:40:16.776Z",
+    "topic": "Who Is Intelligent? Memory and Learning"
   },
   "DXBE0UDEWOs": {
     "status": "ok",
@@ -1463,7 +1576,8 @@
     "hook": "ஆனா, என் Passion-அ follow பண்ணும்போது எனக்கு ஒரு immense happiness வரணும் உள்ள. எனக்கு அது வரல.",
     "publishedAt": "2026-04-12T04:02:55+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-01T02:40:16.776Z"
+    "transcribedAt": "2026-12-01T02:40:16.776Z",
+    "topic": "How to Find Your Passion"
   },
   "DW-KpEgJzzN": {
     "status": "ok",
@@ -1473,7 +1587,8 @@
     "hook": "First of all, this video is not for the views or likes.",
     "publishedAt": "2026-04-11T00:30:43+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-01T02:40:16.776Z"
+    "transcribedAt": "2026-12-01T02:40:16.776Z",
+    "topic": "Cringe Is the Process: Marketing Yourself"
   },
   "DW249vGEe5i": {
     "status": "ok",
@@ -1503,7 +1618,8 @@
     "hook": "முந்தாநேத்துக்கி அவரும் ஆபீஸ்ல சொல்றத கேட்டு எனக்கே ஒரு மாதிரி ஆயிடுச்சு.",
     "publishedAt": "2026-04-06T03:50:45+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-01T02:40:16.776Z"
+    "transcribedAt": "2026-12-01T02:40:16.776Z",
+    "topic": "Pain Without Purpose Is Just Suffering"
   },
   "DWqniz5kRp5": {
     "status": "ok",
@@ -1513,7 +1629,8 @@
     "hook": "கொஞ்ச நாள் முன்னாடி எனக்கு ஒருத்தர் DM பண்ணிருந்தாரு.",
     "publishedAt": "2026-04-03T10:28:38+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-01T02:40:16.776Z"
+    "transcribedAt": "2026-12-01T02:40:16.776Z",
+    "topic": "How to Identify Red Flags in People"
   },
   "DWoou73kfOB": {
     "status": "ok",
@@ -1523,7 +1640,8 @@
     "hook": "நீண்ட நாளுக்கு அப்புறம் என்னோட காலேஜ் மேட் வந்து ஒரு மெசேஜ் போட்டுருந்தாரு.",
     "publishedAt": "2026-04-02T15:53:21+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-01T02:40:16.776Z"
+    "transcribedAt": "2026-12-01T02:40:16.776Z",
+    "topic": "A Friend’s Account Got Hacked: Crypto Scam"
   },
   "DWiwwL2Ee3B": {
     "status": "ok",
@@ -1533,7 +1651,8 @@
     "hook": "எதுக்கு இந்த வீடியோ அப்படின்னா, எல்லாரும் கேட்கிற ஒரே ஒரு கொஸ்டின் என்கிட்ட அப்படின்னா, எப்படி புரோ ஃபிட்டா இருக்கிறது அப்படின்றதுதான்.",
     "publishedAt": "2026-03-31T09:25:01+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-01T02:40:16.776Z"
+    "transcribedAt": "2026-12-01T02:40:16.776Z",
+    "topic": "How to Stay Fit: Where to Start"
   },
   "DWgWBSQEWFA": {
     "status": "ok",
@@ -1543,7 +1662,8 @@
     "hook": "ஒரு 6 months development-க்கு அப்புறமா, இந்த Brainbox application-அ open launch பண்ணலாம் அப்படின்னு சொல்லிட்டு, 10th January 2026 அன்னைக்கு, ஒரு வீடியோ எடுத்து அப்லோட் பண்ணிருந்தேன் YouTube-ல.",
     "publishedAt": "2026-03-30T10:44:36+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-01T02:40:16.776Z"
+    "transcribedAt": "2026-12-01T02:40:16.776Z",
+    "topic": "BrainBox: Features of My Offline AI App"
   },
   "DWdpzjqEXFg": {
     "status": "ok",
@@ -1553,7 +1673,8 @@
     "hook": "ஆனா, ரீசன்ட்டா ஒரு புக்கு எழுதிட்டு இருக்கேன்.",
     "publishedAt": "2026-03-29T09:33:04+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-01T02:40:16.776Z"
+    "transcribedAt": "2026-12-01T02:40:16.776Z",
+    "topic": "The Gray Man: My Next Book on Decisions"
   },
   "DWYJll-EQW-": {
     "status": "ok",
@@ -1563,7 +1684,8 @@
     "hook": "This 45-second experiment will change your life entirely.",
     "publishedAt": "2026-03-27T06:12:18+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-01T02:40:16.776Z"
+    "transcribedAt": "2026-12-01T02:40:16.776Z",
+    "hold": "someone else speaking"
   },
   "DWMPuqskW_n": {
     "status": "ok",
@@ -1573,7 +1695,8 @@
     "hook": "இப்போ நமக்கு கார்ல போறோம்ல.",
     "publishedAt": "2026-03-22T15:27:10+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-01T02:40:16.776Z"
+    "transcribedAt": "2026-12-01T02:40:16.776Z",
+    "topic": "Lower Back Stretches for Long Drives"
   },
   "DVv28cykRco": {
     "status": "no-speech",
@@ -1595,7 +1718,8 @@
     "hook": "ஆமாப்பா, ஃபர்ஸ்ட் சாட்டை கவத்திருக்கான் பாருங்க.",
     "publishedAt": "2026-03-09T17:55:52+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-02T02:39:02.533Z"
+    "transcribedAt": "2026-12-02T02:39:02.533Z",
+    "hold": "film dialogue"
   },
   "DVcbfrzk7m6": {
     "status": "ok",
@@ -1605,7 +1729,8 @@
     "hook": "Dance பண்ணுனா நான் பாட்டுக்கு ஓரமா அப்பா பிச்சைக்காரன் மாதிரி உட்காந்து இருக்கேன் பாருங்க madam.",
     "publishedAt": "2026-03-04T01:37:17+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-02T02:39:02.533Z"
+    "transcribedAt": "2026-12-02T02:39:02.533Z",
+    "hold": "film dialogue"
   },
   "DVbBBz_Ea0X": {
     "status": "no-speech",
@@ -1631,7 +1756,8 @@
     "hook": "இப்பவே சொல்லவேண்டாம்.",
     "publishedAt": "2026-02-26T14:24:01+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-02T02:39:02.533Z"
+    "transcribedAt": "2026-12-02T02:39:02.533Z",
+    "topic": "Can Instagram Really Be Hacked?"
   },
   "DU4xxz1ERp7": {
     "status": "ok",
@@ -1641,7 +1767,8 @@
     "hook": "Say it a little louder for the person in the back please.",
     "publishedAt": "2026-02-18T05:21:16+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-02T02:39:02.533Z"
+    "transcribedAt": "2026-12-02T02:39:02.533Z",
+    "hold": "someone else speaking"
   },
   "DU11wxXEUbZ": {
     "status": "ok",
@@ -1651,7 +1778,8 @@
     "hook": "மச்சான் பேச விட்டாயா...",
     "publishedAt": "2026-02-17T01:57:54+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-02T02:39:02.533Z"
+    "transcribedAt": "2026-12-02T02:39:02.533Z",
+    "topic": "Testing BrainBox: Crashes and Fixes"
   },
   "DUfdpOoESDD": {
     "status": "ok",
@@ -1661,7 +1789,8 @@
     "hook": "Brain Box அப்ளிகேஷன் வந்து ஃபுல்லாவே கம்ப்ளீட் பண்ணிட்டோம்டா.",
     "publishedAt": "2026-02-08T09:19:28+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-02T02:39:02.533Z"
+    "transcribedAt": "2026-12-02T02:39:02.533Z",
+    "topic": "BrainBox Release: What 18 Testers Found"
   },
   "DT7CnegEW_-": {
     "status": "ok",
@@ -1671,7 +1800,8 @@
     "hook": "If you want to be great, want to be bad motherfucker ever at what you do, you're gonna be misunderstood by everybody.",
     "publishedAt": "2026-01-25T05:49:30+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-02T02:39:02.533Z"
+    "transcribedAt": "2026-12-02T02:39:02.533Z",
+    "hold": "someone else speaking"
   },
   "DT4XdglkeJI": {
     "status": "ok",
@@ -1701,7 +1831,8 @@
     "hook": "நமக்கு ஒரு பர்சனல் ஒரு அசிஸ்டண்ட் தேவை.",
     "publishedAt": "2026-01-14T09:15:03+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-02T02:39:02.533Z"
+    "transcribedAt": "2026-12-02T02:39:02.533Z",
+    "topic": "BrainBox: A Private AI Assistant on Your Phone"
   },
   "DTfDZVokVqv": {
     "status": "ok",
@@ -1711,7 +1842,8 @@
     "hook": "நம்ம ரெண்டு பேருமே நிறைய SaaS applications பண்ணிருக்கோம்.",
     "publishedAt": "2026-01-14T09:01:34+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-03T03:08:24.226Z"
+    "transcribedAt": "2026-12-03T03:08:24.226Z",
+    "topic": "An Alarm App You Cannot Snooze"
   },
   "DTUMKaoESaG": {
     "status": "no-speech",
@@ -1743,7 +1875,8 @@
     "hook": "Morning timing.",
     "publishedAt": "2025-10-27T10:47:32+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-04T02:43:56.987Z"
+    "transcribedAt": "2026-12-04T02:43:56.987Z",
+    "topic": "Narasimha Hill Run and Trek"
   },
   "DLxUs6oxdXM": {
     "status": "no-speech",
@@ -1759,7 +1892,8 @@
     "hook": "Fazida, Lucky files, does he fuck? Fuck he does!",
     "publishedAt": "2025-06-15T06:26:54+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-04T02:43:56.987Z"
+    "transcribedAt": "2026-12-04T02:43:56.987Z",
+    "hold": "song"
   },
   "DJmjLCNzEgG": {
     "status": "no-speech",
@@ -1799,7 +1933,8 @@
     "hook": "அட அறி கெட்ட மூதேவி! நாசமாப் போறவனே! brake இப்படியாடா போடுறது?",
     "publishedAt": "2023-03-20T16:31:11+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-04T02:43:56.987Z"
+    "transcribedAt": "2026-12-04T02:43:56.987Z",
+    "hold": "film dialogue"
   },
   "Cp-IlgQJXWK": {
     "status": "ok",
@@ -1809,7 +1944,8 @@
     "hook": "தைய தைய தைய்யோ தைய்யோ தக தைய தைய தைய்யோ தைய்யோ தக",
     "publishedAt": "2023-03-19T12:50:36+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-04T02:43:56.987Z"
+    "transcribedAt": "2026-12-04T02:43:56.987Z",
+    "hold": "song"
   },
   "Cp6S_DOg7bw": {
     "status": "ok",
@@ -1819,7 +1955,8 @@
     "hook": "டேய் டேய் டேய் அமைதி அமைதி",
     "publishedAt": "2023-03-18T00:59:31+0000",
     "model": "gemini-3.5-flash",
-    "transcribedAt": "2026-12-04T02:43:56.987Z"
+    "transcribedAt": "2026-12-04T02:43:56.987Z",
+    "hold": "song"
   },
   "CkK9lVLJoBk": {
     "status": "no-speech",
